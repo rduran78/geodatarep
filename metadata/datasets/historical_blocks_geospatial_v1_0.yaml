@@ -1,0 +1,69 @@
+dataset_id: "historical_blocks_geospatial"
+title: "Canonical Historical Blocks Geospatial Layers"
+domain: "geospatial"
+version: "v1_0"
+status: "active"
+steward: "Geoanalis_Data historical blocks"
+created_on: "2026-04-27"
+published_on: "2026-04-27"
+
+description: "Canonical geospatial layer package for modern and historical country-level mapping, including Natural Earth and CShapes shapefile layers."
+
+source:
+  source_name: "Geoanalis_Data historical_blocks external geospatial layers"
+  original_path: "C:\\Python\\Geoanalis_Data\\historical_blocks\\data\\external"
+  repository_raw_path: null
+  copied_on: "2026-04-27"
+  copy_method: "robocopy"
+  source_modified: false
+
+canonical:
+  repository_path: "data/canonical/geospatial/historical_blocks/v1_0"
+  file_format: "shapefile"
+  partitioning: "one directory per geospatial layer"
+  grain: "country or country-boundary geometry, depending on layer"
+  temporal_coverage: "modern and historical coverage, depending on layer"
+  spatial_coverage: "global country-level geometry coverage"
+
+contracts:
+  - path: "contracts/geospatial/shapefiles_contract_v1_0.json"
+    required: true
+
+validation:
+  status: "registered"
+  checks:
+    - name: "source copied"
+      status: "passed"
+      notes: "All layer directories were copied into data/canonical/geospatial/historical_blocks/v1_0."
+    - name: "required shapefile sidecars present"
+      status: "passed"
+      notes: "Layer directories include .shp, .shx, .dbf, and .prj sidecars."
+    - name: "dataset metadata present"
+      status: "passed"
+      notes: "Path-specific layer inventory is stored in data/canonical/geospatial/historical_blocks/v1_0/metadata.json."
+    - name: "standard contract present"
+      status: "passed"
+      notes: "The active geospatial contract is path-neutral and reusable across shapefile packages."
+
+provenance:
+  source_mapping_path: "metadata/provenance/source_mapping_2026_04_27.md"
+  upstream_version: "source snapshot 2026_04_27"
+  transformation_summary: "No transformation performed during repository ingestion."
+  raw_copy_retained: false
+  raw_copy_rationale: "The geospatial package is published directly as a canonical layer package; source path and copy method are recorded in metadata."
+
+usage:
+  read_only: true
+  intended_consumers:
+    - "downstream analytical projects"
+    - "map production workflows"
+  access_notes: "Use layer paths declared in data/canonical/geospatial/historical_blocks/v1_0/metadata.json and apply the standard contract in contracts/geospatial/shapefiles_contract_v1_0.json."
+
+deprecation:
+  deprecated: false
+  deprecated_on: null
+  replacement_dataset: null
+  reason: null
+
+known_limitations:
+  - "Layer selection and join keys must follow the geospatial contract; no single shapefile is universal for all map tasks."

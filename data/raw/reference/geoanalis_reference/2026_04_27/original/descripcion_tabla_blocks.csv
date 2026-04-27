@@ -1,0 +1,15 @@
+Block Name,Acronym,Code,Type,Clarifying Notes
+African Continental Free Trade Area,AfCFTA,XAF,Institutional,African continental agreement. Entered into force in 2019 (operational in 2021). Eritrea excluded. Integration still incipient.
+Asia Pacific Developed Countries,APAC_DEV,XAP,Geopolitical,"Analytical control group (Australia, Japan, Korea, etc.). Not an institutional bloc. Defined for benchmarking."
+Association of Southeast Asian Nations,ASEAN,XAS,Institutional,Southeast Asian regional bloc. Progressive integration (since 1967).
+Dominican Republic-Central America,CAFTA-DR,XCA,Institutional,Treaty with the United States. Phased implementation (2006–2009 depending on country).
+Caribbean Community,CARICOM,XCR,Institutional,Caribbean community with partial economic integration.
+China System,CHINA_SYSTEM,XCN,Geopolitical,"Geopolitical construct grouping mainland China, Hong Kong, and Macau."
+COMECON-EURASIAN,COMECON-EURASIAN,XCO,Analytical,Retrospective analytical construct of the Soviet bloc using current countries. Does not correspond to strict historical institutional membership.
+Eurasian Economic Union,EAEU,XEA,Institutional,Economic union led by Russia (since 2015). Moderate integration.
+European Single Market Area Proxy,EU-28+EEA,XEU,Analytical,Proxy for the European single market (EU + EEA). Includes non-EU countries with full access. Not a single institutional entity.
+Gulf Cooperation Council,GCC,XGC,Institutional,Gulf bloc (since 1981). Partial customs union and incomplete common market.
+India Standalone,INDIA,XIN,Geopolitical,Treated as a standalone bloc due to its systemic weight. Analytical decision.
+Andean Community,CAN,XAN,Institutional,Andean bloc (since 1969). Historically unstable (withdrawals of Chile and Venezuela).
+Southern Common Market,MERCOSUR,XMS,Institutional,South American customs union (since 1991). Incomplete integration; Venezuela suspended; Bolivia recent accession.
+North American Market,NAFTA/USMCA,XNA,Institutional,Continuous North American agreement (NAFTA 1994 → USMCA 2020). Treated as a single bloc for temporal consistency.

@@ -1,0 +1,1507 @@
+{
+  "dataset_name": "Trade Data as Reported by Country",
+  "dataset_slug": "version_5_0",
+  "storage_format": "yearly parquet files",
+  "file_pattern": "S2_YYYY.parquet",
+  "data_root": "C:\\Python\\Geoanalis_Data\\canonicalization\\outputs\\approved\\version_5_0\\parquet",
+  "variables": {
+    "year": "Year of trade flow",
+    "exporter": "Three-letter ISO code for the exporting country",
+    "importer": "Three-letter ISO code for the importing country",
+    "commoditycode": "Six-digit HS92 or four-digit SITC Rev. 2 product code",
+    "value_exporter": "Trade value as reported by the exporting country in current USD, FOB basis",
+    "value_importer": "Trade value as reported by the importing country in USD, CIF basis",
+    "value_final": "Estimated trade value in USD, using Growth Lab mirroring methodology"
+  },
+  "value_final_interpretation": {
+    "summary": [
+      "Exports from exporter to importer",
+      "Imports of importer from exporter"
+    ],
+    "examples": [
+      {
+        "exporter": "DEU",
+        "importer": "USA",
+        "value_final": "exports from DEU to USA or imports of USA from DEU"
+      },
+      {
+        "exporter": "USA",
+        "importer": "DEU",
+        "value_final": "exports from USA to DEU or imports of DEU from USA"
+      }
+    ]
+  },
+  "classifications": [
+    {
+      "name": "SITC Rev. 2",
+      "description": "Standard International Trade Classification Revision 2",
+      "product_code_length": 4,
+      "coverage": "earlier time periods"
+    }
+  ],
+  "non_zero_data_in_dataset": {
+    "active_states": [
+      {
+        "notes": "Ethiopia System",
+        "code": "ERI",
+        "name": "Eritrea",
+        "years_active": 31
+      },
+      {
+        "notes": "Ethiopia System",
+        "code": "ETH",
+        "name": "Ethiopia",
+        "years_active": 62
+      },
+      {
+        "notes": "ex Czechoslovakia",
+        "code": "CZE",
+        "name": "Czechia",
+        "years_active": 31
+      },
+      {
+        "notes": "ex Czechoslovakia",
+        "code": "SVK",
+        "name": "Slovakia",
+        "years_active": 31
+      },
+      {
+        "notes": "ex USSR",
+        "code": "ARM",
+        "name": "Armenia",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "AZE",
+        "name": "Azerbaijan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "BLR",
+        "name": "Belarus",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "EST",
+        "name": "Estonia",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "GEO",
+        "name": "Georgia",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "KAZ",
+        "name": "Kazakhstan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "KGZ",
+        "name": "Kyrgyzstan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "LTU",
+        "name": "Lithuania",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "LVA",
+        "name": "Latvia",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "MDA",
+        "name": "Moldova (the Republic of)",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "RUS",
+        "name": "Russian Federation (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "ex USSR",
+        "code": "TJK",
+        "name": "Tajikistan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "TKM",
+        "name": "Turkmenistan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "UKR",
+        "name": "Ukraine",
+        "years_active": 32
+      },
+      {
+        "notes": "ex USSR",
+        "code": "UZB",
+        "name": "Uzbekistan",
+        "years_active": 32
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "BIH",
+        "name": "Bosnia and Herzegovina",
+        "years_active": 32
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "HRV",
+        "name": "Croatia",
+        "years_active": 32
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "MKD",
+        "name": "Republic of North Macedonia",
+        "years_active": 31
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "MNE",
+        "name": "Montenegro",
+        "years_active": 18
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "SRB",
+        "name": "Serbia",
+        "years_active": 20
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "SVN",
+        "name": "Slovenia",
+        "years_active": 32
+      },
+      {
+        "notes": "Germany System (DEU+DDR)",
+        "code": "DEU",
+        "name": "Germany",
+        "years_active": 62
+      },
+      {
+        "notes": "Netherlands Antilles System",
+        "code": "ABW",
+        "name": "Aruba",
+        "years_active": 36
+      },
+      {
+        "notes": "Netherlands Antilles System",
+        "code": "ANS",
+        "name": "Netherlands Antilles",
+        "years_active": 54
+      },
+      {
+        "notes": "Netherlands Antilles System",
+        "code": "ANT",
+        "name": "Netherlands Antilles",
+        "years_active": 48
+      },
+      {
+        "notes": "Netherlands Antilles System",
+        "code": "CUW",
+        "name": "Curaçao",
+        "years_active": 13
+      },
+      {
+        "notes": "Netherlands Antilles System",
+        "code": "SXM",
+        "name": "Sint Maarten (Dutch part)",
+        "years_active": 13
+      },
+      {
+        "notes": "Sudan System",
+        "code": "SDN",
+        "name": "Sudan (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "Sudan System",
+        "code": "SSD",
+        "name": "South Sudan",
+        "years_active": 12
+      },
+      {
+        "notes": "Vietnam System (VNM+VDR)",
+        "code": "VNM",
+        "name": "Viet Nam",
+        "years_active": 62
+      },
+      {
+        "notes": "Yemen System (YEM+YMD)",
+        "code": "YEM",
+        "name": "Yemen",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MAR",
+        "name": "Morocco",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "AFG",
+        "name": "Afghanistan",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "AGO",
+        "name": "Angola",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "AIA",
+        "name": "Anguilla",
+        "years_active": 43
+      },
+      {
+        "notes": "No notes",
+        "code": "ALB",
+        "name": "Albania",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "AND",
+        "name": "Andorra",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ARE",
+        "name": "United Arab Emirates (the)",
+        "years_active": 61
+      },
+      {
+        "notes": "No notes",
+        "code": "ARG",
+        "name": "Argentina",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ASM",
+        "name": "American Samoa",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "ATA",
+        "name": "Antarctica",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "ATF",
+        "name": "French Southern Territories (the)",
+        "years_active": 52
+      },
+      {
+        "notes": "No notes",
+        "code": "ATG",
+        "name": "Antigua and Barbuda",
+        "years_active": 58
+      },
+      {
+        "notes": "No notes",
+        "code": "AUS",
+        "name": "Australia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "AUT",
+        "name": "Austria",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BDI",
+        "name": "Burundi",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BEL",
+        "name": "Belgium",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BEN",
+        "name": "Benin",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BES",
+        "name": "Bonaire, Sint Eustatius and Saba",
+        "years_active": 13
+      },
+      {
+        "notes": "No notes",
+        "code": "BFA",
+        "name": "Burkina Faso",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BGD",
+        "name": "Bangladesh",
+        "years_active": 52
+      },
+      {
+        "notes": "No notes",
+        "code": "BGR",
+        "name": "Bulgaria",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BHR",
+        "name": "Bahrain",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BHS",
+        "name": "Bahamas (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BLM",
+        "name": "Saint Barthélemy",
+        "years_active": 11
+      },
+      {
+        "notes": "No notes",
+        "code": "BLZ",
+        "name": "Belize",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BMU",
+        "name": "Bermuda",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BOL",
+        "name": "Bolivia (Plurinational State of)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BRA",
+        "name": "Brazil",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BRB",
+        "name": "Barbados",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BRN",
+        "name": "Brunei Darussalam",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "BTN",
+        "name": "Bhutan",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "BVT",
+        "name": "Bouvet Island",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "BWA",
+        "name": "Botswana",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "CAF",
+        "name": "Central African Republic (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CAN",
+        "name": "Canada",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CCK",
+        "name": "Cocos (Keeling) Islands (the)",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "CHE",
+        "name": "Switzerland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CHL",
+        "name": "Chile",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CHN",
+        "name": "China",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CIV",
+        "name": "Côte d'Ivoire",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CMR",
+        "name": "Cameroon",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "COD",
+        "name": "Congo (the Democratic Republic of the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "COG",
+        "name": "Congo (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "COK",
+        "name": "Cook Islands (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "COL",
+        "name": "Colombia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "COM",
+        "name": "Comoros (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CPV",
+        "name": "Cabo Verde",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CRI",
+        "name": "Costa Rica",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CUB",
+        "name": "Cuba",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "CXR",
+        "name": "Christmas Island",
+        "years_active": 55
+      },
+      {
+        "notes": "No notes",
+        "code": "CYM",
+        "name": "Cayman Islands (the)",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "CYP",
+        "name": "Cyprus",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "DJI",
+        "name": "Djibouti",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "DMA",
+        "name": "Dominica",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "DNK",
+        "name": "Denmark",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "DOM",
+        "name": "Dominican Republic (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "DZA",
+        "name": "Algeria",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ECU",
+        "name": "Ecuador",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "EGY",
+        "name": "Egypt",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ESP",
+        "name": "Spain",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "FIN",
+        "name": "Finland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "FJI",
+        "name": "Fiji",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "FLK",
+        "name": "Falkland Islands (the) [Malvinas]",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "FRA",
+        "name": "France",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "FRO",
+        "name": "Faroe Islands (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "FSM",
+        "name": "Micronesia (Federated States of)",
+        "years_active": 32
+      },
+      {
+        "notes": "No notes",
+        "code": "GAB",
+        "name": "Gabon",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GBR",
+        "name": "United Kingdom of Great Britain and Northern Ireland (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GHA",
+        "name": "Ghana",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GIB",
+        "name": "Gibraltar",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GIN",
+        "name": "Guinea",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GMB",
+        "name": "Gambia (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GNB",
+        "name": "Guinea-Bissau",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GNQ",
+        "name": "Equatorial Guinea",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GRC",
+        "name": "Greece",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GRD",
+        "name": "Grenada",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "GRL",
+        "name": "Greenland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GTM",
+        "name": "Guatemala",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "GUM",
+        "name": "Guam",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "GUY",
+        "name": "Guyana",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "HKG",
+        "name": "Hong Kong",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "HMD",
+        "name": "Heard Island and McDonald Islands",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "HND",
+        "name": "Honduras",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "HTI",
+        "name": "Haiti",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "HUN",
+        "name": "Hungary",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "IDN",
+        "name": "Indonesia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "IND",
+        "name": "India",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "IRL",
+        "name": "Ireland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "IRN",
+        "name": "Iran (Islamic Republic of)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "IRQ",
+        "name": "Iraq",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ISL",
+        "name": "Iceland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ISR",
+        "name": "Israel",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ITA",
+        "name": "Italy",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "JAM",
+        "name": "Jamaica",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "JOR",
+        "name": "Jordan",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "JPN",
+        "name": "Japan",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "KEN",
+        "name": "Kenya",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "KHM",
+        "name": "Cambodia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "KIR",
+        "name": "Kiribati",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "KNA",
+        "name": "Saint Kitts and Nevis",
+        "years_active": 56
+      },
+      {
+        "notes": "No notes",
+        "code": "KOR",
+        "name": "Korea (the Republic of)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "KWT",
+        "name": "Kuwait",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LAO",
+        "name": "Lao People's Democratic Republic (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LBN",
+        "name": "Lebanon",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LBR",
+        "name": "Liberia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LBY",
+        "name": "Libya",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LCA",
+        "name": "Saint Lucia",
+        "years_active": 59
+      },
+      {
+        "notes": "No notes",
+        "code": "LKA",
+        "name": "Sri Lanka",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "LSO",
+        "name": "Lesotho",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "LUX",
+        "name": "Luxembourg",
+        "years_active": 25
+      },
+      {
+        "notes": "No notes",
+        "code": "MAC",
+        "name": "Macao",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MDG",
+        "name": "Madagascar",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MDV",
+        "name": "Maldives",
+        "years_active": 61
+      },
+      {
+        "notes": "No notes",
+        "code": "MEX",
+        "name": "Mexico",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MHL",
+        "name": "Marshall Islands (the)",
+        "years_active": 32
+      },
+      {
+        "notes": "No notes",
+        "code": "MLI",
+        "name": "Mali",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MLT",
+        "name": "Malta",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MMR",
+        "name": "Myanmar",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MNG",
+        "name": "Mongolia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MNP",
+        "name": "Northern Mariana Islands (the)",
+        "years_active": 32
+      },
+      {
+        "notes": "No notes",
+        "code": "MOZ",
+        "name": "Mozambique",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MRT",
+        "name": "Mauritania",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MSR",
+        "name": "Montserrat",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "MUS",
+        "name": "Mauritius",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "MWI",
+        "name": "Malawi",
+        "years_active": 59
+      },
+      {
+        "notes": "No notes",
+        "code": "MYS",
+        "name": "Malaysia",
+        "years_active": 60
+      },
+      {
+        "notes": "No notes",
+        "code": "NAM",
+        "name": "Namibia",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "NCL",
+        "name": "New Caledonia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NER",
+        "name": "Niger (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NFK",
+        "name": "Norfolk Island",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "NGA",
+        "name": "Nigeria",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NIC",
+        "name": "Nicaragua",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NIU",
+        "name": "Niue",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "NLD",
+        "name": "Netherlands (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NOR",
+        "name": "Norway",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NPL",
+        "name": "Nepal",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "NRU",
+        "name": "Nauru",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "NZL",
+        "name": "New Zealand",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "OMN",
+        "name": "Oman",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PAK",
+        "name": "Pakistan",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PAN",
+        "name": "Panama",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PCN",
+        "name": "Pitcairn",
+        "years_active": 53
+      },
+      {
+        "notes": "No notes",
+        "code": "PER",
+        "name": "Peru",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PHL",
+        "name": "Philippines (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PLW",
+        "name": "Palau",
+        "years_active": 32
+      },
+      {
+        "notes": "No notes",
+        "code": "PNG",
+        "name": "Papua New Guinea",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "POL",
+        "name": "Poland",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PRK",
+        "name": "Korea (the Democratic People's Republic of)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PRT",
+        "name": "Portugal",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PRY",
+        "name": "Paraguay",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "PSE",
+        "name": "Palestine, State of",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "PYF",
+        "name": "French Polynesia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "QAT",
+        "name": "Qatar",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ROU",
+        "name": "Romania",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "RWA",
+        "name": "Rwanda",
+        "years_active": 61
+      },
+      {
+        "notes": "No notes",
+        "code": "SAU",
+        "name": "Saudi Arabia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SEN",
+        "name": "Senegal",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SGP",
+        "name": "Singapore",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SGS",
+        "name": "South Georgia and the South Sandwich Islands",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "SHN",
+        "name": "Saint Helena, Ascension and Tristan da Cunha",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "SLB",
+        "name": "Solomon Islands",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "SLE",
+        "name": "Sierra Leone",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SLV",
+        "name": "El Salvador",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SMR",
+        "name": "San Marino",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "SOM",
+        "name": "Somalia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SPM",
+        "name": "Saint Pierre and Miquelon",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "STP",
+        "name": "Sao Tome and Principe",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SUR",
+        "name": "Suriname",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SWE",
+        "name": "Sweden",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "SWZ",
+        "name": "Eswatini",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "SYC",
+        "name": "Seychelles",
+        "years_active": 61
+      },
+      {
+        "notes": "No notes",
+        "code": "SYR",
+        "name": "Syrian Arab Republic",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TCA",
+        "name": "Turks and Caicos Islands (the)",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "TCD",
+        "name": "Chad",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TGO",
+        "name": "Togo",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "THA",
+        "name": "Thailand",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TKL",
+        "name": "Tokelau",
+        "years_active": 50
+      },
+      {
+        "notes": "No notes",
+        "code": "TLS",
+        "name": "Timor-Leste",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TON",
+        "name": "Tonga",
+        "years_active": 54
+      },
+      {
+        "notes": "No notes",
+        "code": "TTO",
+        "name": "Trinidad and Tobago",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TUN",
+        "name": "Tunisia",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TUR",
+        "name": "Turkey",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TUV",
+        "name": "Tuvalu",
+        "years_active": 48
+      },
+      {
+        "notes": "No notes",
+        "code": "TWN",
+        "name": "Taiwan (Province of China)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "TZA",
+        "name": "Tanzania, United Republic of",
+        "years_active": 59
+      },
+      {
+        "notes": "No notes",
+        "code": "UGA",
+        "name": "Uganda",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "URY",
+        "name": "Uruguay",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "USA",
+        "name": "United States of America (the)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "VAT",
+        "name": "Holy See (the)",
+        "years_active": 24
+      },
+      {
+        "notes": "No notes",
+        "code": "VCT",
+        "name": "Saint Vincent and the Grenadines",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "VEN",
+        "name": "Venezuela (Bolivarian Republic of)",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "VGB",
+        "name": "Virgin Islands (British)",
+        "years_active": 60
+      },
+      {
+        "notes": "No notes",
+        "code": "VUT",
+        "name": "Vanuatu",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "WSM",
+        "name": "Samoa",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ZAF",
+        "name": "South Africa",
+        "years_active": 62
+      },
+      {
+        "notes": "No notes",
+        "code": "ZMB",
+        "name": "Zambia",
+        "years_active": 59
+      },
+      {
+        "notes": "No notes",
+        "code": "ZWE",
+        "name": "Zimbabwe",
+        "years_active": 59
+      }
+    ],
+    "dissolved_states_no_data": [
+      {
+        "notes": "ex Czechoslovakia",
+        "code": "CZK",
+        "name": "Czechoslovaquia",
+        "years_active": null
+      },
+      {
+        "notes": "ex Yugoslavia",
+        "code": "YUG",
+        "name": "Yugstolavia",
+        "years_active": null
+      }
+    ]
+  },
+  "source": {
+    "citation": "Harvard Growth Lab at Harvard University, The. 2025. Trade Data as Reported by Country. Harvard Dataverse. https://doi.org/10.7910/DVN/5NGVOB.",
+    "persistent_identifier": "doi:10.7910/DVN/5NGVOB",
+    "publication_date": "2025-07-17",
+    "title": "Trade Data as Reported by Country",
+    "author": "The Harvard Growth Lab at Harvard University (Harvard University)",
+    "point_of_contact": [
+      "Use email button above to contact.",
+      "Digital Development and Design Team (Harvard University)"
+    ],
+    "description": "This dataset provides trade flows at the country-country-product-year level. Each record contains both reported and estimated export and import values for a single transaction. Data is available in both HS92 and SITC Revision 2 product classifications.",
+    "dataset_structure": {
+      "year": "Year of trade flow",
+      "exporter": "Three-letter ISO code for the exporting country",
+      "importer": "Three-letter ISO code for the importing country",
+      "commoditycode": "Six-digit HS92 or four-digit SITC Rev. 2 product code",
+      "value_exporter": "Trade value as reported by the exporting country in current USD, FOB basis",
+      "value_importer": "Trade value as reported by the importing country in USD, CIF basis",
+      "value_final": "Estimated trade value in USD, using Growth Lab mirroring methodology"
+    },
+    "available_classifications": [
+      {
+        "name": "HS92",
+        "description": "Harmonized System 1992",
+        "product_code_length": 6,
+        "coverage": "1995-present"
+      },
+      {
+        "name": "SITC Rev. 2",
+        "description": "Standard International Trade Classification Revision 2",
+        "product_code_length": 4,
+        "coverage": "earlier time periods"
+      }
+    ],
+    "file_organization": "Data files are organized by classification system and time period (for example hs92_country_product_year_6_1995_1999). Files are stored in csv format and split into multiple parts for efficient processing of large datasets.",
+    "methodology": {
+      "summary": "International trade flows are recorded twice: once by exporters and once by importers. In practice, these records often differ, are incomplete, or are reported using different product classifications. To address these issues, the Growth Lab developed a standardized, data-driven process to produce consistent and comparable trade estimates.",
+      "core_steps": [
+        "Reconciling partner reports",
+        "Harmonizing product classifications over time"
+      ],
+      "reconciling_exporter_and_importer_reports": "We first adjust reported values to ensure comparability between exporter-reported (FOB) and importer-reported (CIF) data. We then assess the reliability of each country's reporting based on its consistency across trading partners. Using these reliability scores, we combine exporter and importer reports into a single estimated trade value that places greater weight on more reliable sources. Both the original reported values and the reconciled estimated values are included in the dataset."
+    },
+    "related_resources": [
+      "Bustos et al. (2026), Tackling Discrepancies in Trade Data: The Harvard Growth Lab International Trade Datasets, Scientific Data.",
+      "For a visual explanation of the Growth Lab's trade data methodology, please visit our companion website.",
+      "This trade dataset forms the core data infrastructure underlying the Atlas of Economic Complexity."
+    ],
+    "dataverse_record_details": {
+      "record_date": "2025-07-16",
+      "subject": "Social Sciences",
+      "depositor": "Jackson, Elise",
+      "deposit_date": "2025-07-16"
+    }
+  }
+}

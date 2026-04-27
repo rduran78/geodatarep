@@ -1,0 +1,109 @@
+dataset_id: "centroid_dynamic"
+title: "Canonical Dynamic Country Centroids"
+domain: "centroid"
+version: "v1_0"
+status: "active"
+steward: "Geoanalis_Data Centroids subproject"
+created_on: "2026-04-27"
+published_on: "2026-04-27"
+frozen: true
+
+description: "Canonical year-ISO centroid panel consolidated from historical centroids, Natural Earth centroids, and approved alternative geospatial fallback centroids."
+
+source:
+  source_name: "Geoanalis_Data Centroids final dynamic output"
+  original_path: "C:\\Python\\Geoanalis_Data\\Centroids\\data\\ready\\centroid_dynamic.csv"
+  upstream_centroid_path: "C:\\Python\\Geoanalis_Data\\Centroids\\data\\ready\\centroid.csv"
+  historical_assignments_path: "C:\\Python\\Geoanalis_Data\\Centroids\\data\\interim\\historic.csv"
+  copied_on: "2026-04-27"
+  copy_method: "Copy-Item"
+  source_modified: false
+
+canonical:
+  repository_path: "data/canonical/centroid/centroid_dynamic.csv"
+  metadata_path: "data/canonical/centroid/centroid_dynamic_metadata.yaml"
+  file_format: "csv"
+  encoding: "utf-8"
+  grain: "one row per year and ISO code"
+  primary_key:
+    - "year"
+    - "iso"
+  temporal_coverage: "1962-2024"
+  iso_count: 234
+  row_count: 12777
+
+schema:
+  - name: "year"
+    type: "integer"
+    description: "Calendar year."
+  - name: "iso"
+    type: "string"
+    description: "ISO3-style country or historical jurisdiction code used by the canonical trade panel."
+  - name: "lat"
+    type: "float"
+    nullable: true
+    description: "Final selected latitude."
+  - name: "lon"
+    type: "float"
+    nullable: true
+    description: "Final selected longitude."
+  - name: "note"
+    type: "string"
+    description: "Traceable assignment note from the selected source."
+  - name: "source"
+    type: "string"
+    allowed_values:
+      - "historic"
+      - "natural_earth"
+      - "alternative_geospatial"
+      - "missing"
+    description: "Human-readable final coordinate source."
+
+selection_hierarchy:
+  - priority: 1
+    source: "historic"
+    rule: "Use lat_his/lon_his only when present for the exact year and ISO row."
+  - priority: 2
+    source: "natural_earth"
+    rule: "Use lat_ne/lon_ne when no row-specific historical centroid exists."
+  - priority: 3
+    source: "alternative_geospatial"
+    rule: "Use lat_alt/lon_alt when neither historical nor Natural Earth coordinates exist."
+  - priority: 4
+    source: "missing"
+    rule: "Leave lat/lon null and set note to no centroid available."
+
+historical_rules_reference:
+  repository_path: "data/canonical/reference/geoanalis_reference/historical_geography/historical_jurisdiction_centroid_rules_v1_0.json"
+
+validation:
+  status: "passed"
+  checks:
+    - name: "schema"
+      status: "passed"
+      notes: "Output contains only year, iso, lat, lon, note, source."
+    - name: "primary key uniqueness"
+      status: "passed"
+      notes: "No duplicate (year, iso) keys."
+    - name: "source counts"
+      status: "passed"
+      notes: "historic=270; natural_earth=9630; alternative_geospatial=2867; missing=10."
+    - name: "remaining missing"
+      status: "passed_with_known_exception"
+      notes: "Only ANS remains missing for 2015-2024 because Netherlands Antilles dissolved in 2010."
+
+provenance:
+  source_mapping_path: "metadata/provenance/source_mapping_2026_04_27.md"
+  upstream_trade_version: "geotrade_s2 v5_0"
+  upstream_geospatial_version: "historical_blocks_geospatial v1_0"
+  transformation_summary: "Consolidated row-level centroid candidates using the hierarchy historic, Natural Earth, alternative geospatial, then missing."
+  pipeline_frozen: true
+
+contracts:
+  - path: "contracts/centroid/centroid_dynamic_contract_v1_0.json"
+    required: true
+
+known_limitations:
+  - "Historical centroids are available only for explicit year-ISO rows covered by historic.csv."
+  - "No historical boundary model is applied outside the explicit historical assignments."
+  - "ANS remains missing for 2015-2024 due to post-dissolution code usage in the source panel."

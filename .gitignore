@@ -1,0 +1,18 @@
+# Operating system and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Runtime artifacts are not part of the canonical repository.
+logs/
+*.log
+__pycache__/
+.pytest_cache/
+
+# No sandbox, temp, or analysis workspaces belong in this repository.
+sandbox/
+temp/
+tmp/
+analysis/

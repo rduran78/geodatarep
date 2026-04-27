@@ -1,0 +1,57 @@
+dataset_id: ""
+title: ""
+domain: ""
+version: "vMAJOR_MINOR"
+status: "draft"
+steward: ""
+created_on: "YYYY-MM-DD"
+published_on: null
+
+description: ""
+
+source:
+  source_name: ""
+  original_path: ""
+  repository_raw_path: null
+  copied_on: "YYYY-MM-DD"
+  copy_method: ""
+  source_modified: false
+
+canonical:
+  repository_path: ""
+  file_format: ""
+  partitioning: ""
+  grain: ""
+  temporal_coverage: ""
+  spatial_coverage: ""
+
+contracts:
+  - path: ""
+    required: true
+
+validation:
+  status: "pending"
+  checks:
+    - name: ""
+      status: "pending"
+      notes: ""
+
+provenance:
+  source_mapping_path: ""
+  upstream_version: ""
+  transformation_summary: ""
+  raw_copy_retained: false
+  raw_copy_rationale: ""
+
+usage:
+  read_only: true
+  intended_consumers: []
+  access_notes: ""
+
+deprecation:
+  deprecated: false
+  deprecated_on: null
+  replacement_dataset: null
+  reason: null
+
+known_limitations: []

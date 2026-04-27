@@ -1,0 +1,36 @@
+{
+  "contract_name": "geotrade_s2_contract",
+  "version": "5.0",
+  "status": "active",
+  "dataset_id": "geotrade_s2",
+  "canonical_path": "data/canonical/trade/geotrade_s2/v5_0/parquet",
+  "purpose": "Defines publication expectations for the canonical S2 annual trade parquet dataset.",
+  "file_inventory_rules": {
+    "required_sidecar_metadata": "metadatafile.json",
+    "required_file_pattern": "S2_YYYY.parquet",
+    "required_years": {
+      "start": 1962,
+      "end": 2024
+    },
+    "allowed_extensions": [
+      ".parquet",
+      ".json"
+    ]
+  },
+  "immutability_rules": [
+    "Files in this canonical version must not be edited in place.",
+    "Corrections require a new canonical dataset version.",
+    "Original source files must remain unchanged."
+  ],
+  "validation_rules": [
+    "Every required annual parquet file must exist.",
+    "metadatafile.json must exist and remain parseable JSON.",
+    "Each parquet file must be readable by a standard parquet reader.",
+    "Schema drift across annual files must be documented before publication.",
+    "Row counts and file inventory should be recorded during release validation."
+  ],
+  "downstream_access": {
+    "mode": "read_only",
+    "preferred_path": "data/canonical/trade/geotrade_s2/v5_0/parquet"
+  }
+}

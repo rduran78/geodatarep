@@ -1,0 +1,109 @@
+{
+  "dataset_id": "historical_jurisdiction_centroid_rules",
+  "version": "v1_0",
+  "status": "active",
+  "published_on": "2026-04-27",
+  "purpose": "Document explicit historical jurisdiction rules used to assign row-specific historical centroids in centroid_dynamic v1_0.",
+  "scope": {
+    "input_centroid_file": "C:\\Python\\Geoanalis_Data\\Centroids\\data\\ready\\centroid.csv",
+    "input_historic_file": "C:\\Python\\Geoanalis_Data\\Centroids\\data\\interim\\historic.csv",
+    "canonical_output": "C:\\Python\\geodatarep\\data\\canonical\\centroid\\centroid_dynamic.csv",
+    "grain": "year, iso",
+    "rule": "Historical centroids override other coordinate sources only for exact year-ISO rows where lat_his and lon_his exist."
+  },
+  "source_priority": [
+    {
+      "priority": 1,
+      "source": "historic",
+      "condition": "lat_his and lon_his are non-null for the exact year-ISO row"
+    },
+    {
+      "priority": 2,
+      "source": "natural_earth",
+      "condition": "lat_ne and lon_ne are non-null and no row-specific historical centroid exists"
+    },
+    {
+      "priority": 3,
+      "source": "alternative_geospatial",
+      "condition": "lat_alt and lon_alt are non-null and neither historical nor Natural Earth coordinates exist"
+    },
+    {
+      "priority": 4,
+      "source": "missing",
+      "condition": "no valid coordinate pair exists"
+    }
+  ],
+  "historical_mappings": [
+    {
+      "source_code": "ANT",
+      "target_code": "ANT",
+      "years": "1962-2010",
+      "method": "direct_historical",
+      "note_his": "source=historic.csv; match_code=ANT; method=direct_historical",
+      "description": "Netherlands Antilles receives direct historical component-centroid assignments where ANT appears in historic.csv."
+    },
+    {
+      "source_code": "ANT",
+      "target_code": "ANS",
+      "years": "1962-2010",
+      "method": "mapping",
+      "note_his": "source=historic.csv; match_code=ANT; method=mapping; target=ANS",
+      "description": "ANS is treated as an alias target receiving the same historical centroid values as ANT for overlapping ANT historical coverage."
+    },
+    {
+      "source_code": "SUN",
+      "target_code": "RUS",
+      "years": "1962-1991",
+      "method": "mapping",
+      "note_his": "source=historic.csv; match_code=SUN; method=mapping; target=RUS",
+      "description": "Russia receives Soviet Union historical centroid assignments during the Soviet period covered by historic.csv."
+    },
+    {
+      "source_code": "ETH",
+      "target_code": "ETH",
+      "years": "1962-1992",
+      "method": "direct_historical",
+      "note_his": "source=historic.csv; match_code=ETH; method=direct_historical",
+      "description": "Ethiopia receives pre-Eritrea split historical centroid assignments directly under ETH."
+    },
+    {
+      "source_code": "SDN",
+      "target_code": "SDN",
+      "years": "1962-2011",
+      "method": "direct_historical",
+      "note_his": "source=historic.csv; match_code=SDN; method=direct_historical",
+      "description": "Sudan receives pre-South Sudan split historical centroid assignments directly under SDN."
+    },
+    {
+      "source_code": "YUG",
+      "target_code": "YUG",
+      "years": "1962-1991",
+      "method": "historical_entity",
+      "note_his": "source=historic.csv; match_code=YUG; method=historical_entity",
+      "description": "Yugoslavia is appended as a historical entity where missing from the main centroid panel."
+    },
+    {
+      "source_code": "CSK",
+      "target_code": "CSK",
+      "years": "1962-1992",
+      "method": "historical_entity",
+      "note_his": "source=historic.csv; match_code=CSK; method=historical_entity",
+      "description": "Czechoslovakia is appended as a historical entity where missing from the main centroid panel."
+    }
+  ],
+  "validation_summary": {
+    "historic_rows_assigned": 270,
+    "ant_ans_overlap_years": 49,
+    "ant_ans_mismatches": 0,
+    "duplicate_year_iso_keys": 0,
+    "unmatched_historic_entries": []
+  },
+  "known_exceptions": [
+    {
+      "iso": "ANS",
+      "years": "2015-2024",
+      "status": "missing",
+      "reason": "Netherlands Antilles dissolved in 2010; no historical rule extends ANS centroids beyond explicit ANT historical coverage."
+    }
+  ]
+}

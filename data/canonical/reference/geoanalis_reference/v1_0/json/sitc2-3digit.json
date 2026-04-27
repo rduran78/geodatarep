@@ -1,0 +1,1202 @@
+[
+  {
+    "sitc3": "001",
+    "sitc3_name": "Live animals chiefly for food",
+    "nickname3": "Food Animals"
+  },
+  {
+    "sitc3": "011",
+    "sitc3_name": "Meat and edible meat offal, fresh, chilled or frozen",
+    "nickname3": "Fresh Meat"
+  },
+  {
+    "sitc3": "012",
+    "sitc3_name": "Meat and edible meat offal, in brine, dried, salted or smoked",
+    "nickname3": "Preserved Meat"
+  },
+  {
+    "sitc3": "014",
+    "sitc3_name": "Meat and edible meat offal, prepared, preserved, nes; fish extracts",
+    "nickname3": "Prep Meat"
+  },
+  {
+    "sitc3": "022",
+    "sitc3_name": "Milk and cream",
+    "nickname3": "Milk"
+  },
+  {
+    "sitc3": "023",
+    "sitc3_name": "Butter",
+    "nickname3": "Butter"
+  },
+  {
+    "sitc3": "024",
+    "sitc3_name": "Cheese and curd",
+    "nickname3": "Cheese"
+  },
+  {
+    "sitc3": "025",
+    "sitc3_name": "Eggs, birds', and egg yolks, fresh, dried or preserved",
+    "nickname3": "Eggs"
+  },
+  {
+    "sitc3": "034",
+    "sitc3_name": "Fish, fresh, chilled or frozen",
+    "nickname3": "Fresh Fish"
+  },
+  {
+    "sitc3": "035",
+    "sitc3_name": "Fish, dried, salted or in brine; smoked fish",
+    "nickname3": "Preserved Fish"
+  },
+  {
+    "sitc3": "036",
+    "sitc3_name": "Crustaceans and molluscs, fresh, chilled, frozen, salted, etc",
+    "nickname3": "Shellfish"
+  },
+  {
+    "sitc3": "037",
+    "sitc3_name": "Fish, crustaceans and molluscs, prepared or preserved, nes",
+    "nickname3": "Prep Seafood"
+  },
+  {
+    "sitc3": "041",
+    "sitc3_name": "Wheat and meslin, unmilled",
+    "nickname3": "Wheat"
+  },
+  {
+    "sitc3": "042",
+    "sitc3_name": "Rice",
+    "nickname3": "Rice"
+  },
+  {
+    "sitc3": "043",
+    "sitc3_name": "Barley, unmilled",
+    "nickname3": "Barley"
+  },
+  {
+    "sitc3": "044",
+    "sitc3_name": "Maize, unmilled",
+    "nickname3": "Maize"
+  },
+  {
+    "sitc3": "045",
+    "sitc3_name": "Cereals, unmilled",
+    "nickname3": "Cereals"
+  },
+  {
+    "sitc3": "046",
+    "sitc3_name": "Meal and flour of wheat and flour of meslin",
+    "nickname3": "Wheat Flour"
+  },
+  {
+    "sitc3": "047",
+    "sitc3_name": "Other cereal meals and flour",
+    "nickname3": "Cereal Flour"
+  },
+  {
+    "sitc3": "048",
+    "sitc3_name": "Cereal, flour or starch preparations of fruits or vegetables",
+    "nickname3": "Cereal Prep"
+  },
+  {
+    "sitc3": "054",
+    "sitc3_name": "Vegetables, fresh or simply preserved; roots and tubers, nes",
+    "nickname3": "Fresh Veg"
+  },
+  {
+    "sitc3": "056",
+    "sitc3_name": "Vegetables, roots and tubers, prepared or preserved, nes",
+    "nickname3": "Preserved Veg"
+  },
+  {
+    "sitc3": "057",
+    "sitc3_name": "Fruit and nuts, fresh, dried",
+    "nickname3": "Fruit & Nuts"
+  },
+  {
+    "sitc3": "058",
+    "sitc3_name": "Fruit, preserved, and fruits preparations",
+    "nickname3": "Fruit Prep"
+  },
+  {
+    "sitc3": "061",
+    "sitc3_name": "Sugar and honey",
+    "nickname3": "Sugar"
+  },
+  {
+    "sitc3": "062",
+    "sitc3_name": "Sugar confectionery and preparations, non-chocolate",
+    "nickname3": "Confectionery"
+  },
+  {
+    "sitc3": "071",
+    "sitc3_name": "Coffee and coffee substitutes",
+    "nickname3": "Coffee"
+  },
+  {
+    "sitc3": "072",
+    "sitc3_name": "Cocoa",
+    "nickname3": "Cocoa"
+  },
+  {
+    "sitc3": "073",
+    "sitc3_name": "Chocolate and other preparations containing cocoa, nes",
+    "nickname3": "Chocolate"
+  },
+  {
+    "sitc3": "074",
+    "sitc3_name": "Tea and mate",
+    "nickname3": "Tea"
+  },
+  {
+    "sitc3": "075",
+    "sitc3_name": "Spices",
+    "nickname3": "Spices"
+  },
+  {
+    "sitc3": "081",
+    "sitc3_name": "Feeding stuff for animals (not including unmilled cereals)",
+    "nickname3": "Animal Feed"
+  },
+  {
+    "sitc3": "091",
+    "sitc3_name": "Margarine and shortening",
+    "nickname3": "Margarine"
+  },
+  {
+    "sitc3": "098",
+    "sitc3_name": "Edible products and preparations, nes",
+    "nickname3": "Edibles"
+  },
+  {
+    "sitc3": "111",
+    "sitc3_name": "Non-alcoholic beverages, nes",
+    "nickname3": "Soft Drinks"
+  },
+  {
+    "sitc3": "112",
+    "sitc3_name": "Alcoholic beverages",
+    "nickname3": "Alcohol"
+  },
+  {
+    "sitc3": "121",
+    "sitc3_name": "Tobacco unmanufactured; tobacco refuse",
+    "nickname3": "Raw Tobacco"
+  },
+  {
+    "sitc3": "122",
+    "sitc3_name": "Tobacco, manufactured",
+    "nickname3": "Tobacco"
+  },
+  {
+    "sitc3": "211",
+    "sitc3_name": "Hides and skins, excluding furs, raw",
+    "nickname3": "Raw Hides"
+  },
+  {
+    "sitc3": "212",
+    "sitc3_name": "Furskins, raw",
+    "nickname3": "Raw Furs"
+  },
+  {
+    "sitc3": "222",
+    "sitc3_name": "Seeds and oleaginous fruit, whole or broken, for 'soft' fixed oil",
+    "nickname3": "Soft Oilseeds"
+  },
+  {
+    "sitc3": "223",
+    "sitc3_name": "Seeds and oleaginous fruit, whole or broken, for other fixed oils",
+    "nickname3": "Other Oilseeds"
+  },
+  {
+    "sitc3": "232",
+    "sitc3_name": "Natural rubber latex; rubber and gums",
+    "nickname3": "Natural Rubber"
+  },
+  {
+    "sitc3": "233",
+    "sitc3_name": "Synthetic rubber, latex, etc; waste, scrap of unhardened rubber",
+    "nickname3": "Synthetic Rubber"
+  },
+  {
+    "sitc3": "244",
+    "sitc3_name": "Cork, natural, raw and waste",
+    "nickname3": "Raw Cork"
+  },
+  {
+    "sitc3": "245",
+    "sitc3_name": "Fuel wood and wood charcoal",
+    "nickname3": "Fuel Wood"
+  },
+  {
+    "sitc3": "246",
+    "sitc3_name": "Pulpwood (including chips and wood waste)",
+    "nickname3": "Pulpwood"
+  },
+  {
+    "sitc3": "247",
+    "sitc3_name": "Other wood in the rough or roughly squared",
+    "nickname3": "Rough Wood"
+  },
+  {
+    "sitc3": "248",
+    "sitc3_name": "Wood, simply worked, and railway sleepers of wood",
+    "nickname3": "Worked Wood"
+  },
+  {
+    "sitc3": "251",
+    "sitc3_name": "Pulp and waste paper",
+    "nickname3": "Pulp & Waste"
+  },
+  {
+    "sitc3": "261",
+    "sitc3_name": "Silk",
+    "nickname3": "Silk"
+  },
+  {
+    "sitc3": "263",
+    "sitc3_name": "Cotton",
+    "nickname3": "Cotton"
+  },
+  {
+    "sitc3": "264",
+    "sitc3_name": "Jute, other textile bast fibres, nes, raw, processed but not spun",
+    "nickname3": "Jute"
+  },
+  {
+    "sitc3": "265",
+    "sitc3_name": "Vegetable textile fibres, excluding cotton, jute, and waste",
+    "nickname3": "Vegetable Fibres"
+  },
+  {
+    "sitc3": "266",
+    "sitc3_name": "Synthetic fibres suitable for spinning",
+    "nickname3": "Synthetic Fibres"
+  },
+  {
+    "sitc3": "267",
+    "sitc3_name": "Other man-made fibres suitable for spinning, and waste",
+    "nickname3": "Man‑Made Fibres"
+  },
+  {
+    "sitc3": "268",
+    "sitc3_name": "Wool and other animal hair (excluding tops)",
+    "nickname3": "Wool"
+  },
+  {
+    "sitc3": "269",
+    "sitc3_name": "Old clothing and other old textile articles; rags",
+    "nickname3": "Used Textiles"
+  },
+  {
+    "sitc3": "271",
+    "sitc3_name": "Fertilizers, crude",
+    "nickname3": "Crude Fertilizers"
+  },
+  {
+    "sitc3": "273",
+    "sitc3_name": "Stone, sand and gravel",
+    "nickname3": "Stone & Gravel"
+  },
+  {
+    "sitc3": "274",
+    "sitc3_name": "Sulphur and unroasted iron pyrites",
+    "nickname3": "Sulphur"
+  },
+  {
+    "sitc3": "277",
+    "sitc3_name": "Natural abrasives, nes",
+    "nickname3": "Abrasives"
+  },
+  {
+    "sitc3": "278",
+    "sitc3_name": "Other crude minerals",
+    "nickname3": "Other Minerals"
+  },
+  {
+    "sitc3": "281",
+    "sitc3_name": "Iron ore and concentrates",
+    "nickname3": "Iron Ore"
+  },
+  {
+    "sitc3": "282",
+    "sitc3_name": "Waste and scrap metal of iron or steel",
+    "nickname3": "Steel Scrap"
+  },
+  {
+    "sitc3": "286",
+    "sitc3_name": "Ores and concentrates of uranium and thorium",
+    "nickname3": "Nuclear Ores"
+  },
+  {
+    "sitc3": "287",
+    "sitc3_name": "Ores and concentrates of base metals, nes",
+    "nickname3": "Base Metal Ores"
+  },
+  {
+    "sitc3": "288",
+    "sitc3_name": "Non-ferrous base metal waste and scrap, nes",
+    "nickname3": "Non‑Ferrous Scrap"
+  },
+  {
+    "sitc3": "289",
+    "sitc3_name": "Ores and concentrates of precious metals, waste, scrap",
+    "nickname3": "Precious Ores"
+  },
+  {
+    "sitc3": "291",
+    "sitc3_name": "Crude animal materials, nes",
+    "nickname3": "Animal Materials"
+  },
+  {
+    "sitc3": "292",
+    "sitc3_name": "Crude vegetable materials, nes",
+    "nickname3": "Vegetable Materials"
+  },
+  {
+    "sitc3": "322",
+    "sitc3_name": "Coal, lignite and peat",
+    "nickname3": "Coal & Peat"
+  },
+  {
+    "sitc3": "323",
+    "sitc3_name": "Briquettes; coke and semi-coke; lignite or peat; retort carbon",
+    "nickname3": "Coke"
+  },
+  {
+    "sitc3": "333",
+    "sitc3_name": "Crude petroleum and oils obtained from bituminous minerals",
+    "nickname3": "Crude Oil"
+  },
+  {
+    "sitc3": "334",
+    "sitc3_name": "Petroleum products, refined",
+    "nickname3": "Refined Oil"
+  },
+  {
+    "sitc3": "335",
+    "sitc3_name": "Residual petroleum products, nes and related materials",
+    "nickname3": "Residual Oil"
+  },
+  {
+    "sitc3": "341",
+    "sitc3_name": "Gas, natural and manufactured",
+    "nickname3": "Gas"
+  },
+  {
+    "sitc3": "351",
+    "sitc3_name": "Electric current",
+    "nickname3": "Electricity"
+  },
+  {
+    "sitc3": "411",
+    "sitc3_name": "Animal oils and fats",
+    "nickname3": "Animal Oils"
+  },
+  {
+    "sitc3": "423",
+    "sitc3_name": "Fixed vegetable oils, soft, crude refined or purified",
+    "nickname3": "Soft Veg Oils"
+  },
+  {
+    "sitc3": "424",
+    "sitc3_name": "Other fixed vegetable oils, fluid or solid, crude, refined",
+    "nickname3": "Other Veg Oils"
+  },
+  {
+    "sitc3": "431",
+    "sitc3_name": "Animal and vegetable oils and fats, processed, and waxes",
+    "nickname3": "Processed Oils"
+  },
+  {
+    "sitc3": "511",
+    "sitc3_name": "Hydrocarbons, nes, and derivatives",
+    "nickname3": "Hydrocarbons"
+  },
+  {
+    "sitc3": "512",
+    "sitc3_name": "Alcohols, phenols etc, and their derivatives",
+    "nickname3": "Alcohols"
+  },
+  {
+    "sitc3": "513",
+    "sitc3_name": "Carboxylic acids, and their derivatives",
+    "nickname3": "Carboxylic Acids"
+  },
+  {
+    "sitc3": "514",
+    "sitc3_name": "Nitrogen-function compounds",
+    "nickname3": "Nitrogen Compounds"
+  },
+  {
+    "sitc3": "515",
+    "sitc3_name": "Organo-inorganic and heterocyclic compounds",
+    "nickname3": "Heterocyclics"
+  },
+  {
+    "sitc3": "516",
+    "sitc3_name": "Other organic chemicals",
+    "nickname3": "Organic Chems"
+  },
+  {
+    "sitc3": "522",
+    "sitc3_name": "Inorganic chemical elements, oxides and halogen salts",
+    "nickname3": "Inorganic Chems"
+  },
+  {
+    "sitc3": "523",
+    "sitc3_name": "Other inorganic chemicals; compounds of precious metals",
+    "nickname3": "Inorganic Compounds"
+  },
+  {
+    "sitc3": "524",
+    "sitc3_name": "Radioactive and associated material",
+    "nickname3": "Radioactive Mats"
+  },
+  {
+    "sitc3": "531",
+    "sitc3_name": "Synthetic dye, natural indigo, lakes",
+    "nickname3": "Dyes"
+  },
+  {
+    "sitc3": "532",
+    "sitc3_name": "Dyeing and tanning extracts, and synthetic tanning materials",
+    "nickname3": "Tanning Extracts"
+  },
+  {
+    "sitc3": "533",
+    "sitc3_name": "Pigments, paints, varnishes and related materials",
+    "nickname3": "Pigments"
+  },
+  {
+    "sitc3": "541",
+    "sitc3_name": "Medicinal and pharmaceutical products",
+    "nickname3": "Pharma"
+  },
+  {
+    "sitc3": "551",
+    "sitc3_name": "Essential oils, perfume and flavour materials",
+    "nickname3": "Essential Oils"
+  },
+  {
+    "sitc3": "553",
+    "sitc3_name": "Perfumery, cosmetics, toilet preparations, etc",
+    "nickname3": "Cosmetics"
+  },
+  {
+    "sitc3": "554",
+    "sitc3_name": "Soap, cleansing and polishing preparations",
+    "nickname3": "Soaps"
+  },
+  {
+    "sitc3": "562",
+    "sitc3_name": "Fertilizers, manufactured",
+    "nickname3": "Fertilizers"
+  },
+  {
+    "sitc3": "572",
+    "sitc3_name": "Explosives and pyrotechnic products",
+    "nickname3": "Explosives"
+  },
+  {
+    "sitc3": "582",
+    "sitc3_name": "Condensation, polycondensation and polyaddition products",
+    "nickname3": "Condensation Polymers"
+  },
+  {
+    "sitc3": "583",
+    "sitc3_name": "Polymerization and copolymerization products",
+    "nickname3": "Polymer Resins"
+  },
+  {
+    "sitc3": "584",
+    "sitc3_name": "Regenerated cellulose; derivatives of cellulose; vulcanized fibre",
+    "nickname3": "Cellulose Derivatives"
+  },
+  {
+    "sitc3": "585",
+    "sitc3_name": "Other artificial resins and plastic materials",
+    "nickname3": "Resins"
+  },
+  {
+    "sitc3": "591",
+    "sitc3_name": "Pesticides, disinfectants",
+    "nickname3": "Pesticides"
+  },
+  {
+    "sitc3": "592",
+    "sitc3_name": "Starches, insulin and wheat gluten; albuminoidal substances; glues",
+    "nickname3": "Starches & Glues"
+  },
+  {
+    "sitc3": "598",
+    "sitc3_name": "Miscellaneous chemical products, nes",
+    "nickname3": "Chem Products"
+  },
+  {
+    "sitc3": "611",
+    "sitc3_name": "Leather",
+    "nickname3": "Leather"
+  },
+  {
+    "sitc3": "612",
+    "sitc3_name": "Manufactures of leather or of composition leather, nes; etc",
+    "nickname3": "Leather Goods"
+  },
+  {
+    "sitc3": "613",
+    "sitc3_name": "Furskins, tanned or dressed; pieces of furskin, tanned or dressed",
+    "nickname3": "Dressed Furs"
+  },
+  {
+    "sitc3": "621",
+    "sitc3_name": "Materials of rubber",
+    "nickname3": "Rubber Mats"
+  },
+  {
+    "sitc3": "625",
+    "sitc3_name": "Rubber tires, tire cases, inner and flaps, for wheels of all kinds",
+    "nickname3": "Tires"
+  },
+  {
+    "sitc3": "628",
+    "sitc3_name": "Articles of rubber, nes",
+    "nickname3": "Rubber Goods"
+  },
+  {
+    "sitc3": "633",
+    "sitc3_name": "Cork manufactures",
+    "nickname3": "Cork Goods"
+  },
+  {
+    "sitc3": "634",
+    "sitc3_name": "Veneers, plywood, \"improved\" wood and other wood, worked, nes",
+    "nickname3": "Plywood"
+  },
+  {
+    "sitc3": "635",
+    "sitc3_name": "Wood manufactures, nes",
+    "nickname3": "Wood Goods"
+  },
+  {
+    "sitc3": "641",
+    "sitc3_name": "Paper and paperboard",
+    "nickname3": "Paper"
+  },
+  {
+    "sitc3": "642",
+    "sitc3_name": "Paper and paperboard, precut, and articles of paper or paperboard",
+    "nickname3": "Paper Goods"
+  },
+  {
+    "sitc3": "651",
+    "sitc3_name": "Textile yarn",
+    "nickname3": "Yarn"
+  },
+  {
+    "sitc3": "652",
+    "sitc3_name": "Cotton fabrics, woven (not including narrow or special fabrics)",
+    "nickname3": "Cotton Fabrics"
+  },
+  {
+    "sitc3": "653",
+    "sitc3_name": "Fabrics, woven, of man-made fibres (not narrow or special fabrics)",
+    "nickname3": "MMF Fabrics"
+  },
+  {
+    "sitc3": "654",
+    "sitc3_name": "Textile fabrics, woven, other than cotton or man-made fibres",
+    "nickname3": "Other Fabrics"
+  },
+  {
+    "sitc3": "655",
+    "sitc3_name": "Knitted or crocheted fabrics (including tubular, etc, fabrics)",
+    "nickname3": "Knits"
+  },
+  {
+    "sitc3": "656",
+    "sitc3_name": "Tulle, lace, embroidery, ribbons, trimmings and other small wares",
+    "nickname3": "Lace & Trims"
+  },
+  {
+    "sitc3": "657",
+    "sitc3_name": "Special textile fabrics and related products",
+    "nickname3": "Special Fabrics"
+  },
+  {
+    "sitc3": "658",
+    "sitc3_name": "Made-up articles, wholly or chiefly of textile materials, nes",
+    "nickname3": "Made‑Up Textiles"
+  },
+  {
+    "sitc3": "659",
+    "sitc3_name": "Floor coverings, etc",
+    "nickname3": "Floor Coverings"
+  },
+  {
+    "sitc3": "661",
+    "sitc3_name": "Lime, cement, and fabricated construction materials",
+    "nickname3": "Cement"
+  },
+  {
+    "sitc3": "662",
+    "sitc3_name": "Clay and refractory construction materials",
+    "nickname3": "Clay Materials"
+  },
+  {
+    "sitc3": "663",
+    "sitc3_name": "Mineral manufactures, nes",
+    "nickname3": "Mineral Goods"
+  },
+  {
+    "sitc3": "664",
+    "sitc3_name": "Glass",
+    "nickname3": "Glass"
+  },
+  {
+    "sitc3": "665",
+    "sitc3_name": "Glassware",
+    "nickname3": "Glassware"
+  },
+  {
+    "sitc3": "666",
+    "sitc3_name": "Pottery",
+    "nickname3": "Pottery"
+  },
+  {
+    "sitc3": "667",
+    "sitc3_name": "Pearl, precious and semi-precious stones, unworked or worked",
+    "nickname3": "Precious Stones"
+  },
+  {
+    "sitc3": "671",
+    "sitc3_name": "Pig and sponge iron, spiegeleisen, etc, and ferro-alloys",
+    "nickname3": "Ferro‑Alloys"
+  },
+  {
+    "sitc3": "672",
+    "sitc3_name": "Ingots and other primary forms, of iron or steel",
+    "nickname3": "Iron Ingots"
+  },
+  {
+    "sitc3": "673",
+    "sitc3_name": "Iron and steel bars, rods, shapes and sections",
+    "nickname3": "Steel Bars"
+  },
+  {
+    "sitc3": "674",
+    "sitc3_name": "Universals, plates, and sheets, of iron or steel",
+    "nickname3": "Steel Sheets"
+  },
+  {
+    "sitc3": "675",
+    "sitc3_name": "Hoop and strip of iron or steel, hot-rolled or cold-rolled",
+    "nickname3": "Steel Strip"
+  },
+  {
+    "sitc3": "676",
+    "sitc3_name": "Rails and railway track construction materials, of iron or steel",
+    "nickname3": "Rails"
+  },
+  {
+    "sitc3": "677",
+    "sitc3_name": "Iron or steel wire (excluding wire rod), not insulated",
+    "nickname3": "Steel Wire"
+  },
+  {
+    "sitc3": "678",
+    "sitc3_name": "Tube, pipes and fittings, of iron or steel",
+    "nickname3": "Steel Pipes"
+  },
+  {
+    "sitc3": "679",
+    "sitc3_name": "Iron, steel casting, forging and stamping, in the rough state, nes",
+    "nickname3": "Castings"
+  },
+  {
+    "sitc3": "681",
+    "sitc3_name": "Silver, platinum and other metals of the platinum group",
+    "nickname3": "Platinum Metals"
+  },
+  {
+    "sitc3": "682",
+    "sitc3_name": "Copper",
+    "nickname3": "Copper"
+  },
+  {
+    "sitc3": "683",
+    "sitc3_name": "Nickel",
+    "nickname3": "Nickel"
+  },
+  {
+    "sitc3": "684",
+    "sitc3_name": "Aluminium",
+    "nickname3": "Aluminium"
+  },
+  {
+    "sitc3": "685",
+    "sitc3_name": "Lead",
+    "nickname3": "Lead"
+  },
+  {
+    "sitc3": "686",
+    "sitc3_name": "Zinc",
+    "nickname3": "Zinc"
+  },
+  {
+    "sitc3": "687",
+    "sitc3_name": "Tin",
+    "nickname3": "Tin"
+  },
+  {
+    "sitc3": "688",
+    "sitc3_name": "Uranium depleted in U235, thorium, and alloys, nes; waste and scrap",
+    "nickname3": "Nuclear Metals"
+  },
+  {
+    "sitc3": "689",
+    "sitc3_name": "Miscellaneous non-ferrous base metals, employed in metallurgy",
+    "nickname3": "NF Metals"
+  },
+  {
+    "sitc3": "691",
+    "sitc3_name": "Structures and parts, nes, of iron, steel or aluminium",
+    "nickname3": "Metal Structures"
+  },
+  {
+    "sitc3": "692",
+    "sitc3_name": "Metal containers for storage and transport",
+    "nickname3": "Metal Containers"
+  },
+  {
+    "sitc3": "693",
+    "sitc3_name": "Wire products (excluding insulated electrical wire); fencing grills",
+    "nickname3": "Wire Goods"
+  },
+  {
+    "sitc3": "694",
+    "sitc3_name": "Nails, screws, nuts, bolts, rivets, etc, of iron, steel or copper",
+    "nickname3": "Fasteners"
+  },
+  {
+    "sitc3": "695",
+    "sitc3_name": "Tools for use in the hand or in machines",
+    "nickname3": "Tools"
+  },
+  {
+    "sitc3": "696",
+    "sitc3_name": "Cutlery",
+    "nickname3": "Cutlery"
+  },
+  {
+    "sitc3": "697",
+    "sitc3_name": "Household equipment of base metal, nes",
+    "nickname3": "Metal Household"
+  },
+  {
+    "sitc3": "699",
+    "sitc3_name": "Manufactures of base metal, nes",
+    "nickname3": "Base Metal Goods"
+  },
+  {
+    "sitc3": "711",
+    "sitc3_name": "Steam boilers and auxiliary plant; and parts thereof, nes",
+    "nickname3": "Boilers"
+  },
+  {
+    "sitc3": "712",
+    "sitc3_name": "Steam engines, turbines",
+    "nickname3": "Turbines"
+  },
+  {
+    "sitc3": "713",
+    "sitc3_name": "Internal combustion piston engines, and parts thereof, nes",
+    "nickname3": "Combustion Engines"
+  },
+  {
+    "sitc3": "714",
+    "sitc3_name": "Engines and motors, non-electric; parts, nes; group 714, item 71888",
+    "nickname3": "Non‑Electric Engines"
+  },
+  {
+    "sitc3": "716",
+    "sitc3_name": "Rotating electric plant and parts thereof, nes",
+    "nickname3": "Generators"
+  },
+  {
+    "sitc3": "718",
+    "sitc3_name": "Other power generating machinery and parts thereof, nes",
+    "nickname3": "Power Machinery"
+  },
+  {
+    "sitc3": "721",
+    "sitc3_name": "Agricultural machinery (excluding tractors) and parts thereof, nes",
+    "nickname3": "Agr Machinery"
+  },
+  {
+    "sitc3": "722",
+    "sitc3_name": "Tractors (other than those falling in heading 74411 and 7832)",
+    "nickname3": "Tractors"
+  },
+  {
+    "sitc3": "723",
+    "sitc3_name": "Civil engineering, contractors' plant and equipment and parts, nes",
+    "nickname3": "Civil Eng Equip"
+  },
+  {
+    "sitc3": "724",
+    "sitc3_name": "Textile and leather machinery, and parts thereof, nes",
+    "nickname3": "Textile Machinery"
+  },
+  {
+    "sitc3": "725",
+    "sitc3_name": "Paper and paper manufacture machinery, and parts thereof, nes",
+    "nickname3": "Paper Machinery"
+  },
+  {
+    "sitc3": "726",
+    "sitc3_name": "Printing, bookbinding machinery, and parts thereof, nes",
+    "nickname3": "Printing Machinery"
+  },
+  {
+    "sitc3": "727",
+    "sitc3_name": "Food-processing machines (non-domestic) and parts thereof, nes",
+    "nickname3": "Food Machinery"
+  },
+  {
+    "sitc3": "728",
+    "sitc3_name": "Other machinery, equipment, for specialized industries; parts nes",
+    "nickname3": "Special Machinery"
+  },
+  {
+    "sitc3": "736",
+    "sitc3_name": "Metalworking machine-tools, parts and accessories thereof, nes",
+    "nickname3": "Machine Tools"
+  },
+  {
+    "sitc3": "737",
+    "sitc3_name": "Metalworking machinery (other than machine-tools), and parts, nes",
+    "nickname3": "Metalworking Equip"
+  },
+  {
+    "sitc3": "741",
+    "sitc3_name": "Heating and cooling equipment and parts thereof, nes",
+    "nickname3": "HVAC"
+  },
+  {
+    "sitc3": "742",
+    "sitc3_name": "Pumps for liquids; liquid elevators; and parts thereof, nes",
+    "nickname3": "Liquid Pumps"
+  },
+  {
+    "sitc3": "743",
+    "sitc3_name": "Pumps, compressors; centrifuges; filtering apparatus; etc, parts",
+    "nickname3": "Compressors"
+  },
+  {
+    "sitc3": "744",
+    "sitc3_name": "Mechanical handling equipment, and parts thereof, nes",
+    "nickname3": "Handling Equip"
+  },
+  {
+    "sitc3": "745",
+    "sitc3_name": "Other non-electric machinery, tools and mechanical apparatus, nes",
+    "nickname3": "Other Machinery"
+  },
+  {
+    "sitc3": "749",
+    "sitc3_name": "Non-electric parts and accessories of machinery, nes",
+    "nickname3": "Machinery Parts"
+  },
+  {
+    "sitc3": "751",
+    "sitc3_name": "Office machines",
+    "nickname3": "Office Machines"
+  },
+  {
+    "sitc3": "752",
+    "sitc3_name": "Automatic data processing machines and units thereof",
+    "nickname3": "Computers"
+  },
+  {
+    "sitc3": "759",
+    "sitc3_name": "Parts, nes of and accessories for machines of headings 751 or 752",
+    "nickname3": "Computer Parts"
+  },
+  {
+    "sitc3": "761",
+    "sitc3_name": "Television receivers",
+    "nickname3": "TVs"
+  },
+  {
+    "sitc3": "762",
+    "sitc3_name": "Radio-broadcast receivers",
+    "nickname3": "Radios"
+  },
+  {
+    "sitc3": "763",
+    "sitc3_name": "Gramophones, dictating machines and other sound recorders",
+    "nickname3": "Sound Equip"
+  },
+  {
+    "sitc3": "764",
+    "sitc3_name": "Telecommunication equipment, nes; parts and accessories, nes",
+    "nickname3": "Telecom"
+  },
+  {
+    "sitc3": "771",
+    "sitc3_name": "Electric power machinery, and parts thereof, nes",
+    "nickname3": "Power Equip"
+  },
+  {
+    "sitc3": "772",
+    "sitc3_name": "Electrical apparatus for making and breaking electrical circuits",
+    "nickname3": "Switchgear"
+  },
+  {
+    "sitc3": "773",
+    "sitc3_name": "Equipment for distribution of electricity",
+    "nickname3": "Distribution Equip"
+  },
+  {
+    "sitc3": "774",
+    "sitc3_name": "Electro-medical and radiological equipment",
+    "nickname3": "Med Electronics"
+  },
+  {
+    "sitc3": "775",
+    "sitc3_name": "Household type equipment, nes",
+    "nickname3": "Home Electronics"
+  },
+  {
+    "sitc3": "776",
+    "sitc3_name": "Thermionic, microcircuits, transistors, valves, etc",
+    "nickname3": "Semiconductors"
+  },
+  {
+    "sitc3": "778",
+    "sitc3_name": "Electrical machinery and apparatus, nes",
+    "nickname3": "Electrical Equip"
+  },
+  {
+    "sitc3": "781",
+    "sitc3_name": "Passenger motor vehicles (excluding buses)",
+    "nickname3": "Cars"
+  },
+  {
+    "sitc3": "782",
+    "sitc3_name": "Lorries and special purposes motor vehicles",
+    "nickname3": "Lorries"
+  },
+  {
+    "sitc3": "783",
+    "sitc3_name": "Road motor vehicles, nes",
+    "nickname3": "Other Vehicles"
+  },
+  {
+    "sitc3": "784",
+    "sitc3_name": "Motor vehicle parts and accessories, nes",
+    "nickname3": "Auto Parts"
+  },
+  {
+    "sitc3": "785",
+    "sitc3_name": "Cycles, scooters, motorized or not; invalid carriages",
+    "nickname3": "Bikes"
+  },
+  {
+    "sitc3": "786",
+    "sitc3_name": "Trailers, and other vehicles, not motorized, nes",
+    "nickname3": "Trailers"
+  },
+  {
+    "sitc3": "791",
+    "sitc3_name": "Railway vehicles and associated equipment",
+    "nickname3": "Rail"
+  },
+  {
+    "sitc3": "792",
+    "sitc3_name": "Aircraft and associated equipment, and parts thereof, nes",
+    "nickname3": "Aircraft"
+  },
+  {
+    "sitc3": "793",
+    "sitc3_name": "Ships, boats and floating structures",
+    "nickname3": "Ships"
+  },
+  {
+    "sitc3": "812",
+    "sitc3_name": "Sanitary, plumbing, heating, lighting fixtures and fittings, nes",
+    "nickname3": "Fixtures"
+  },
+  {
+    "sitc3": "821",
+    "sitc3_name": "Furniture and parts thereof",
+    "nickname3": "Furniture"
+  },
+  {
+    "sitc3": "831",
+    "sitc3_name": "Travel goods, handbags etc, of leather, plastics, textile, others",
+    "nickname3": "Travel Goods"
+  },
+  {
+    "sitc3": "842",
+    "sitc3_name": "Men's and boys' outerwear, textile fabrics not knitted or crocheted",
+    "nickname3": "Menswear"
+  },
+  {
+    "sitc3": "843",
+    "sitc3_name": "Womens, girls, infants outerwear, textile, not knitted or crocheted",
+    "nickname3": "Womenswear"
+  },
+  {
+    "sitc3": "844",
+    "sitc3_name": "Under garments of textile fabrics, not knitted or crocheted",
+    "nickname3": "Underwear Woven"
+  },
+  {
+    "sitc3": "845",
+    "sitc3_name": "Outerwear knitted or crocheted, not elastic nor rubberized",
+    "nickname3": "Outerwear Knit"
+  },
+  {
+    "sitc3": "846",
+    "sitc3_name": "Under-garments, knitted or crocheted",
+    "nickname3": "Underwear Knit"
+  },
+  {
+    "sitc3": "847",
+    "sitc3_name": "Clothing accessories, of textile fabrics, nes",
+    "nickname3": "Accessories"
+  },
+  {
+    "sitc3": "848",
+    "sitc3_name": "Articles of apparel, clothing accessories, non-textile, headgear",
+    "nickname3": "Headgear"
+  },
+  {
+    "sitc3": "851",
+    "sitc3_name": "Footwear",
+    "nickname3": "Footwear"
+  },
+  {
+    "sitc3": "871",
+    "sitc3_name": "Optical instruments and apparatus",
+    "nickname3": "Optics"
+  },
+  {
+    "sitc3": "872",
+    "sitc3_name": "Medical instruments and appliances, nes",
+    "nickname3": "Med Instruments"
+  },
+  {
+    "sitc3": "873",
+    "sitc3_name": "Meters and counters, nes",
+    "nickname3": "Meters"
+  },
+  {
+    "sitc3": "874",
+    "sitc3_name": "Measuring, checking, analysis, controlling instruments, nes, parts",
+    "nickname3": "Measuring Equip"
+  },
+  {
+    "sitc3": "881",
+    "sitc3_name": "Photographic apparatus and equipment, nes",
+    "nickname3": "Photo Equip"
+  },
+  {
+    "sitc3": "882",
+    "sitc3_name": "Photographic and cinematographic supplies",
+    "nickname3": "Photo Supplies"
+  },
+  {
+    "sitc3": "883",
+    "sitc3_name": "Cinematograph film, exposed and developed",
+    "nickname3": "Film"
+  },
+  {
+    "sitc3": "884",
+    "sitc3_name": "Optical goods nes",
+    "nickname3": "Optical Goods"
+  },
+  {
+    "sitc3": "885",
+    "sitc3_name": "Watches and clocks",
+    "nickname3": "Watches"
+  },
+  {
+    "sitc3": "892",
+    "sitc3_name": "Printed matter",
+    "nickname3": "Printed Matter"
+  },
+  {
+    "sitc3": "893",
+    "sitc3_name": "Articles, nes of plastic materials",
+    "nickname3": "Plastics"
+  },
+  {
+    "sitc3": "894",
+    "sitc3_name": "Baby carriages, toys, games and sporting goods",
+    "nickname3": "Toys"
+  },
+  {
+    "sitc3": "895",
+    "sitc3_name": "Office and stationary supplies, nes",
+    "nickname3": "Stationery"
+  },
+  {
+    "sitc3": "896",
+    "sitc3_name": "Works of art, collectors' pieces and antiques",
+    "nickname3": "Art"
+  },
+  {
+    "sitc3": "897",
+    "sitc3_name": "Gold, silver ware, jewelry and articles of precious materials, nes",
+    "nickname3": "Jewelry"
+  },
+  {
+    "sitc3": "898",
+    "sitc3_name": "Musical instruments, parts and accessories thereof",
+    "nickname3": "Music Instruments"
+  },
+  {
+    "sitc3": "899",
+    "sitc3_name": "Other miscellaneous manufactured articles, nes",
+    "nickname3": "Misc Goods"
+  },
+  {
+    "sitc3": "911",
+    "sitc3_name": "Postal packages not classified according to kind",
+    "nickname3": "Postal"
+  },
+  {
+    "sitc3": "931",
+    "sitc3_name": "Special transactions, commodity not classified according to class",
+    "nickname3": "Special"
+  },
+  {
+    "sitc3": "941",
+    "sitc3_name": "Animals, live, nes, (including zoo animals, pets, insects, etc)",
+    "nickname3": "Other Animals"
+  },
+  {
+    "sitc3": "951",
+    "sitc3_name": "Armoured fighting vehicles, war firearms, ammunition, parts, nes",
+    "nickname3": "Arms"
+  },
+  {
+    "sitc3": "961",
+    "sitc3_name": "Coin (other than gold coin), not being legal tender",
+    "nickname3": "Coins"
+  },
+  {
+    "sitc3": "971",
+    "sitc3_name": "Gold, non-monetary (excluding gold ores and concentrates)",
+    "nickname3": "Gold"
+  },
+  {
+    "sitc3": "XXX",
+    "sitc3_name": "NA",
+    "nickname3": "NA"
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "contract_name": "shapefile_package_contract",
+  "version": "1.0",
+  "created_on": "2026-04-27",
+  "status": "active",
+  "purpose": {
+    "summary": "Reusable contract for canonical shapefile-based geospatial datasets.",
+    "scope": [
+      "Defines minimum structural requirements for publishing shapefile packages in geodatarep.",
+      "Applies to modern, historical, and mixed-period geometry layer packages.",
+      "Defines validation, immutability, metadata, and downstream-use requirements.",
+      "Keeps dataset-specific layer paths and layer roles out of the contract and in dataset metadata."
+    ],
+    "non_goals": [
+      "Does not define one universal geometry source for all map tasks.",
+      "Does not prescribe one fixed join key across all shapefiles.",
+      "Does not contain dataset-specific absolute file paths."
+    ]
+  },
+  "required_package_structure": {
+    "canonical_root_rule": "Each published shapefile package must live under data/canonical/geospatial/{dataset_id}/{version}/.",
+    "layer_directory_rule": "Each logical geospatial layer must live in its own directory.",
+    "required_dataset_metadata": "metadata.json must exist at the root of each canonical geospatial package.",
+    "required_layer_sidecars": [
+      ".shp",
+      ".shx",
+      ".dbf",
+      ".prj"
+    ],
+    "optional_layer_sidecars": [
+      ".cpg",
+      ".fix",
+      ".qix",
+      ".sbn",
+      ".sbx",
+      ".html",
+      ".txt"
+    ]
+  },
+  "metadata_requirements": {
+    "dataset_fields": [
+      "dataset_id",
+      "version",
+      "status",
+      "canonical_root",
+      "source.original_path",
+      "published_on",
+      "layers"
+    ],
+    "layer_fields": [
+      "layer_id",
+      "title",
+      "role",
+      "path",
+      "geometry_type",
+      "coverage",
+      "recommended_use",
+      "required_sidecars"
+    ],
+    "path_rule": "Dataset metadata may contain repository-relative paths and optional absolute local paths. Contracts must remain path-neutral."
+  },
+  "immutability_rules": [
+    "Published canonical shapefile packages must not be edited in place.",
+    "A correction to any sidecar file requires a new dataset version.",
+    "All sidecar files for a layer must be versioned together.",
+    "Original source files must not be modified during ingestion."
+  ],
+  "validation_rules": [
+    "Every declared layer must include .shp, .shx, .dbf, and .prj files.",
+    "Every declared path in dataset metadata must resolve within the canonical package root.",
+    "Every shapefile must be readable by standard geospatial tooling.",
+    "Metadata must identify intended layer roles and known limitations.",
+    "No map workflow may silently drop unmatched analytical records.",
+    "Map joins must produce diagnostics for matched, unmatched, manually resolved, and intentionally excluded records."
+  ],
+  "join_strategy_rules": [
+    "Do not assume analytical country codes match geometry attributes perfectly.",
+    "Inspect shapefile attribute tables before choosing a join key.",
+    "Document the selected geometry key for each workflow.",
+    "Document manual mappings and lineage assumptions.",
+    "Use historical geometries for historical map tasks when modern boundaries would misrepresent the period."
+  ],
+  "downstream_access": {
+    "mode": "read_only",
+    "rule": "Downstream projects must read from data/canonical/geospatial and must not write derived outputs into geodatarep."
+  }
+}

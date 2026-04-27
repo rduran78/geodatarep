@@ -1,0 +1,92 @@
+{
+  "contract_name": "centroid_dynamic_contract",
+  "version": "1.0",
+  "status": "active",
+  "dataset_id": "centroid_dynamic",
+  "canonical_path": "data/canonical/centroid/centroid_dynamic.csv",
+  "metadata_path": "data/canonical/centroid/centroid_dynamic_metadata.yaml",
+  "purpose": "Defines publication expectations for the canonical dynamic year-ISO centroid dataset.",
+  "file_inventory_rules": {
+    "required_files": [
+      "centroid_dynamic.csv",
+      "centroid_dynamic_metadata.yaml"
+    ],
+    "required_reference_files": [
+      "data/canonical/reference/geoanalis_reference/historical_geography/historical_jurisdiction_centroid_rules_v1_0.json"
+    ],
+    "allowed_extensions": [
+      ".csv",
+      ".yaml",
+      ".json"
+    ]
+  },
+  "schema_rules": {
+    "required_columns": [
+      "year",
+      "iso",
+      "lat",
+      "lon",
+      "note",
+      "source"
+    ],
+    "column_order_required": true,
+    "primary_key": [
+      "year",
+      "iso"
+    ],
+    "allowed_source_values": [
+      "historic",
+      "natural_earth",
+      "alternative_geospatial",
+      "missing"
+    ],
+    "coordinate_rules": [
+      "Rows with source equal to missing must have null lat and lon.",
+      "Rows with source not equal to missing must have non-null lat and lon.",
+      "Latitude values must be between -90 and 90 when non-null.",
+      "Longitude values must be between -180 and 180 when non-null."
+    ]
+  },
+  "semantic_rules": {
+    "grain": "one row per year and ISO code",
+    "temporal_coverage": {
+      "start": 1962,
+      "end": 2024
+    },
+    "source_priority": [
+      "historic",
+      "natural_earth",
+      "alternative_geospatial",
+      "missing"
+    ],
+    "historical_override_rule": "Historical centroids override other sources only for exact year-ISO rows with non-null historical coordinates.",
+    "traceability_rule": "The note field must document the selected coordinate source or state no centroid available for missing rows."
+  },
+  "known_exceptions": [
+    {
+      "iso": "ANS",
+      "years": "2015-2024",
+      "source": "missing",
+      "reason": "Netherlands Antilles dissolved in 2010; no historical rule extends ANS centroids beyond explicit ANT coverage."
+    }
+  ],
+  "immutability_rules": [
+    "The canonical CSV and metadata must not be edited in place.",
+    "Corrections require a new canonical centroid version.",
+    "Historical mapping rule changes require a new historical geography rules version and a new centroid publication."
+  ],
+  "validation_rules": [
+    "centroid_dynamic.csv must exist and be readable as CSV.",
+    "centroid_dynamic_metadata.yaml must exist.",
+    "historical_jurisdiction_centroid_rules_v1_0.json must exist and be parseable JSON.",
+    "The CSV must contain exactly the required columns in the required order.",
+    "No duplicate year-ISO keys are allowed.",
+    "Source values must be limited to the allowed source set.",
+    "Coordinate nullability and coordinate ranges must satisfy schema_rules.",
+    "Known missing rows must be documented in metadata."
+  ],
+  "downstream_access": {
+    "mode": "read_only",
+    "preferred_path": "data/canonical/centroid/centroid_dynamic.csv"
+  }
+}

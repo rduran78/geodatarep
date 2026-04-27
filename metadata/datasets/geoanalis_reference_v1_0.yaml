@@ -1,0 +1,65 @@
+dataset_id: "geoanalis_reference"
+title: "Canonical Geoanalisis Reference Definitions"
+domain: "reference"
+version: "v1_0"
+status: "active"
+steward: "Geoanalisis reference data"
+created_on: "2026-04-27"
+published_on: "2026-04-27"
+
+description: "Canonical JSON reference definitions copied or converted from approved Geoanalisis reference files."
+
+source:
+  source_name: "Geoanalis_Data reference"
+  original_path: "C:\\Python\\Geoanalis_Data\\reference"
+  repository_raw_path: "data/raw/reference/geoanalis_reference/2026_04_27/original"
+  copied_on: "2026-04-27"
+  copy_method: "robocopy"
+  source_modified: false
+
+canonical:
+  repository_path: "data/canonical/reference/geoanalis_reference/v1_0/json"
+  file_format: "json"
+  partitioning: "one file per reference definition"
+  grain: "reference definition"
+  temporal_coverage: "not applicable"
+  spatial_coverage: "varies by reference file"
+
+contracts:
+  - path: "contracts/reference/geoanalis_reference_contract_v1_0.json"
+    required: true
+
+validation:
+  status: "registered"
+  checks:
+    - name: "json source copied"
+      status: "passed"
+      notes: "JSON definitions copied into canonical location; country_code_iso.json was generated from raw country_code_iso.txt; codes.json and descripcion_tabla_blocks.json were converted from approved CSV reference files."
+    - name: "original source evidence copied"
+      status: "passed"
+      notes: "Original CSV, TXT, and XLSX reference evidence copied into data/raw."
+    - name: "json parse validation"
+      status: "pending"
+      notes: "A formal validation script should parse every JSON file before release tagging."
+
+provenance:
+  source_mapping_path: "metadata/provenance/source_mapping_2026_04_27.md"
+  upstream_version: "source snapshot 2026_04_27"
+  transformation_summary: "Most files were copied as JSON; country_code_iso.json, codes.json, and descripcion_tabla_blocks.json were converted from approved text or CSV reference files into JSON."
+  raw_copy_retained: true
+  raw_copy_rationale: "Original non-JSON evidence is retained because canonical publication uses standardized JSON definitions."
+
+usage:
+  read_only: true
+  intended_consumers:
+    - "downstream analytical projects"
+  access_notes: "Use JSON files under data/canonical/reference."
+
+deprecation:
+  deprecated: false
+  deprecated_on: null
+  replacement_dataset: null
+  reason: null
+
+known_limitations:
+  - "codes.json and descripcion_tabla_blocks.json preserve source CSV columns as JSON records without semantic normalization."

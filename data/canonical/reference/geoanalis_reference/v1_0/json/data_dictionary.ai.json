@@ -1,0 +1,335 @@
+﻿{
+    "dictionary_name":  "Geoanalis Reference Data Dictionary",
+    "version":  "1.0",
+    "format_rationale":  "Structured JSON was chosen because it is easy for LLMs, scripts, and retrieval pipelines to parse without extra markdown cleanup.",
+    "base_path":  "C:/Python/geodatarep/data/canonical/reference/geoanalis_reference/v1_0/json",
+    "domain_summary":  "Reference dictionaries for country codes, SITC Rev.2 product classification, trade bloc membership, and UN regional groupings.",
+    "global_join_guidance":  {
+                                 "country_keys":  [
+                                                      "country_code",
+                                                      "ISO3",
+                                                      "ISO-alpha3 Code"
+                                                  ],
+                                 "product_keys":  [
+                                                      "sitc2",
+                                                      "sitc3",
+                                                      "sitc4"
+                                                  ],
+                                 "time_fields":  [
+                                                     "Start",
+                                                     "End"
+                                                 ],
+                                 "notes":  [
+                                               "Use ISO3 and ISO-alpha3 Code as equivalent country identifiers after renaming to a common canonical key.",
+                                               "Treat SITC codes as strings, not integers, because leading zeros are meaningful.",
+                                               "In trade_blocks_01.json, End = max means an open-ended or current membership period."
+                                           ]
+                             },
+    "datasets":  [
+                     {
+                         "file_name":  "sitc2-2digit.json",
+                         "relative_path":  "sitc2-2digit.json",
+                         "row_count":  70,
+                         "entity_grain":  "One row per 2-digit SITC Rev.2 product group.",
+                         "category":  "product_taxonomy",
+                         "purpose":  "Maps 2-digit SITC Rev.2 codes to official product group names and short nicknames.",
+                         "recommended_ai_use":  [
+                                                    "Commodity sector labeling",
+                                                    "Broad product aggregation",
+                                                    "Feature engineering for trade composition"
+                                                ],
+                         "primary_key":  [
+                                             "sitc2"
+                                         ],
+                         "fields":  [
+                                        {
+                                            "name":  "sitc2",
+                                            "type":  "string",
+                                            "description":  "2-digit SITC Rev.2 code. Preserve leading zeros."
+                                        },
+                                        {
+                                            "name":  "sitc2_name",
+                                            "type":  "string",
+                                            "description":  "Official or near-official description of the 2-digit product group."
+                                        },
+                                        {
+                                            "name":  "nickname2",
+                                            "type":  "string",
+                                            "description":  "Short human-friendly label for the 2-digit group."
+                                        }
+                                    ]
+                     },
+                     {
+                         "file_name":  "sitc2-3digit.json",
+                         "relative_path":  "sitc2-3digit.json",
+                         "row_count":  240,
+                         "entity_grain":  "One row per 3-digit SITC Rev.2 product group.",
+                         "category":  "product_taxonomy",
+                         "purpose":  "Maps 3-digit SITC Rev.2 codes to detailed product group names and short nicknames.",
+                         "recommended_ai_use":  [
+                                                    "Mid-level commodity classification",
+                                                    "Trade basket profiling",
+                                                    "More precise labeling than 2-digit SITC"
+                                                ],
+                         "primary_key":  [
+                                             "sitc3"
+                                         ],
+                         "fields":  [
+                                        {
+                                            "name":  "sitc3",
+                                            "type":  "string",
+                                            "description":  "3-digit SITC Rev.2 code. Preserve leading zeros."
+                                        },
+                                        {
+                                            "name":  "sitc3_name",
+                                            "type":  "string",
+                                            "description":  "Official or near-official description of the 3-digit product group."
+                                        },
+                                        {
+                                            "name":  "nickname3",
+                                            "type":  "string",
+                                            "description":  "Short human-friendly label for the 3-digit group."
+                                        }
+                                    ]
+                     },
+                     {
+                         "file_name":  "sitc2-4digit.json",
+                         "relative_path":  "sitc2-4digit.json",
+                         "row_count":  786,
+                         "entity_grain":  "One row per 4-digit SITC Rev.2 product class.",
+                         "category":  "product_taxonomy",
+                         "purpose":  "Maps 4-digit SITC Rev.2 codes to detailed product class names and short nicknames.",
+                         "recommended_ai_use":  [
+                                                    "Fine-grained product lookup",
+                                                    "Detailed commodity tagging",
+                                                    "Rollup from product detail to broader SITC families"
+                                                ],
+                         "primary_key":  [
+                                             "sitc4"
+                                         ],
+                         "fields":  [
+                                        {
+                                            "name":  "sitc4",
+                                            "type":  "string",
+                                            "description":  "4-digit SITC Rev.2 code. Preserve leading zeros."
+                                        },
+                                        {
+                                            "name":  "sitc4_name",
+                                            "type":  "string",
+                                            "description":  "Official or near-official description of the 4-digit product class."
+                                        },
+                                        {
+                                            "name":  "nickname4",
+                                            "type":  "string",
+                                            "description":  "Short human-friendly label for the 4-digit class."
+                                        }
+                                    ]
+                     },
+                     {
+                         "file_name":  "trade_blocks_01.json",
+                         "relative_path":  "trade_blocks_01.json",
+                         "row_count":  173,
+                         "entity_grain":  "One country-bloc membership row per country and bloc, typically representing current or open-ended membership.",
+                         "category":  "trade_bloc_membership",
+                         "purpose":  "Current or general trade-bloc membership reference, including analytical, geopolitical, and institutional blocs.",
+                         "recommended_ai_use":  [
+                                                    "Assigning countries to trade blocs",
+                                                    "Current/open-ended bloc membership lookup",
+                                                    "Building bloc-level features for trade analysis"
+                                                ],
+                         "primary_key":  [
+                                             "ISO3",
+                                             "Block_Code",
+                                             "Start"
+                                         ],
+                         "join_keys":  [
+                                           "ISO3",
+                                           "Acronym",
+                                           "Block_Code"
+                                       ],
+                         "fields":  [
+                                        {
+                                            "name":  "Country",
+                                            "type":  "string",
+                                            "description":  "Country name associated with the membership row."
+                                        },
+                                        {
+                                            "name":  "ISO3",
+                                            "type":  "string",
+                                            "description":  "Three-letter country code."
+                                        },
+                                        {
+                                            "name":  "Acronym",
+                                            "type":  "string",
+                                            "description":  "Short bloc label such as AfCFTA."
+                                        },
+                                        {
+                                            "name":  "Bloc Full Name",
+                                            "type":  "string",
+                                            "description":  "Expanded trade bloc name."
+                                        },
+                                        {
+                                            "name":  "Block_Code",
+                                            "type":  "string",
+                                            "description":  "Compact internal bloc code."
+                                        },
+                                        {
+                                            "name":  "Type",
+                                            "type":  "string",
+                                            "description":  "Bloc class.",
+                                            "examples":  [
+                                                             "analytical",
+                                                             "geopolitical",
+                                                             "institutional"
+                                                         ]
+                                        },
+                                        {
+                                            "name":  "Start",
+                                            "type":  "string_year",
+                                            "description":  "Membership start year."
+                                        },
+                                        {
+                                            "name":  "End",
+                                            "type":  "string_year_or_max",
+                                            "description":  "Membership end year, or max for open-ended/current membership."
+                                        }
+                                    ],
+                         "quality_notes":  [
+                                               "End values mix numeric years with the sentinel value max.",
+                                               "Useful as a current-state lookup, but historical intervals are better represented in trade_blocks_02_historic.json."
+                                           ]
+                     },
+                     {
+                         "file_name":  "trade_blocks_02_historic.json",
+                         "relative_path":  "trade_blocks_02_historic.json",
+                         "row_count":  159,
+                         "entity_grain":  "One country-bloc membership interval per country and bloc for a bounded time range.",
+                         "category":  "trade_bloc_membership",
+                         "purpose":  "Historical trade-bloc membership table with explicit start and end years for time-aware analysis.",
+                         "recommended_ai_use":  [
+                                                    "Historical trade-bloc assignment by year",
+                                                    "Event-study and panel alignment",
+                                                    "Time-aware regional or bloc aggregation"
+                                                ],
+                         "primary_key":  [
+                                             "ISO3",
+                                             "Block_Code",
+                                             "Start",
+                                             "End"
+                                         ],
+                         "join_keys":  [
+                                           "ISO3",
+                                           "Acronym",
+                                           "Block_Code"
+                                       ],
+                         "fields":  [
+                                        {
+                                            "name":  "Country",
+                                            "type":  "string",
+                                            "description":  "Country name associated with the membership interval."
+                                        },
+                                        {
+                                            "name":  "ISO3",
+                                            "type":  "string",
+                                            "description":  "Three-letter country code."
+                                        },
+                                        {
+                                            "name":  "Acronym",
+                                            "type":  "string",
+                                            "description":  "Short bloc label such as AfCFTA."
+                                        },
+                                        {
+                                            "name":  "Bloc Full Name",
+                                            "type":  "string",
+                                            "description":  "Expanded trade bloc name."
+                                        },
+                                        {
+                                            "name":  "Block_Code",
+                                            "type":  "string",
+                                            "description":  "Compact internal bloc code."
+                                        },
+                                        {
+                                            "name":  "Type",
+                                            "type":  "string",
+                                            "description":  "Bloc class.",
+                                            "examples":  [
+                                                             "analytical",
+                                                             "geopolitical",
+                                                             "institutional"
+                                                         ]
+                                        },
+                                        {
+                                            "name":  "Start",
+                                            "type":  "string_year",
+                                            "description":  "Membership start year."
+                                        },
+                                        {
+                                            "name":  "End",
+                                            "type":  "string_year",
+                                            "description":  "Membership end year."
+                                        }
+                                    ],
+                         "quality_notes":  [
+                                               "Better choice than trade_blocks_01.json when year-specific membership is needed.",
+                                               "Observed end years are bounded numeric strings rather than max."
+                                           ]
+                     },
+                     {
+                         "file_name":  "UN-Regions.json",
+                         "relative_path":  "UN-Regions.json",
+                         "row_count":  248,
+                         "entity_grain":  "One country-or-area to UN sub-region mapping row.",
+                         "category":  "regional_classification",
+                         "purpose":  "Maps countries and areas to UN sub-region codes and names.",
+                         "recommended_ai_use":  [
+                                                    "Regional grouping for descriptive statistics",
+                                                    "Country-to-region enrichment",
+                                                    "UN-compatible sub-region labeling"
+                                                ],
+                         "primary_key":  [
+                                             "ISO-alpha3 Code"
+                                         ],
+                         "join_keys":  [
+                                           "ISO-alpha3 Code",
+                                           "Country or Area"
+                                       ],
+                         "fields":  [
+                                        {
+                                            "name":  "ISO-alpha3 Code",
+                                            "type":  "string",
+                                            "description":  "UN/ISO-style alpha-3 country or area code."
+                                        },
+                                        {
+                                            "name":  "Country or Area",
+                                            "type":  "string",
+                                            "description":  "Country or territory name."
+                                        },
+                                        {
+                                            "name":  "Sub-region Code",
+                                            "type":  "string",
+                                            "description":  "UN sub-region code."
+                                        },
+                                        {
+                                            "name":  "Sub-region Name",
+                                            "type":  "string",
+                                            "description":  "UN sub-region label.",
+                                            "examples":  [
+                                                             "Northern Africa",
+                                                             "Sub-Saharan Africa",
+                                                             "Western Europe"
+                                                         ]
+                                        }
+                                    ],
+                         "quality_notes":  [
+                                               "Contains both sovereign countries and territories/areas.",
+                                               "Observed data covers 17 distinct sub-regions."
+                                           ]
+                     }
+                 ],
+    "recommended_pipeline_order":  [
+                                       "Use country_code_iso.json as the canonical ISO-style country-code lookup when attaching country names to country_code fields.",
+                                       "Use UN-Regions.json to attach a regional grouping to ISO3-style country records.",
+                                       "Use trade_blocks_02_historic.json for year-specific bloc membership; fall back to trade_blocks_01.json for current/open-ended membership logic.",
+                                       "Use sitc2-2digit.json, sitc2-3digit.json, or sitc2-4digit.json depending on the product granularity in the source trade data."
+                                   ]
+}

@@ -1,0 +1,249 @@
+ISO-alpha3 Code	Country or Area	Sub-region Code	Sub-region Name									
+DZA	Algeria	15	Northern Africa									
+EGY	Egypt	15	Northern Africa									
+LBY	Libya	15	Northern Africa									
+MAR	Morocco	15	Northern Africa									
+SDN	Sudan	15	Northern Africa									
+TUN	Tunisia	15	Northern Africa									
+ESH	Western Sahara	15	Northern Africa									
+IOT	British Indian Ocean Territory	202	Sub-Saharan Africa									
+BDI	Burundi	202	Sub-Saharan Africa									
+COM	Comoros	202	Sub-Saharan Africa									
+DJI	Djibouti	202	Sub-Saharan Africa									
+ERI	Eritrea	202	Sub-Saharan Africa									
+ETH	Ethiopia	202	Sub-Saharan Africa									
+ATF	French Southern Territories	202	Sub-Saharan Africa									
+KEN	Kenya	202	Sub-Saharan Africa									
+MDG	Madagascar	202	Sub-Saharan Africa									
+MWI	Malawi	202	Sub-Saharan Africa									
+MUS	Mauritius	202	Sub-Saharan Africa									
+MYT	Mayotte	202	Sub-Saharan Africa									
+MOZ	Mozambique	202	Sub-Saharan Africa									
+REU	RÇunion	202	Sub-Saharan Africa									
+RWA	Rwanda	202	Sub-Saharan Africa									
+SYC	Seychelles	202	Sub-Saharan Africa									
+SOM	Somalia	202	Sub-Saharan Africa									
+SSD	South Sudan	202	Sub-Saharan Africa									
+UGA	Uganda	202	Sub-Saharan Africa									
+TZA	United Republic of Tanzania	202	Sub-Saharan Africa									
+ZMB	Zambia	202	Sub-Saharan Africa									
+ZWE	Zimbabwe	202	Sub-Saharan Africa									
+AGO	Angola	202	Sub-Saharan Africa									
+CMR	Cameroon	202	Sub-Saharan Africa									
+CAF	Central African Republic	202	Sub-Saharan Africa									
+TCD	Chad	202	Sub-Saharan Africa									
+COG	Congo	202	Sub-Saharan Africa									
+COD	Democratic Republic of the Congo	202	Sub-Saharan Africa									
+GNQ	Equatorial Guinea	202	Sub-Saharan Africa									
+GAB	Gabon	202	Sub-Saharan Africa									
+STP	Sao Tome and Principe	202	Sub-Saharan Africa									
+BWA	Botswana	202	Sub-Saharan Africa									
+SWZ	Eswatini	202	Sub-Saharan Africa									
+LSO	Lesotho	202	Sub-Saharan Africa									
+NAM	Namibia	202	Sub-Saharan Africa									
+ZAF	South Africa	202	Sub-Saharan Africa									
+BEN	Benin	202	Sub-Saharan Africa									
+BFA	Burkina Faso	202	Sub-Saharan Africa									
+CPV	Cabo Verde	202	Sub-Saharan Africa									
+CIV	Cìte d?Ivoire	202	Sub-Saharan Africa									
+GMB	Gambia	202	Sub-Saharan Africa									
+GHA	Ghana	202	Sub-Saharan Africa									
+GIN	Guinea	202	Sub-Saharan Africa									
+GNB	Guinea-Bissau	202	Sub-Saharan Africa									
+LBR	Liberia	202	Sub-Saharan Africa									
+MLI	Mali	202	Sub-Saharan Africa									
+MRT	Mauritania	202	Sub-Saharan Africa									
+NER	Niger	202	Sub-Saharan Africa									
+NGA	Nigeria	202	Sub-Saharan Africa									
+SHN	Saint Helena	202	Sub-Saharan Africa									
+SEN	Senegal	202	Sub-Saharan Africa									
+SLE	Sierra Leone	202	Sub-Saharan Africa									
+TGO	Togo	202	Sub-Saharan Africa									
+AIA	Anguilla	419	Latin America and the Caribbean									
+ATG	Antigua and Barbuda	419	Latin America and the Caribbean									
+ABW	Aruba	419	Latin America and the Caribbean									
+BHS	Bahamas	419	Latin America and the Caribbean									
+BRB	Barbados	419	Latin America and the Caribbean									
+BES	"Bonaire, Sint Eustatius and Saba"	419	Latin America and the Caribbean									
+VGB	British Virgin Islands	419	Latin America and the Caribbean									
+CYM	Cayman Islands	419	Latin America and the Caribbean									
+CUB	Cuba	419	Latin America and the Caribbean									
+CUW	Curaáao	419	Latin America and the Caribbean									
+DMA	Dominica	419	Latin America and the Caribbean									
+DOM	Dominican Republic	419	Latin America and the Caribbean									
+GRD	Grenada	419	Latin America and the Caribbean									
+GLP	Guadeloupe	419	Latin America and the Caribbean									
+HTI	Haiti	419	Latin America and the Caribbean									
+JAM	Jamaica	419	Latin America and the Caribbean									
+MTQ	Martinique	419	Latin America and the Caribbean									
+MSR	Montserrat	419	Latin America and the Caribbean									
+PRI	Puerto Rico	419	Latin America and the Caribbean									
+BLM	Saint BarthÇlemy	419	Latin America and the Caribbean									
+KNA	Saint Kitts and Nevis	419	Latin America and the Caribbean									
+LCA	Saint Lucia	419	Latin America and the Caribbean									
+MAF	Saint Martin (French Part)	419	Latin America and the Caribbean									
+VCT	Saint Vincent and the Grenadines	419	Latin America and the Caribbean									
+SXM	Sint Maarten (Dutch part)	419	Latin America and the Caribbean									
+TTO	Trinidad and Tobago	419	Latin America and the Caribbean									
+TCA	Turks and Caicos Islands	419	Latin America and the Caribbean									
+VIR	United States Virgin Islands	419	Latin America and the Caribbean									
+BLZ	Belize	419	Latin America and the Caribbean									
+CRI	Costa Rica	419	Latin America and the Caribbean									
+SLV	El Salvador	419	Latin America and the Caribbean									
+GTM	Guatemala	419	Latin America and the Caribbean									
+HND	Honduras	419	Latin America and the Caribbean									
+MEX	Mexico	419	Latin America and the Caribbean									
+NIC	Nicaragua	419	Latin America and the Caribbean									
+PAN	Panama	419	Latin America and the Caribbean									
+ARG	Argentina	419	Latin America and the Caribbean									
+BOL	Bolivia (Plurinational State of)	419	Latin America and the Caribbean									
+BVT	Bouvet Island	419	Latin America and the Caribbean									
+BRA	Brazil	419	Latin America and the Caribbean									
+CHL	Chile	419	Latin America and the Caribbean									
+COL	Colombia	419	Latin America and the Caribbean									
+ECU	Ecuador	419	Latin America and the Caribbean									
+FLK	Falkland Islands (Malvinas)	419	Latin America and the Caribbean									
+GUF	French Guiana	419	Latin America and the Caribbean									
+GUY	Guyana	419	Latin America and the Caribbean									
+PRY	Paraguay	419	Latin America and the Caribbean									
+PER	Peru	419	Latin America and the Caribbean									
+SGS	South Georgia and the South Sandwich Islands	419	Latin America and the Caribbean									
+SUR	Suriname	419	Latin America and the Caribbean									
+URY	Uruguay	419	Latin America and the Caribbean									
+VEN	Venezuela (Bolivarian Republic of)	419	Latin America and the Caribbean									
+BMU	Bermuda	21	Northern America									
+CAN	Canada	21	Northern America									
+GRL	Greenland	21	Northern America									
+SPM	Saint Pierre and Miquelon	21	Northern America									
+USA	United States of America	21	Northern America									
+KAZ	Kazakhstan	143	Central Asia									
+KGZ	Kyrgyzstan	143	Central Asia									
+TJK	Tajikistan	143	Central Asia									
+TKM	Turkmenistan	143	Central Asia									
+UZB	Uzbekistan	143	Central Asia									
+CHN	China	30	Eastern Asia									
+HKG	"China, Hong Kong Special Administrative Region"	30	Eastern Asia									
+MAC	"China, Macao Special Administrative Region"	30	Eastern Asia									
+PRK	Democratic People's Republic of Korea	30	Eastern Asia									
+JPN	Japan	30	Eastern Asia									
+MNG	Mongolia	30	Eastern Asia									
+KOR	Republic of Korea	30	Eastern Asia									
+BRN	Brunei Darussalam	35	South-eastern Asia									
+KHM	Cambodia	35	South-eastern Asia									
+IDN	Indonesia	35	South-eastern Asia									
+LAO	Lao People's Democratic Republic	35	South-eastern Asia									
+MYS	Malaysia	35	South-eastern Asia									
+MMR	Myanmar	35	South-eastern Asia									
+PHL	Philippines	35	South-eastern Asia									
+SGP	Singapore	35	South-eastern Asia									
+THA	Thailand	35	South-eastern Asia									
+TLS	Timor-Leste	35	South-eastern Asia									
+VNM	Viet Nam	35	South-eastern Asia									
+AFG	Afghanistan	34	Southern Asia									
+BGD	Bangladesh	34	Southern Asia									
+BTN	Bhutan	34	Southern Asia									
+IND	India	34	Southern Asia									
+IRN	Iran (Islamic Republic of)	34	Southern Asia									
+MDV	Maldives	34	Southern Asia									
+NPL	Nepal	34	Southern Asia									
+PAK	Pakistan	34	Southern Asia									
+LKA	Sri Lanka	34	Southern Asia									
+ARM	Armenia	145	Western Asia									
+AZE	Azerbaijan	145	Western Asia									
+BHR	Bahrain	145	Western Asia									
+CYP	Cyprus	145	Western Asia									
+GEO	Georgia	145	Western Asia									
+IRQ	Iraq	145	Western Asia									
+ISR	Israel	145	Western Asia									
+JOR	Jordan	145	Western Asia									
+KWT	Kuwait	145	Western Asia									
+LBN	Lebanon	145	Western Asia									
+OMN	Oman	145	Western Asia									
+QAT	Qatar	145	Western Asia									
+SAU	Saudi Arabia	145	Western Asia									
+PSE	State of Palestine	145	Western Asia									
+SYR	Syrian Arab Republic	145	Western Asia									
+TUR	TÅrkiye	145	Western Asia									
+ARE	United Arab Emirates	145	Western Asia									
+YEM	Yemen	145	Western Asia									
+BLR	Belarus	151	Eastern Europe									
+BGR	Bulgaria	151	Eastern Europe									
+CZE	Czechia	151	Eastern Europe									
+HUN	Hungary	151	Eastern Europe									
+POL	Poland	151	Eastern Europe									
+MDA	Republic of Moldova	151	Eastern Europe									
+ROU	Romania	151	Eastern Europe									
+RUS	Russian Federation	151	Eastern Europe									
+SVK	Slovakia	151	Eastern Europe									
+UKR	Ukraine	151	Eastern Europe									
+ALA	èland Islands	154	Northern Europe									
+GGY	Guernsey	154	Northern Europe									
+JEY	Jersey	154	Northern Europe									
+	Sark	154	Northern Europe									
+DNK	Denmark	154	Northern Europe									
+EST	Estonia	154	Northern Europe									
+FRO	Faroe Islands	154	Northern Europe									
+FIN	Finland	154	Northern Europe									
+ISL	Iceland	154	Northern Europe									
+IRL	Ireland	154	Northern Europe									
+IMN	Isle of Man	154	Northern Europe									
+LVA	Latvia	154	Northern Europe									
+LTU	Lithuania	154	Northern Europe									
+NOR	Norway	154	Northern Europe									
+SJM	Svalbard and Jan Mayen Islands	154	Northern Europe									
+SWE	Sweden	154	Northern Europe									
+GBR	United Kingdom of Great Britain and Northern Ireland	154	Northern Europe									
+ALB	Albania	39	Southern Europe									
+AND	Andorra	39	Southern Europe									
+BIH	Bosnia and Herzegovina	39	Southern Europe									
+HRV	Croatia	39	Southern Europe									
+GIB	Gibraltar	39	Southern Europe									
+GRC	Greece	39	Southern Europe									
+VAT	Holy See	39	Southern Europe									
+ITA	Italy	39	Southern Europe									
+MLT	Malta	39	Southern Europe									
+MNE	Montenegro	39	Southern Europe									
+MKD	North Macedonia	39	Southern Europe									
+PRT	Portugal	39	Southern Europe									
+SMR	San Marino	39	Southern Europe									
+SRB	Serbia	39	Southern Europe									
+SVN	Slovenia	39	Southern Europe									
+ESP	Spain	39	Southern Europe									
+AUT	Austria	155	Western Europe									
+BEL	Belgium	155	Western Europe									
+FRA	France	155	Western Europe									
+DEU	Germany	155	Western Europe									
+LIE	Liechtenstein	155	Western Europe									
+LUX	Luxembourg	155	Western Europe									
+MCO	Monaco	155	Western Europe									
+NLD	Netherlands	155	Western Europe									
+CHE	Switzerland	155	Western Europe									
+AUS	Australia	53	Australia and New Zealand									
+CXR	Christmas Island	53	Australia and New Zealand									
+CCK	Cocos (Keeling) Islands	53	Australia and New Zealand									
+HMD	Heard Island and McDonald Islands	53	Australia and New Zealand									
+NZL	New Zealand	53	Australia and New Zealand									
+NFK	Norfolk Island	53	Australia and New Zealand									
+FJI	Fiji	54	Melanesia									
+NCL	New Caledonia	54	Melanesia									
+PNG	Papua New Guinea	54	Melanesia									
+SLB	Solomon Islands	54	Melanesia									
+VUT	Vanuatu	54	Melanesia									
+GUM	Guam	57	Micronesia									
+KIR	Kiribati	57	Micronesia									
+MHL	Marshall Islands	57	Micronesia									
+FSM	Micronesia (Federated States of)	57	Micronesia									
+NRU	Nauru	57	Micronesia									
+MNP	Northern Mariana Islands	57	Micronesia									
+PLW	Palau	57	Micronesia									
+UMI	United States Minor Outlying Islands	57	Micronesia									
+ASM	American Samoa	61	Polynesia									
+COK	Cook Islands	61	Polynesia									
+PYF	French Polynesia	61	Polynesia									
+NIU	Niue	61	Polynesia									
+PCN	Pitcairn	61	Polynesia									
+WSM	Samoa	61	Polynesia									
+TKL	Tokelau	61	Polynesia									
+TON	Tonga	61	Polynesia									
+TUV	Tuvalu	61	Polynesia									
+WLF	Wallis and Futuna Islands	61	Polynesia									

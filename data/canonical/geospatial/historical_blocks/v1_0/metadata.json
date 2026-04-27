@@ -1,0 +1,148 @@
+{
+  "dataset_id": "historical_blocks_geospatial",
+  "title": "Canonical Historical Blocks Geospatial Layers",
+  "domain": "geospatial",
+  "version": "v1_0",
+  "status": "active",
+  "published_on": "2026-04-27",
+  "canonical_root": "data/canonical/geospatial/historical_blocks/v1_0",
+  "absolute_canonical_root": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0",
+  "description": "Canonical geospatial layer package for modern and historical country-level mapping, including Natural Earth and CShapes shapefile layers.",
+  "source": {
+    "source_name": "Geoanalis_Data historical_blocks external geospatial layers",
+    "original_path": "C:\\Python\\Geoanalis_Data\\historical_blocks\\data\\external",
+    "copy_method": "robocopy",
+    "copied_on": "2026-04-27",
+    "source_modified": false
+  },
+  "contract": {
+    "path": "contracts/geospatial/shapefiles_contract_v1_0.json",
+    "contract_name": "shapefile_package_contract",
+    "version": "1.0"
+  },
+  "layers": [
+    {
+      "layer_id": "cshapes_cow",
+      "title": "CShapes COW 2.1",
+      "role": "Historical country boundaries using COW-oriented coding.",
+      "path": "data/canonical/geospatial/historical_blocks/v1_0/cshapes_cow/CShapes-COW-2.1.shp",
+      "absolute_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_cow\\CShapes-COW-2.1.shp",
+      "geometry_type": "polygon",
+      "coverage": "historical country boundaries",
+      "recommended_use": "Use for historical country maps when COW-compatible historical coding is required.",
+      "required_sidecars": [
+        "CShapes-COW-2.1.shp",
+        "CShapes-COW-2.1.shx",
+        "CShapes-COW-2.1.dbf",
+        "CShapes-COW-2.1.prj"
+      ],
+      "optional_sidecars": [
+        "CShapes-COW-2.1.fix"
+      ]
+    },
+    {
+      "layer_id": "cshapes_standard",
+      "title": "CShapes 2.1",
+      "role": "Historical country boundaries and lineage-aware mapping.",
+      "path": "data/canonical/geospatial/historical_blocks/v1_0/cshapes_standard/CShapes-2.1.shp",
+      "absolute_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+      "geometry_type": "polygon",
+      "coverage": "historical country boundaries",
+      "recommended_use": "Use as the default historical layer when mapping historical country boundaries.",
+      "required_sidecars": [
+        "CShapes-2.1.shp",
+        "CShapes-2.1.shx",
+        "CShapes-2.1.dbf",
+        "CShapes-2.1.prj"
+      ],
+      "optional_sidecars": [
+        "CShapes-2.1.fix"
+      ]
+    },
+    {
+      "layer_id": "ne_countries_10m",
+      "title": "Natural Earth Admin-0 Countries 10m",
+      "role": "Primary modern country geometry layer.",
+      "path": "data/canonical/geospatial/historical_blocks/v1_0/ne_countries_10m/ne_10m_admin_0_countries.shp",
+      "absolute_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+      "geometry_type": "polygon",
+      "coverage": "modern global country boundaries",
+      "recommended_use": "Use as the default modern country-level layer when sovereign country geometries are appropriate.",
+      "required_sidecars": [
+        "ne_10m_admin_0_countries.shp",
+        "ne_10m_admin_0_countries.shx",
+        "ne_10m_admin_0_countries.dbf",
+        "ne_10m_admin_0_countries.prj"
+      ],
+      "optional_sidecars": [
+        "ne_10m_admin_0_countries.cpg",
+        "ne_10m_admin_0_countries.README.html",
+        "ne_10m_admin_0_countries.VERSION.txt"
+      ]
+    },
+    {
+      "layer_id": "ne_countries_110m",
+      "title": "Natural Earth Admin-0 Countries 110m",
+      "role": "Lower-resolution modern country geometry layer.",
+      "path": "data/canonical/geospatial/historical_blocks/v1_0/ne_countries_110m/ne_110m_admin_0_countries.shp",
+      "absolute_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+      "geometry_type": "polygon",
+      "coverage": "modern global country boundaries",
+      "recommended_use": "Use for lightweight global maps where 10m detail is unnecessary.",
+      "required_sidecars": [
+        "ne_110m_admin_0_countries.shp",
+        "ne_110m_admin_0_countries.shx",
+        "ne_110m_admin_0_countries.dbf",
+        "ne_110m_admin_0_countries.prj"
+      ],
+      "optional_sidecars": [
+        "ne_110m_admin_0_countries.cpg",
+        "ne_110m_admin_0_countries.README.html",
+        "ne_110m_admin_0_countries.VERSION.txt"
+      ]
+    },
+    {
+      "layer_id": "ne_map_subunits",
+      "title": "Natural Earth Admin-0 Map Subunits 10m",
+      "role": "Modern country and subunit geometry layer for special sovereign and subunit cases.",
+      "path": "data/canonical/geospatial/historical_blocks/v1_0/ne_map_subunits/ne_10m_admin_0_map_subunits.shp",
+      "absolute_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+      "geometry_type": "polygon",
+      "coverage": "modern global country and map subunit boundaries",
+      "recommended_use": "Use when admin-0 country geometries over-aggregate overseas or special territories.",
+      "required_sidecars": [
+        "ne_10m_admin_0_map_subunits.shp",
+        "ne_10m_admin_0_map_subunits.shx",
+        "ne_10m_admin_0_map_subunits.dbf",
+        "ne_10m_admin_0_map_subunits.prj"
+      ],
+      "optional_sidecars": [
+        "ne_10m_admin_0_map_subunits.cpg",
+        "ne_10m_admin_0_map_subunits.README.html",
+        "ne_10m_admin_0_map_subunits.VERSION.txt"
+      ]
+    }
+  ],
+  "usage_guidance": {
+    "modern_default_layer": "ne_countries_10m",
+    "modern_subunit_fallback_layer": "ne_map_subunits",
+    "historical_default_layer": "cshapes_standard",
+    "historical_cow_layer": "cshapes_cow",
+    "iso_geospatial_sources": "data/canonical/geospatial/historical_blocks/v1_0/iso_geospatial_sources.json",
+    "join_rules": [
+      "Inspect layer attributes before selecting a join key.",
+      "Do not assume ISO3 fields are complete or directly compatible with analytical country codes.",
+      "Document unmatched analytical codes, manual mappings, and intentional exclusions."
+    ],
+    "known_special_cases_to_check": [
+      "France",
+      "Norway",
+      "Saudi Arabia",
+      "Yugoslavia / Serbia and Montenegro",
+      "Sudan / South Sudan",
+      "Ethiopia / Eritrea",
+      "Netherlands Antilles / Curacao / Aruba / Sint Maarten",
+      "USSR / post-Soviet states where relevant"
+    ]
+  }
+}

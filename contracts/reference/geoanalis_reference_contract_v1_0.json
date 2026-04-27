@@ -1,0 +1,40 @@
+{
+  "contract_name": "geoanalis_reference_contract",
+  "version": "1.0",
+  "status": "active",
+  "dataset_id": "geoanalis_reference",
+  "canonical_path": "data/canonical/reference/geoanalis_reference/v1_0/json",
+  "purpose": "Defines publication expectations for canonical Geoanalisis JSON reference definitions.",
+  "file_inventory_rules": {
+    "required_files": [
+      "codes.json",
+      "country_code_iso.json",
+      "data_dictionary.ai.json",
+      "descripcion_tabla_blocks.json",
+      "sitc2-2digit.json",
+      "sitc2-3digit.json",
+      "sitc2-4digit.json",
+      "trade_blocks_01.json",
+      "trade_blocks_02_historic.json",
+      "UN-Regions.json"
+    ],
+    "allowed_extensions": [
+      ".json"
+    ]
+  },
+  "immutability_rules": [
+    "Files in this canonical version must not be edited in place.",
+    "Corrections require a new canonical reference version.",
+    "Original source evidence must remain unchanged."
+  ],
+  "validation_rules": [
+    "Every required JSON file must exist.",
+    "Every JSON file must be parseable.",
+    "Changes to reference definitions must be published as a new version.",
+    "Original CSV, TXT, or XLSX evidence should remain in data/raw only."
+  ],
+  "downstream_access": {
+    "mode": "read_only",
+    "preferred_path": "data/canonical/reference/geoanalis_reference/v1_0/json"
+  }
+}

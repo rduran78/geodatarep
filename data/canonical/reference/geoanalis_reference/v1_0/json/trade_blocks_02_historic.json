@@ -1,0 +1,1592 @@
+[
+  {
+    "Country": "Algeria",
+    "ISO3": "DZA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Angola",
+    "ISO3": "AGO",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Benin",
+    "ISO3": "BEN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Botswana",
+    "ISO3": "BWA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Burkina Faso",
+    "ISO3": "BFA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Burundi",
+    "ISO3": "BDI",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Cabo Verde",
+    "ISO3": "CPV",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Cameroon",
+    "ISO3": "CMR",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Central African Rep.",
+    "ISO3": "CAF",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Chad",
+    "ISO3": "TCD",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Comoros",
+    "ISO3": "COM",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Congo DR",
+    "ISO3": "COD",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Congo Republic",
+    "ISO3": "COG",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Djibouti",
+    "ISO3": "DJI",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Egypt",
+    "ISO3": "EGY",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Equatorial Guinea",
+    "ISO3": "GNQ",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Eswatini",
+    "ISO3": "SWZ",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Ethiopia",
+    "ISO3": "ETH",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Gabon",
+    "ISO3": "GAB",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Gambia",
+    "ISO3": "GMB",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Ghana",
+    "ISO3": "GHA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Guinea",
+    "ISO3": "GIN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Guinea-Bissau",
+    "ISO3": "GNB",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Ivory Coast",
+    "ISO3": "CIV",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Kenya",
+    "ISO3": "KEN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Lesotho",
+    "ISO3": "LSO",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Liberia",
+    "ISO3": "LBR",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Libya",
+    "ISO3": "LBY",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Madagascar",
+    "ISO3": "MDG",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Malawi",
+    "ISO3": "MWI",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Mali",
+    "ISO3": "MLI",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Mauritania",
+    "ISO3": "MRT",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Mauritius",
+    "ISO3": "MUS",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Morocco",
+    "ISO3": "MAR",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Mozambique",
+    "ISO3": "MOZ",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Namibia",
+    "ISO3": "NAM",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Niger",
+    "ISO3": "NER",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Nigeria",
+    "ISO3": "NGA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Rwanda",
+    "ISO3": "RWA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Sao Tome & Principe",
+    "ISO3": "STP",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Senegal",
+    "ISO3": "SEN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Seychelles",
+    "ISO3": "SYC",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Sierra Leone",
+    "ISO3": "SLE",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Somalia",
+    "ISO3": "SOM",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "South Africa",
+    "ISO3": "ZAF",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "South Sudan",
+    "ISO3": "SSD",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Sudan",
+    "ISO3": "SDN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Tanzania",
+    "ISO3": "TZA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Togo",
+    "ISO3": "TGO",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Tunisia",
+    "ISO3": "TUN",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Uganda",
+    "ISO3": "UGA",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Zambia",
+    "ISO3": "ZMB",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Zimbabwe",
+    "ISO3": "ZWE",
+    "Acronym": "AfCFTA",
+    "Bloc Full Name": "African Continental Free Trade Area",
+    "Block_Code": "XAF",
+    "Type": "institutional",
+    "Start": "2019",
+    "End": "2026"
+  },
+  {
+    "Country": "Australia",
+    "ISO3": "AUS",
+    "Acronym": "APAC_DEV",
+    "Bloc Full Name": "Asia Pacific Developed Countries",
+    "Block_Code": "XAP",
+    "Type": "geopolitical",
+    "Start": "1962",
+    "End": "2026"
+  },
+  {
+    "Country": "Japan",
+    "ISO3": "JPN",
+    "Acronym": "APAC_DEV",
+    "Bloc Full Name": "Asia Pacific Developed Countries",
+    "Block_Code": "XAP",
+    "Type": "geopolitical",
+    "Start": "1962",
+    "End": "2026"
+  },
+  {
+    "Country": "New Zealand",
+    "ISO3": "NZL",
+    "Acronym": "APAC_DEV",
+    "Bloc Full Name": "Asia Pacific Developed Countries",
+    "Block_Code": "XAP",
+    "Type": "geopolitical",
+    "Start": "1962",
+    "End": "2026"
+  },
+  {
+    "Country": "South Korea",
+    "ISO3": "KOR",
+    "Acronym": "APAC_DEV",
+    "Bloc Full Name": "Asia Pacific Developed Countries",
+    "Block_Code": "XAP",
+    "Type": "geopolitical",
+    "Start": "1962",
+    "End": "2026"
+  },
+  {
+    "Country": "Taiwan",
+    "ISO3": "TWN",
+    "Acronym": "APAC_DEV",
+    "Bloc Full Name": "Asia Pacific Developed Countries",
+    "Block_Code": "XAP",
+    "Type": "geopolitical",
+    "Start": "1962",
+    "End": "2026"
+  },
+  {
+    "Country": "Brunei",
+    "ISO3": "BRN",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1984",
+    "End": "2026"
+  },
+  {
+    "Country": "Cambodia",
+    "ISO3": "KHM",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1999",
+    "End": "2026"
+  },
+  {
+    "Country": "Indonesia",
+    "ISO3": "IDN",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1967",
+    "End": "2026"
+  },
+  {
+    "Country": "Laos",
+    "ISO3": "LAO",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1997",
+    "End": "2026"
+  },
+  {
+    "Country": "Malaysia",
+    "ISO3": "MYS",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1967",
+    "End": "2026"
+  },
+  {
+    "Country": "Myanmar",
+    "ISO3": "MMR",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1997",
+    "End": "2026"
+  },
+  {
+    "Country": "Philippines",
+    "ISO3": "PHL",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1967",
+    "End": "2026"
+  },
+  {
+    "Country": "Singapore",
+    "ISO3": "SGP",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1967",
+    "End": "2026"
+  },
+  {
+    "Country": "Thailand",
+    "ISO3": "THA",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1967",
+    "End": "2026"
+  },
+  {
+    "Country": "Vietnam",
+    "ISO3": "VNM",
+    "Acronym": "ASEAN",
+    "Bloc Full Name": "Association of Southeast Asian Nations",
+    "Block_Code": "XAS",
+    "Type": "institutional",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "Costa Rica",
+    "ISO3": "CRI",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2009",
+    "End": "2026"
+  },
+  {
+    "Country": "Dominican Republic",
+    "ISO3": "DOM",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2007",
+    "End": "2026"
+  },
+  {
+    "Country": "El Salvador",
+    "ISO3": "SLV",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2006",
+    "End": "2026"
+  },
+  {
+    "Country": "Guatemala",
+    "ISO3": "GTM",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2006",
+    "End": "2026"
+  },
+  {
+    "Country": "Honduras",
+    "ISO3": "HND",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2006",
+    "End": "2026"
+  },
+  {
+    "Country": "Nicaragua",
+    "ISO3": "NIC",
+    "Acronym": "CAFTA-DR",
+    "Bloc Full Name": "Dominican Republic-Central America Free Trade Agreement",
+    "Block_Code": "XCA",
+    "Type": "institutional",
+    "Start": "2006",
+    "End": "2026"
+  },
+  {
+    "Country": "Bolivia",
+    "ISO3": "BOL",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1969",
+    "End": "2026"
+  },
+  {
+    "Country": "Chile",
+    "ISO3": "CHL",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1969",
+    "End": "1976"
+  },
+  {
+    "Country": "Colombia",
+    "ISO3": "COL",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1969",
+    "End": "2026"
+  },
+  {
+    "Country": "Ecuador",
+    "ISO3": "ECU",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1969",
+    "End": "2026"
+  },
+  {
+    "Country": "Peru",
+    "ISO3": "PER",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1969",
+    "End": "2026"
+  },
+  {
+    "Country": "Venezuela",
+    "ISO3": "VEN",
+    "Acronym": "CAN",
+    "Bloc Full Name": "Comunidad Andina",
+    "Block_Code": "XAN",
+    "Type": "institutional",
+    "Start": "1973",
+    "End": "2006"
+  },
+  {
+    "Country": "Antigua and Barbuda",
+    "ISO3": "ATG",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Bahamas",
+    "ISO3": "BHS",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1983",
+    "End": "2026"
+  },
+  {
+    "Country": "Barbados",
+    "ISO3": "BRB",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "Belize",
+    "ISO3": "BLZ",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Dominica",
+    "ISO3": "DMA",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Grenada",
+    "ISO3": "GRD",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Guyana",
+    "ISO3": "GUY",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "Haiti",
+    "ISO3": "HTI",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "2002",
+    "End": "2026"
+  },
+  {
+    "Country": "Jamaica",
+    "ISO3": "JAM",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "Montserrat",
+    "ISO3": "MSR",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Saint Kitts and Nevis",
+    "ISO3": "SKN",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Saint Lucia",
+    "ISO3": "LCA",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Saint Vincent & Gren.",
+    "ISO3": "VCT",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1974",
+    "End": "2026"
+  },
+  {
+    "Country": "Suriname",
+    "ISO3": "SUR",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "Trinidad and Tobago",
+    "ISO3": "TTO",
+    "Acronym": "CARICOM",
+    "Bloc Full Name": "Caribbean Community",
+    "Block_Code": "XCR",
+    "Type": "institutional",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "China",
+    "ISO3": "CHN",
+    "Acronym": "CHINA_SYSTEM",
+    "Bloc Full Name": "China System",
+    "Block_Code": "XCN",
+    "Type": "geopolitical",
+    "Start": "1949",
+    "End": "2026"
+  },
+  {
+    "Country": "Hong Kong",
+    "ISO3": "HKG",
+    "Acronym": "CHINA_SYSTEM",
+    "Bloc Full Name": "China System",
+    "Block_Code": "XCN",
+    "Type": "geopolitical",
+    "Start": "1997",
+    "End": "2026"
+  },
+  {
+    "Country": "Macau",
+    "ISO3": "MAC",
+    "Acronym": "CHINA_SYSTEM",
+    "Bloc Full Name": "China System",
+    "Block_Code": "XCN",
+    "Type": "geopolitical",
+    "Start": "1999",
+    "End": "2026"
+  },
+  {
+    "Country": "Albania",
+    "ISO3": "ALB",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1961"
+  },
+  {
+    "Country": "Bulgaria",
+    "ISO3": "BGR",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Cuba",
+    "ISO3": "CUB",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1972",
+    "End": "1991"
+  },
+  {
+    "Country": "Czechoslovakia",
+    "ISO3": "CSK",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Hungary",
+    "ISO3": "HUN",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Mongolia",
+    "ISO3": "MNG",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1962",
+    "End": "1991"
+  },
+  {
+    "Country": "Poland",
+    "ISO3": "POL",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Romania",
+    "ISO3": "ROU",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Russia",
+    "ISO3": "RUS",
+    "Acronym": "COMECON",
+    "Bloc Full Name": "COMECON",
+    "Block_Code": "XCC",
+    "Type": "institutional",
+    "Start": "1949",
+    "End": "1991"
+  },
+  {
+    "Country": "Armenia",
+    "ISO3": "ARM",
+    "Acronym": "EAEU",
+    "Bloc Full Name": "Eurasian Economic Union",
+    "Block_Code": "XEA",
+    "Type": "institutional",
+    "Start": "2015",
+    "End": "2026"
+  },
+  {
+    "Country": "Belarus",
+    "ISO3": "BLR",
+    "Acronym": "EAEU",
+    "Bloc Full Name": "Eurasian Economic Union",
+    "Block_Code": "XEA",
+    "Type": "institutional",
+    "Start": "2015",
+    "End": "2026"
+  },
+  {
+    "Country": "Kazakhstan",
+    "ISO3": "KAZ",
+    "Acronym": "EAEU",
+    "Bloc Full Name": "Eurasian Economic Union",
+    "Block_Code": "XEA",
+    "Type": "institutional",
+    "Start": "2015",
+    "End": "2026"
+  },
+  {
+    "Country": "Kyrgyzstan",
+    "ISO3": "KGZ",
+    "Acronym": "EAEU",
+    "Bloc Full Name": "Eurasian Economic Union",
+    "Block_Code": "XEA",
+    "Type": "institutional",
+    "Start": "2015",
+    "End": "2026"
+  },
+  {
+    "Country": "Russia",
+    "ISO3": "RUS",
+    "Acronym": "EAEU",
+    "Bloc Full Name": "Eurasian Economic Union",
+    "Block_Code": "XEA",
+    "Type": "institutional",
+    "Start": "2015",
+    "End": "2026"
+  },
+  {
+    "Country": "Austria",
+    "ISO3": "AUT",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "Belgium",
+    "ISO3": "BEL",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Bulgaria",
+    "ISO3": "BGR",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2007",
+    "End": "2026"
+  },
+  {
+    "Country": "Croatia",
+    "ISO3": "HRV",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2013",
+    "End": "2026"
+  },
+  {
+    "Country": "Cyprus",
+    "ISO3": "CYP",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Czechia",
+    "ISO3": "CZE",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Denmark",
+    "ISO3": "DNK",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "Estonia",
+    "ISO3": "EST",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Finland",
+    "ISO3": "FIN",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "France",
+    "ISO3": "FRA",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Germany",
+    "ISO3": "DEU",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Greece",
+    "ISO3": "GRC",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "Hungary",
+    "ISO3": "HUN",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Iceland",
+    "ISO3": "ISL",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1994",
+    "End": "2026"
+  },
+  {
+    "Country": "Ireland",
+    "ISO3": "IRL",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1973",
+    "End": "2026"
+  },
+  {
+    "Country": "Italy",
+    "ISO3": "ITA",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Latvia",
+    "ISO3": "LVA",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Liechtenstein",
+    "ISO3": "LIE",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "Lithuania",
+    "ISO3": "LTU",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Luxembourg",
+    "ISO3": "LUX",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Malta",
+    "ISO3": "MLT",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Netherlands",
+    "ISO3": "NLD",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1958",
+    "End": "2026"
+  },
+  {
+    "Country": "Norway",
+    "ISO3": "NOR",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1994",
+    "End": "2026"
+  },
+  {
+    "Country": "Poland",
+    "ISO3": "POL",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Portugal",
+    "ISO3": "PRT",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1986",
+    "End": "2026"
+  },
+  {
+    "Country": "Romania",
+    "ISO3": "ROU",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2007",
+    "End": "2026"
+  },
+  {
+    "Country": "Slovakia",
+    "ISO3": "SVK",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Slovenia",
+    "ISO3": "SVN",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "2004",
+    "End": "2026"
+  },
+  {
+    "Country": "Spain",
+    "ISO3": "ESP",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1986",
+    "End": "2026"
+  },
+  {
+    "Country": "Sweden",
+    "ISO3": "SWE",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1995",
+    "End": "2026"
+  },
+  {
+    "Country": "United Kingdom",
+    "ISO3": "GBR",
+    "Acronym": "EU-28+EEA",
+    "Bloc Full Name": "European Single Market Area Proxy",
+    "Block_Code": "XEU",
+    "Type": "analytical",
+    "Start": "1973",
+    "End": "2020"
+  },
+  {
+    "Country": "Bahrain",
+    "ISO3": "BHR",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "Kuwait",
+    "ISO3": "KWT",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "Oman",
+    "ISO3": "OMN",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "Qatar",
+    "ISO3": "QAT",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "Saudi Arabia",
+    "ISO3": "SAU",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "United Arab Emirates",
+    "ISO3": "ARE",
+    "Acronym": "GCC",
+    "Bloc Full Name": "Gulf Cooperation Council",
+    "Block_Code": "XGC",
+    "Type": "institutional",
+    "Start": "1981",
+    "End": "2026"
+  },
+  {
+    "Country": "India",
+    "ISO3": "IND",
+    "Acronym": "INDIA",
+    "Bloc Full Name": "India Standalone",
+    "Block_Code": "XIN",
+    "Type": "geopolitical",
+    "Start": "1947",
+    "End": "2026"
+  },
+  {
+    "Country": "Argentina",
+    "ISO3": "ARG",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "1991",
+    "End": "2026"
+  },
+  {
+    "Country": "Bolivia",
+    "ISO3": "BOL",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "2024",
+    "End": "2026"
+  },
+  {
+    "Country": "Brazil",
+    "ISO3": "BRA",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "1991",
+    "End": "2026"
+  },
+  {
+    "Country": "Paraguay",
+    "ISO3": "PRY",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "1991",
+    "End": "2026"
+  },
+  {
+    "Country": "Uruguay",
+    "ISO3": "URY",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "1991",
+    "End": "2026"
+  },
+  {
+    "Country": "Venezuela",
+    "ISO3": "VEN",
+    "Acronym": "MERCOSUR",
+    "Bloc Full Name": "Southern Common Market",
+    "Block_Code": "XMS",
+    "Type": "institutional",
+    "Start": "2012",
+    "End": "2016"
+  },
+  {
+    "Country": "Canada",
+    "ISO3": "CAN",
+    "Acronym": "NAFTA/USMCA",
+    "Bloc Full Name": "North American Free Trade Area",
+    "Block_Code": "XNA",
+    "Type": "institutional",
+    "Start": "1994",
+    "End": "2026"
+  },
+  {
+    "Country": "Mexico",
+    "ISO3": "MEX",
+    "Acronym": "NAFTA/USMCA",
+    "Bloc Full Name": "North American Free Trade Area",
+    "Block_Code": "XNA",
+    "Type": "institutional",
+    "Start": "1994",
+    "End": "2026"
+  },
+  {
+    "Country": "United States",
+    "ISO3": "USA",
+    "Acronym": "NAFTA/USMCA",
+    "Bloc Full Name": "North American Free Trade Area",
+    "Block_Code": "XNA",
+    "Type": "institutional",
+    "Start": "1994",
+    "End": "2026"
+  }
+]

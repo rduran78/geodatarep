@@ -1,0 +1,1874 @@
+{
+  "ABW": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ABW",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AFG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AFG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AGO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AGO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AIA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AIA",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ALB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ALB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AND": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AND",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ANS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\reference\\geoanalis_reference\\historical_geography\\historical_jurisdiction_centroid_rules_v1_0.json",
+    "geometry_type": "composite",
+    "match_code": "ANT",
+    "notes": "ANS receives ANT historical composite centroids for 1962-2010. No geometry is assigned for ANS after 2010 because Netherlands Antilles dissolved.",
+    "source": "manual_definition",
+    "temporal_coverage": "1962-2010"
+  },
+  "ANT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\reference\\geoanalis_reference\\historical_geography\\historical_jurisdiction_centroid_rules_v1_0.json",
+    "geometry_type": "composite",
+    "match_code": "ANT",
+    "notes": "Netherlands Antilles centroid is reconstructed from component centroids: CUW+ABW+SXM for 1962-1987 and CUW+SXM for 1988-2010.",
+    "source": "manual_definition",
+    "temporal_coverage": "1962-2010"
+  },
+  "ARE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ARE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ARG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ARG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ARM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ARM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ASM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ASM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ATA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ATA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ATF": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ATF",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ATG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ATG",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AUS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AUS",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AUT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AUT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "AZE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "AZE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BDI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BDI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BEL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BEL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BEN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BEN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BES": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+    "geometry_type": "subnational",
+    "match_code": "BES",
+    "notes": "used Natural Earth map subunit geometry after country-layer miss; matched via ISO_A3; features=1.",
+    "source": "subnational_aggregation",
+    "temporal_coverage": "all_years"
+  },
+  "BFA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BFA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BGD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BGD",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BGR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BGR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BHR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BHR",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BHS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BHS",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BIH": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BIH",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BLM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BLM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BLR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BLR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BLZ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BLZ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BMU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BMU",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BOL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BOL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BRA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BRA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BRB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BRB",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BRN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BRN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BTN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BTN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "BVT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+    "geometry_type": "subnational",
+    "match_code": "BVT",
+    "notes": "used Natural Earth map subunit geometry after country-layer miss; matched via ISO_A3; features=1.",
+    "source": "subnational_aggregation",
+    "temporal_coverage": "all_years"
+  },
+  "BWA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "BWA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CAF": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CAF",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CAN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CAN",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CCK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+    "geometry_type": "subnational",
+    "match_code": "CCK",
+    "notes": "used Natural Earth map subunit geometry after country-layer miss; matched via ISO_A3; features=1.",
+    "source": "subnational_aggregation",
+    "temporal_coverage": "all_years"
+  },
+  "CHE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CHE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CHL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CHL",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CHN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CHN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CIV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CIV",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CMR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CMR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "COD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "COD",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "COG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "COG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "COK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "COK",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "COL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "COL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "COM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "COM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CPV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CPV",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CRI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CRI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CSK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+    "geometry_type": "historical_country",
+    "match_code": "CSK",
+    "notes": "CShapes Czechoslovakia geometry used for historical entity rows.",
+    "source": "historical_blocks",
+    "temporal_coverage": "1962-1992"
+  },
+  "CUB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CUB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CUW": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CUW",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CXR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+    "geometry_type": "subnational",
+    "match_code": "CXR",
+    "notes": "used Natural Earth map subunit geometry after country-layer miss; matched via ISO_A3; features=1.",
+    "source": "subnational_aggregation",
+    "temporal_coverage": "all_years"
+  },
+  "CYM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CYM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CYP": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CYP",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "CZE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "CZE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DEU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DEU",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DJI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DJI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DMA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DMA",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DNK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DNK",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DOM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DOM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "DZA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "DZA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ECU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ECU",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "EGY": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "EGY",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ERI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ERI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ESP": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ESP",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "EST": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "EST",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ETH": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+    "geometry_type": "historical_country",
+    "match_code": "ETH",
+    "notes": "Pre-Eritrea split Ethiopia geometry is assigned directly to ETH for 1962-1992. Modern ETH rows outside that range use Natural Earth when needed.",
+    "source": "historical_blocks",
+    "temporal_coverage": "1962-1992; Natural Earth otherwise"
+  },
+  "FIN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FIN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "FJI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FJI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "FLK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FLK",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "FRA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FRA",
+    "notes": "Natural Earth country geometry is available; centroid pipeline uses a manual metropolitan France centroid override.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "FRO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FRO",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "FSM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "FSM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GAB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GAB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GBR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GBR",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GEO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GEO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GHA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GHA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GIB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GIB",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GIN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GIN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GMB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GMB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GNB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GNB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GNQ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GNQ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GRC": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GRC",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GRD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GRD",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GRL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GRL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GTM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GTM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GUM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GUM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "GUY": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "GUY",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HKG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HKG",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HMD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HMD",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HND": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HND",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HRV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HRV",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HTI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HTI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "HUN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "HUN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "IDN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "IDN",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "IND": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "IND",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "IRL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "IRL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "IRN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "IRN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "IRQ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "IRQ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ISL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ISL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ISR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ISR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ITA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ITA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "JAM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "JAM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "JOR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "JOR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "JPN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "JPN",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KAZ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KAZ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KEN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KEN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KGZ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KGZ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KHM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KHM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KIR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KIR",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KNA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KNA",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KOR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KOR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "KWT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "KWT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LAO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LAO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LBN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LBN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LBR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LBR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LBY": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LBY",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LCA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LCA",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LKA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LKA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LSO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LSO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LTU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LTU",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LUX": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LUX",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "LVA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "LVA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MAC": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MAC",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MAR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MAR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MDA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MDA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MDG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MDG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MDV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MDV",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MEX": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MEX",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MHL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MHL",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MKD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MKD",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MLI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MLI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MLT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MLT",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MMR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MMR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MNE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MNE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MNG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MNG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MNP": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MNP",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MOZ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MOZ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MRT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MRT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MSR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MSR",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MUS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MUS",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MWI": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MWI",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "MYS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "MYS",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NAM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NAM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NCL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NCL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NER": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NER",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NFK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NFK",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NGA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NGA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NIC": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NIC",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NIU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NIU",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NLD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NLD",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NOR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NOR",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NPL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NPL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NRU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NRU",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "NZL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "NZL",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "OMN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "OMN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PAK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PAK",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PAN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PAN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PCN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PCN",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PER": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PER",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PHL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PHL",
+    "notes": "Natural Earth 110m country match; centroid uses largest polygon to reduce non-contiguous territory distortion.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PLW": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PLW",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PNG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PNG",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "POL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "POL",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PRK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PRK",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PRT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PRT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PRY": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PRY",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PSE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PSE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "PYF": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "PYF",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "QAT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "QAT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ROU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ROU",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "RUS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+    "geometry_type": "historical_country",
+    "match_code": "SUN",
+    "notes": "CShapes Soviet Union geometry is mapped to RUS for 1962-1991. Modern RUS rows outside that range use Natural Earth largest-polygon handling.",
+    "source": "historical_blocks",
+    "temporal_coverage": "1962-1991; Natural Earth otherwise"
+  },
+  "RWA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "RWA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SAU": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SAU",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SDN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+    "geometry_type": "historical_country",
+    "match_code": "SDN",
+    "notes": "Pre-South Sudan split Sudan geometry is assigned directly to SDN for 1962-2011. Modern SDN rows outside that range use Natural Earth when needed.",
+    "source": "historical_blocks",
+    "temporal_coverage": "1962-2011; Natural Earth otherwise"
+  },
+  "SEN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SEN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SGP": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SGP",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SGS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SGS",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SHN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SHN",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SLB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SLB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SLE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SLE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SLV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SLV",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SMR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SMR",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SOM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SOM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SPM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SPM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SRB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SRB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SSD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SSD",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "STP": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "STP",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SUR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SUR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SVK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SVK",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SVN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SVN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SWE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SWE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SWZ": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SWZ",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SXM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SXM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SYC": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SYC",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "SYR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "SYR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TCA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TCA",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TCD": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TCD",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TGO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TGO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "THA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "THA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TJK": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TJK",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TKL": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_map_subunits\\ne_10m_admin_0_map_subunits.shp",
+    "geometry_type": "subnational",
+    "match_code": "TKL",
+    "notes": "used Natural Earth map subunit geometry after country-layer miss; matched via ISO_A3; features=1.",
+    "source": "subnational_aggregation",
+    "temporal_coverage": "all_years"
+  },
+  "TKM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TKM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TLS": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TLS",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TON": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TON",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TTO": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TTO",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TUN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TUN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TUR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TUR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TUV": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TUV",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TWN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TWN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "TZA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "TZA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "UGA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "UGA",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "UKR": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "UKR",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "URY": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "URY",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "USA": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "USA",
+    "notes": "Natural Earth country geometry is available; centroid pipeline uses a manual contiguous United States centroid override.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "UZB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "UZB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VAT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VAT",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VCT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VCT",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VEN": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VEN",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VGB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VGB",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VNM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VNM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "VUT": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "VUT",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "WSM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_10m\\ne_10m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "WSM",
+    "notes": "used Natural Earth 10m country geometry after 110m miss; matched via ISO_A3; features=1.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "YEM": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "YEM",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "YUG": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\cshapes_standard\\CShapes-2.1.shp",
+    "geometry_type": "historical_country",
+    "match_code": "YUG",
+    "notes": "CShapes Yugoslavia geometry used for historical entity rows.",
+    "source": "historical_blocks",
+    "temporal_coverage": "1962-1991"
+  },
+  "ZAF": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ZAF",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ZMB": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ZMB",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  },
+  "ZWE": {
+    "dataset_path": "C:\\Python\\geodatarep\\data\\canonical\\geospatial\\historical_blocks\\v1_0\\ne_countries_110m\\ne_110m_admin_0_countries.shp",
+    "geometry_type": "country",
+    "match_code": "ZWE",
+    "notes": "Direct Natural Earth 110m country match.",
+    "source": "natural_earth",
+    "temporal_coverage": "all_years"
+  }
+}

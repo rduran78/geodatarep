@@ -1,0 +1,160 @@
+Country,ISO3,Acronym,Bloc Full Name,Block_Code,Type,Start,End
+Algeria,DZA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Angola,AGO,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Benin,BEN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Botswana,BWA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Burkina Faso,BFA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Burundi,BDI,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Cabo Verde,CPV,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Cameroon,CMR,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Central African Rep.,CAF,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Chad,TCD,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Comoros,COM,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Congo DR,COD,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Congo Republic,COG,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Djibouti,DJI,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Egypt,EGY,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Equatorial Guinea,GNQ,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Eswatini,SWZ,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Ethiopia,ETH,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Gabon,GAB,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Gambia,GMB,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Ghana,GHA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Guinea,GIN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Guinea-Bissau,GNB,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Ivory Coast,CIV,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Kenya,KEN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Lesotho,LSO,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Liberia,LBR,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Libya,LBY,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Madagascar,MDG,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Malawi,MWI,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Mali,MLI,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Mauritania,MRT,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Mauritius,MUS,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Morocco,MAR,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Mozambique,MOZ,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Namibia,NAM,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Niger,NER,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Nigeria,NGA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Rwanda,RWA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Sao Tome & Principe,STP,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Senegal,SEN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Seychelles,SYC,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Sierra Leone,SLE,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Somalia,SOM,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+South Africa,ZAF,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+South Sudan,SSD,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Sudan,SDN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Tanzania,TZA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Togo,TGO,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Tunisia,TUN,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Uganda,UGA,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Zambia,ZMB,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Zimbabwe,ZWE,AfCFTA,African Continental Free Trade Area,XAF,institutional,2019,2026
+Australia,AUS,APAC_DEV,Asia Pacific Developed Countries,XAP,geopolitical,1962,2026
+Japan,JPN,APAC_DEV,Asia Pacific Developed Countries,XAP,geopolitical,1962,2026
+New Zealand,NZL,APAC_DEV,Asia Pacific Developed Countries,XAP,geopolitical,1962,2026
+South Korea,KOR,APAC_DEV,Asia Pacific Developed Countries,XAP,geopolitical,1962,2026
+Taiwan,TWN,APAC_DEV,Asia Pacific Developed Countries,XAP,geopolitical,1962,2026
+Brunei,BRN,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1984,2026
+Cambodia,KHM,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1999,2026
+Indonesia,IDN,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1967,2026
+Laos,LAO,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1997,2026
+Malaysia,MYS,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1967,2026
+Myanmar,MMR,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1997,2026
+Philippines,PHL,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1967,2026
+Singapore,SGP,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1967,2026
+Thailand,THA,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1967,2026
+Vietnam,VNM,ASEAN,Association of Southeast Asian Nations,XAS,institutional,1995,2026
+Costa Rica,CRI,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2009,2026
+Dominican Republic,DOM,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2007,2026
+El Salvador,SLV,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2006,2026
+Guatemala,GTM,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2006,2026
+Honduras,HND,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2006,2026
+Nicaragua,NIC,CAFTA-DR,Dominican Republic-Central America Free Trade Agreement,XCA,institutional,2006,2026
+Bolivia,BOL,CAN,Comunidad Andina,XAN,institutional,1969,2026
+Chile,CHL,CAN,Comunidad Andina,XAN,institutional,1969,1976
+Colombia,COL,CAN,Comunidad Andina,XAN,institutional,1969,2026
+Ecuador,ECU,CAN,Comunidad Andina,XAN,institutional,1969,2026
+Peru,PER,CAN,Comunidad Andina,XAN,institutional,1969,2026
+Venezuela,VEN,CAN,Comunidad Andina,XAN,institutional,1973,2006
+Antigua and Barbuda,ATG,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Bahamas,BHS,CARICOM,Caribbean Community,XCR,institutional,1983,2026
+Barbados,BRB,CARICOM,Caribbean Community,XCR,institutional,1973,2026
+Belize,BLZ,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Dominica,DMA,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Grenada,GRD,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Guyana,GUY,CARICOM,Caribbean Community,XCR,institutional,1973,2026
+Haiti,HTI,CARICOM,Caribbean Community,XCR,institutional,2002,2026
+Jamaica,JAM,CARICOM,Caribbean Community,XCR,institutional,1973,2026
+Montserrat,MSR,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Saint Kitts and Nevis,SKN,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Saint Lucia,LCA,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Saint Vincent & Gren.,VCT,CARICOM,Caribbean Community,XCR,institutional,1974,2026
+Suriname,SUR,CARICOM,Caribbean Community,XCR,institutional,1995,2026
+Trinidad and Tobago,TTO,CARICOM,Caribbean Community,XCR,institutional,1973,2026
+China,CHN,CHINA_SYSTEM,China System,XCN,geopolitical,1949,2026
+Hong Kong,HKG,CHINA_SYSTEM,China System,XCN,geopolitical,1997,2026
+Macau,MAC,CHINA_SYSTEM,China System,XCN,geopolitical,1999,2026
+Albania,ALB,COMECON,COMECON,XCC,institutional,1949,1961
+Bulgaria,BGR,COMECON,COMECON,XCC,institutional,1949,1991
+Cuba,CUB,COMECON,COMECON,XCC,institutional,1972,1991
+Czechoslovakia,CSK,COMECON,COMECON,XCC,institutional,1949,1991
+Hungary,HUN,COMECON,COMECON,XCC,institutional,1949,1991
+Mongolia,MNG,COMECON,COMECON,XCC,institutional,1962,1991
+Poland,POL,COMECON,COMECON,XCC,institutional,1949,1991
+Romania,ROU,COMECON,COMECON,XCC,institutional,1949,1991
+Russia,RUS,COMECON,COMECON,XCC,institutional,1949,1991
+Armenia,ARM,EAEU,Eurasian Economic Union,XEA,institutional,2015,2026
+Belarus,BLR,EAEU,Eurasian Economic Union,XEA,institutional,2015,2026
+Kazakhstan,KAZ,EAEU,Eurasian Economic Union,XEA,institutional,2015,2026
+Kyrgyzstan,KGZ,EAEU,Eurasian Economic Union,XEA,institutional,2015,2026
+Russia,RUS,EAEU,Eurasian Economic Union,XEA,institutional,2015,2026
+Austria,AUT,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1995,2026
+Belgium,BEL,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Bulgaria,BGR,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2007,2026
+Croatia,HRV,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2013,2026
+Cyprus,CYP,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Czechia,CZE,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Denmark,DNK,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1973,2026
+Estonia,EST,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Finland,FIN,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1995,2026
+France,FRA,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Germany,DEU,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Greece,GRC,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1981,2026
+Hungary,HUN,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Iceland,ISL,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1994,2026
+Ireland,IRL,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1973,2026
+Italy,ITA,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Latvia,LVA,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Liechtenstein,LIE,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1995,2026
+Lithuania,LTU,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Luxembourg,LUX,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Malta,MLT,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Netherlands,NLD,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1958,2026
+Norway,NOR,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1994,2026
+Poland,POL,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Portugal,PRT,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1986,2026
+Romania,ROU,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2007,2026
+Slovakia,SVK,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Slovenia,SVN,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,2004,2026
+Spain,ESP,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1986,2026
+Sweden,SWE,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1995,2026
+United Kingdom,GBR,EU-28+EEA,European Single Market Area Proxy,XEU,analytical,1973,2020
+Bahrain,BHR,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+Kuwait,KWT,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+Oman,OMN,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+Qatar,QAT,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+Saudi Arabia,SAU,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+United Arab Emirates,ARE,GCC,Gulf Cooperation Council,XGC,institutional,1981,2026
+India,IND,INDIA,India Standalone,XIN,geopolitical,1947,2026
+Argentina,ARG,MERCOSUR,Southern Common Market,XMS,institutional,1991,2026
+Bolivia,BOL,MERCOSUR,Southern Common Market,XMS,institutional,2024,2026
+Brazil,BRA,MERCOSUR,Southern Common Market,XMS,institutional,1991,2026
+Paraguay,PRY,MERCOSUR,Southern Common Market,XMS,institutional,1991,2026
+Uruguay,URY,MERCOSUR,Southern Common Market,XMS,institutional,1991,2026
+Venezuela,VEN,MERCOSUR,Southern Common Market,XMS,institutional,2012,2016
+Canada,CAN,NAFTA/USMCA,North American Free Trade Area,XNA,institutional,1994,2026
+Mexico,MEX,NAFTA/USMCA,North American Free Trade Area,XNA,institutional,1994,2026
+United States,USA,NAFTA/USMCA,North American Free Trade Area,XNA,institutional,1994,2026

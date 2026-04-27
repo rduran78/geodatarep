@@ -1,0 +1,787 @@
+sitc4	sitc4_name	nickname4
+0011	"Animals of the bovine species (including buffaloes), live"	Live cattle
+0012	"Sheep and goats, live"	Live sheep & goats
+0013	"Swine, live"	Live pigs
+0014	"Poultry, live"	Live poultry
+0015	"Equine species, live"	Live horses & asses
+0019	"Live animals of a kind mainly used for human food, nes"	Other food animals
+0111	"Bovine meat, fresh, chilled or frozen"	Fresh beef & veal
+0112	"Meat of sheep and goats, fresh, chilled or frozen"	Fresh lamb & goat
+0113	"Pig meat fresh, chilled or frozen"	Fresh pork
+0114	"Poultry, dead and edible offal, fresh, chilled or frozen"	Fresh poultry meat
+0115	"Meat of horses, asses, mules and hinnies, fresh, chilled or frozen"	Fresh horse meat
+0116	"Edible offal of headings 0011-5 and 0015, fresh, chilled or frozen"	Fresh edible offal
+0118	"Other fresh, chilled or frozen meat or edible meat offal"	Other fresh meat
+0121	"Bacon, ham, other dried, salted or smoked meat of domestic swine"	"Bacon, ham & pork"
+0129	"Meat and edible meat offal, nes, in brine, dried, salted or smoked"	Other cured meat
+0141	Meat extracts and juices; fish extracts	Meat & fish extracts
+0142	"Sausages and the like, of meat, meat offal or animal blood"	Sausages
+0149	Other prepared or preserved meat or meat offal	Other preserved meat
+0223	"Milk and cream fresh, not concentrated or sweetened"	Fresh milk & cream
+0224	"Milk and cream, preserved, concentrated or sweetened"	Processed milk/cream
+0230	Butter	Butter
+0240	Cheese and curd	Cheese & curd
+0251	"Eggs, birds', and egg yolks, fresh, dried or preserved, in shell"	Eggs in shell
+0252	"Eggs, birds', egg yolks, fresh, dried or preserved, not in shell"	Liquid & dried eggs
+0341	"Fish, fresh or chilled, excluding fillet"	Fresh whole fish
+0342	"Fish, frozen, excluding fillets"	Frozen whole fish
+0343	"Fish fillets, fresh or chilled"	Fresh fish fillets
+0344	"Fish fillets, frozen"	Frozen fish fillets
+0350	"Fish, dried, salted or in brine; smoked fish"	Dried & smoked fish
+0360	"Crustaceans and molluscs, fresh, chilled, frozen, salted, etc"	Shellfish & molluscs
+0371	"Fish, prepared or preserved, nes"	Preserved fish
+0372	"Crustaceans and molluscs, prepared or prepared, nes"	Preserved shellfish
+0411	"Durum wheat, unmilled"	Durum wheat
+0412	"Other wheat and meslin, unmilled"	Wheat & meslin
+0421	"Rice in the husk or husked, but not farther prepared"	Unmilled rice
+0422	"Rice, semi-milled or wholly milled"	Milled rice
+0430	"Barley, unmilled"	Barley
+0440	"Maize, unmilled"	Maize (corn)
+0451	"Rye, unmilled"	Rye
+0452	"Oats, unmilled"	Oats
+0459	"Buckwheat, millet, etc, and other cereals, unmilled, nes"	Other raw grains
+0460	Meal and flour of wheat and flour of meslin	Wheat flour
+0470	Other cereal meals and flour	Other cereal flour
+0481	"Cereal grains, worked or prepared, not elsewhere specified"	Processed grains
+0482	"Malt, roasted or not, including flour"	Malt
+0483	"Macaroni, spaghetti and similar products"	Pasta
+0484	Bakery products	Bread & bakery goods
+0488	Malt extract; cereals preparations with less 50% of cocoa	Malt extract/cereal
+0541	"Potatoes, fresh or chilled, excluding sweet potatoes"	Fresh potatoes
+0542	"Beans, peas, other leguminous vegetables, dried, shelled"	Dried beans & peas
+0544	"Tomatoes, fresh or chilled"	Fresh tomatoes
+0545	Other fresh or chilled vegetables	Other fresh veg.
+0546	"Vegetables, frozen or in temporary preservative"	Frozen vegetables
+0548	"Vegetable products roots and tubers, nes, fresh, dried"	Other roots & tubers
+0561	"Vegetables (excluding leguminous), dried, evaporated, etc"	Dried vegetables
+0564	"Flour, meals and flakes of potatoes, fruit and vegetables, nes"	Veg. flours & flakes
+0565	"Vegetables, prepared or preserved, nes"	Preserved vegetables
+0571	"Oranges, mandarins, etc, fresh or dried"	Oranges & mandarins
+0572	"Other citrus fruits, fresh or dried"	Other citrus fruit
+0573	"Banana, plantain, fresh or dried"	Bananas & plantains
+0574	"Apples, fresh"	Fresh apples
+0575	"Grapes, fresh or dried"	Grapes & raisins
+0576	"Figs, fresh or dried"	Figs
+0577	"Nuts edible, fresh or dried"	Edible nuts
+0579	"Fruit, fresh or dried, nes"	Other fresh or dried fruit
+0582	"Fruit, fruit-peel and parts of plants, preserved by sugar"	Candied fruit & peel
+0583	"Jams, jellies, marmalades, etc, as cooked preparations"	Jams & marmalades
+0585	Fruit or vegetable juices	Fruit & veg. juice
+0586	"Fruit, temporarily preserved"	Temp. prsrvd. fruit
+0589	"Fruit prepared or preserved, nes"	Other prsrvd. fruit
+0611	"Sugars, beet and cane, raw, solid"	Raw sugar
+0612	Refined sugar etc	Refined sugar
+0615	Molasses	Molasses
+0616	Natural honey	Honey
+0619	Sugars and syrups nes; artificial honey; caramel	Other sugars/syrups
+0620	"Sugar confectionery and preparations, non-chocolate"	Sugar confectionery
+0711	"Coffee green, roasted; coffee substitutes containing coffee"	Coffee
+0712	"Coffee extracts, essences or concentrates"	Instant coffee
+0721	"Cocoa beans, raw, roasted"	Cocoa beans
+0722	"Cocoa powder, unsweetened"	Cocoa powder
+0723	Cocoa butter and paste	Cocoa butter & paste
+0730	"Chocolate and other preparations containing cocoa, nes"	Chocolate products
+0741	Tea	Tea
+0742	Mate	Mat??
+0751	"Pepper of ""piper""; pimento of ""capsicum or pimenta"""	Pepper & pimento
+0752	"Spices, except pepper and pimento"	Other spices
+0811	"Hay and fodder, green or dry"	Hay & fodder
+0812	"Bran, sharps and other residues derives of cereals"	Cereal bran/residues
+0813	Oilcake and other residues (except dregs)	Oilcake & residues
+0814	"Flours and meals, of meat, fish,etc, unfit for human; greaves"	Animal feed flours
+0819	"Food waste and prepared animal feed, nes"	Other animal feed
+0913	"Lard, pig and poultry fat, rendered or solvent-extracted"	Lard & rendered fat
+0914	"Margarine, imitation lard and other prepared edible fats, nes"	Margarine/edible fat
+0980	"Edible products and preparations, nes"	Other edible preps.
+1110	"Non-alcoholic beverages, nes"	Soft drinks
+1121	Wine of fresh grapes etc	Wine
+1122	"Other fermented beverages, nes (cider, perry, mead, etc)"	Cider & alcohol
+1123	"Beer made from malt (including ale, stout and porter)"	Beer & ale
+1124	"Distilled alcoholic beverages, nes"	Spirits & liquor
+1211	"Tobacco, not stripped"	Unstripped tobacco
+1212	"Tobacco, wholly or partly stripped"	Stripped tobacco
+1213	Tobacco refuse	Tobacco waste
+1221	"Cigars, cheroots: cigarillos"	Cigars & cigarillos
+1222	Cigarettes	Cigarettes
+1223	"Tobacco, manufactured; tobacco extract and essences"	Other tobacco prods.
+2111	"Bovine and equine hides, raw, whether or not split"	Cattle/horse hides
+2112	"Calf skins, raw, whether or not split"	Raw calf skins
+2114	"Goat and kid skins, raw, whether or not split"	Raw goat skins
+2116	"Sheep and lamb skin with the wool on, raw, whether or not split"	Sheepskins with wool
+2117	"Sheep and lamb skin without the wool, raw, whether or not split"	Raw sheepskins
+2119	"Hides and skins, nes; waste and used leather"	Other hides/leather
+2120	"Furskins, raw"	Raw furskins
+2221	"Groundnuts, green"	Groundnuts (peanuts)
+2222	Soya beans	Soybeans
+2223	Cotton seeds	Cottonseed
+2224	Sunflower seeds	Sunflower seeds
+2225	Sesame seeds	Sesame seeds
+2226	Rape and colza seeds	Rapeseed & canola
+2231	Copra	Copra
+2232	Palm nuts and kernels	Palm nuts & kernels
+2234	Linseed	Linseed (flaxseed)
+2235	Castor oil seeds	Castor seeds
+2238	"Oil seeds and oleaginous fruits, nes"	Other oil seeds
+2239	"Flour or meals of oil seeds or oleaginous fruit, non-defatted"	Oil seed flour/meal
+2320	Natural rubber latex; natural rubber and gums	Natural rubber
+2331	"Synthetic rubber, latex; factice derived from oils"	Synthetic rubber
+2332	"Reclaimed rubber, waste, scrap of unhardened rubber"	Recycled rubber
+2440	"Cork, natural, raw and waste"	Natural cork
+2450	Fuel wood and wood charcoal	Firewood & charcoal
+2460	Pulpwood (including chips and wood waste)	Pulpwood/wood chips
+2471	"Sawlogs and veneer logs, of coniferous species"	Softwood logs
+2472	"Sawlogs and veneer logs, of non-coniferous species"	Hardwood logs
+2479	"Pitprops, poles, piling, post and other wood in the rough, nes"	Poles & rough wood
+2481	Railway or tramway sleepers (ties) of wood	Wood rly. sleepers
+2482	"Wood of coniferous species, sawn, planed, tongued, grooved, etc"	Sawn softwood lumber
+2483	"Wood, non-coniferous species, sawn, planed, tongued, grooved, etc"	Sawn hardwood lumber
+2511	"Waste paper and paperboard, etc"	Waste paper & board
+2512	Mechanical wood pulp	Mechanical wood pulp
+2516	"Chemical wood pulp, dissolving grades"	Dissolving wood pulp
+2517	"Chemical wood pulp, soda or sulphate"	Kraft wood pulp
+2518	"Chemical wood pulp, sulphite"	Sulphite wood pulp
+2519	Other cellulosic pulps	Other cellulosic pulp
+2613	Raw silk (not thrown)	Raw silk
+2614	Silkworm cocoons and silk waste	Silk cocoons & waste
+2631	"Raw cotton, excluding linters, not carded or combed"	Raw cotton
+2632	Cotton linters	Cotton linters
+2633	"Cotton waste, not carded or combed"	Cotton waste
+2634	"Cotton, carded or combed"	Carded/combed cotton
+2640	"Jute, other textile bast fibres, nes, raw, processed but not spun"	Jute & bast fibres
+2651	"Flax and ramie, flax tow, ramie noils, and waste"	Flax & ramie
+2652	"True hemp, raw or processed but not spun, its tow and waste"	Raw hemp
+2654	"Sisal, agave fibres, raw or processed but not spun, and waste"	Sisal & agave fibre
+2655	"Manila hemp, raw or processed but not spun, its tow and waste"	Manila hemp (abac?­)
+2659	"Vegetable textile fibres, nes, and waste"	Other veg. fibres
+2665	"Discontinuous synthetic fibres, not carded or combed"	Synth. staple fibre
+2666	Continuous filament tow for synthetic (discontinuous) fibres	Synth. filament tow
+2667	"Discontinuous synthetic fibres, carded or combed"	Carded synth. fibre
+2671	Regenerated fibre suitable for spinning	Regenerated fibre
+2672	"Waste of man-made fibres, not carded or combed"	Man-made fibre waste
+2681	Wool greasy or fleece-washed of sheep or lambs	Greasy wool
+2682	"Wool degreased, uncombed of sheep or lambs"	Degreased wool
+2683	"Fine animal hair, not carded or combed"	Fine animal hair
+2685	"Horsehair and other coarse animal hair, not carded or combed"	Coarse animal hair
+2686	"Waste of sheep's or lambs' wool, or of other animal hair, nes"	Wool waste
+2687	"Sheep's or lambs' wool, or of other animal hair, carded or combed"	Carded/combed wool
+2690	Old clothing and other old textile articles; rags	Used clothing & rags
+2711	"Animal or vegetable fertilizer, crude"	Crude organic fertilizer
+2712	Natural sodium nitrate	Nat. sodium nitrate
+2713	"Natural calcium phosphates, natural aluminium, etc"	Natural phosphates
+2714	"Potassium salts, natural, crude"	Natural potash salts
+2731	"Building and monumental (dimension) stone, roughly squared, split"	Rough building stone
+2732	"Gypsum, plasters, limestone flux and calcareous stone"	Gypsum & limestone
+2733	"Sands, excluding metal-bearing sands"	Sand
+2734	"Pebbles, gravel, crushed or broken stone, etc"	Gravel/crushed stone
+2741	"Sulphur (other than sublimed, precipitated or colloidal)"	Sulphur
+2742	"Iron pyrites, unroasted"	Iron pyrites
+2771	Industrial diamonds	Industrial diamonds
+2772	Other natural abrasives	Natural abrasives
+2782	"Clay and other refractory minerals, nes"	Clay/refrac. minrls.
+2783	Common salt; pure sodium chloride; salt liquors; sea water	Salt
+2784	Asbestos	Asbestos
+2785	"Quartz, mica, felspar, fluorspar, cryolite and chiolite"	"Quartz, mica & feldspars"
+2786	"Slag, scalings, dross and similar waste, nes"	Industrial slag & waste
+2789	"Minerals, crude, nes"	Other crude minerals
+2814	Roasted iron pyrites	Roasted iron pyrites
+2815	"Iron ore and concentrates, not agglomerated"	Iron ore (unagglo.)
+2816	Iron ore agglomerates	Iron ore pellets
+2820	Waste and scrap metal of iron or steel	Steel & iron scrap
+2860	Ores and concentrates of uranium and thorium	Uranium/thorium ore
+2871	Copper ore and concentrates; copper matte; cement copper	Copper ore
+2872	"Nickel ores and concentrates; nickel mattes, etc"	Nickel ore
+2873	Aluminium ores and concentrates (including alumina)	Bauxite & alumina
+2874	Lead ores and concentrates	Lead ore
+2875	Zinc ores and concentrates	Zinc ore
+2876	Tin ores and concentrates	Tin ore
+2877	Manganese ore and concentrates	Manganese ore
+2879	Ores and concentrates of other non-ferrous base metals	Other base metal ores
+2881	"Ash and residues, nes"	Ash/mineral residues
+2882	"Other non-ferrous base metal waste and scrap, nes"	Non-ferrous scrap
+2890	"Ores and concentrates of precious metals, waste, scrap"	Precious metal ore
+2911	"Bones, ivory, horns, coral, shells and similar products"	"Bones, ivory, shells"
+2919	"Other materials of animal origin, nes"	Other animal materials
+2922	"Natural gums, resins, lacs and balsams"	Nat. gums & resins
+2923	Vegetable plaiting materials	Plaiting materials
+2924	Plants and parts of trees used in perfumery; in pharmacy; etc	Aromatic plants
+2925	"Seeds, fruits and spores, nes, for planting"	Seeds for planting
+2926	"Live plants, bulbs, etc"	Live plants & bulbs
+2927	Cut flowers and foliage	Cut flowers/foliage
+2929	"Other materials of vegetable origin, nes"	Other veg. materials
+3221	"Anthracite, not agglomerated"	Anthracite coal
+3222	"Other coal, not agglomerated"	Bituminous coal
+3223	"Lignite, not agglomerated"	Lignite (brown coal)
+3224	"Peat, not agglomerated"	Peat
+3231	"Briquettes, ovoids, from coal, lignite or peat"	Coal briquettes
+3232	"Coke and semi-coke of coal, of lignite or peat; retort carbon"	Coke
+3330	Crude petroleum and oils obtained from bituminous materials	Crude oil
+3341	Gasoline and other light oils	Gasoline/light fuels
+3342	Kerosene and other medium oils	Kerosene & jet fuel
+3343	Gas oils	Diesel & gas oil
+3344	"Fuel oils, nes"	Heavy fuel oil
+3345	"Lubricating petroleum oils, and preparations, nes"	Lubricants
+3351	Petroleum jelly and mineral waxes	Petroleum jelly/wax
+3352	Mineral tars and products	Mineral tar products
+3353	"Mineral tar pitch, pitch coke"	Pitch & pitch coke
+3354	"Petroleum bitumen, petroleum coke and bituminous mixtures, nes"	Petrol. coke/bitumen
+3413	"Petroleum gases and other gaseous hydrocarbons, nes, liquefied"	Liquefied petroleum gas
+3414	"Petroleum gases, nes, in gaseous state"	Natural gas (gaseous)
+3415	"Coal gas, water gas and similar gases"	Manufactured gas
+3510	Electric current	Electricity
+4111	Fat and oils of fish and marine mammals	Fish & marine oil
+4113	"Animals oils, fats and greases, nes"	Other animal fat/oil
+4232	Soya bean oil	Soybean oil
+4233	Cotton seed oil	Cottonseed oil
+4234	Groundnut (peanut) oil	Peanut oil
+4235	Olive oil	Olive oil
+4236	Sunflower seed oil	Sunflower oil
+4239	"Other fixed vegetable oils, soft"	Other soft veg. oils
+4241	Linseed oil	Linseed oil
+4242	Palm oil	Palm oil
+4243	Coconut (copra) oil	Coconut oil
+4244	Palm kernel oil	Palm kernel oil
+4245	Castor oil	Castor oil
+4249	"Fixed vegetable oils, nes"	Other vegetable oils
+4311	Processed animal and vegetable oils	Processed oils/fats
+4312	Hydrogenated animal or vegetable oils and fats	Hydrog. oils/fats
+4313	"Fatty acids, acid oils, and residues; degras"	Fatty acids/residues
+4314	Waxes of animal or vegetable origin	Natural waxes
+5111	Acyclic hydrocarbons	Acyclic hydrocarbons
+5112	Cyclic hydrocarbons	Cyclic hydrocarbons
+5113	Halogenated derivatives of hydrocarbons	Halogenated hydrocarbons
+5114	"Hydrocarbons derivatives, nonhaloganeted"	Other hydrocarbon derivs.
+5121	"Acyclic alcohols, and their derivatives"	Acyclic alcohols
+5122	"Cyclic alcohols, and their derivatives"	Cyclic alcohols
+5123	"Phenols and phenol-alcohols, and their derivatives"	Phenols
+5137	Monocarboxylic acids and their derivatives	Monocarboxylic acids
+5138	Polycarboxylic acids and their derivatives	Polycarboxylic acids
+5139	"Oxygen-function acids, and their derivatives"	Oxygen-fn. acids
+5145	Amine-function compounds	Amines
+5146	Oxygen-function amino-compounds	Amino-oxygen cmpds.
+5147	Amide-function compounds; excluding urea	Amides (excl. urea)
+5148	Other nitrogen-function compounds	Other nitrogen compounds
+5154	Organo-sulphur compounds	Organo-sulphur compounds
+5155	Other organo-inorganic compounds	Other organo-inorg.
+5156	Heterocyclic compound; nucleic acids	Heterocyclic cmpds.
+5157	"Sulphonamides, sultones and sultams"	Sulphonamides
+5161	"Ethers, epoxides, acetals"	Ethers & epoxides
+5162	"Aldehyde, ketone and quinone-function compounds"	Aldehydes & ketones
+5163	"Inorganic esters, their salts and derivatives"	Inorganic esters
+5169	"Organic chemicals, nes"	Other organic chems.
+5221	Chemical elements	Chemical elements
+5222	Inorganic acids and oxygen compounds of non-metals	Inorganic acids
+5223	Halogen and sulphur compounds of non-metals	Halogen & sulphur cmpds
+5224	"Metallic oxides of zinc, iron, lead, chromium etc"	Metal oxides
+5225	"Inorganic bases and metallic oxides, hydroxides and peroxides"	Inorganic bases & hydroxides
+5231	Metallic salts and peroxysalts of inorganic acids	Metallic salts (I)
+5232	Metallic salts and peroxysalts of inorganic acids	Metallic salts (II)
+5233	Salts of metallic acids; compounds of precious metals	Precious metal compounds
+5239	"Inorganic chemical products, nes"	Other inorg. chems.
+5241	"Radio-active chemical elements, isotopes etc"	Radioactive isotopes
+5249	Other radio-active and associated materials	Other radioactive material
+5311	"Synthetic organic dyestuffs, etc, natural indigo and colour lakes"	Synthetic dyes
+5312	"Synthetic organic luminophores, indigo, lakes"	Luminescent dyes & lakes
+5322	"Dyeing, tanning extracts, tannins and their derivatives"	Tannins/dye extracts
+5323	Synthetic tanning substances; tanning preparations	Synthetic tanning agents
+5331	Other colouring matter; inorganic products use as luminophores	Pigments & colorants
+5332	Printing inks	Printing inks
+5334	Varnishes and lacquers; distempers etc	Varnishes & lacquers
+5335	"Glazes, driers, putty etc"	"Glazes, putty & driers"
+5411	Provitamins and vitamins	Vitamins
+5413	"Antibiotics, not put up as medicaments"	Bulk antibiotics
+5414	"Vegetable alkaloids and derivatives, not put up as medicaments"	Bulk alkaloids
+5415	"Hormones, natural, or reproduce by synthesis, in bulk"	Bulk hormones
+5416	"Glycosides, glands, antisera, vaccines and similar products"	Vaccines & antisera
+5417	Medicaments (including veterinary medicaments)	Medicines
+5419	"Pharmaceutical goods, other than medicaments"	Other pharma goods
+5513	"Essential oil, resinoid, etc"	Essential oils
+5514	"Mixtures of odoriferous substances, used in perfumery, food etc"	Fragrance mixtures
+5530	"Perfumery, cosmetics, toilet preparations, etc"	Perfumes & cosmetics
+5541	"Soaps, organic products and preparations for use as soap"	Soap
+5542	"Organic surface-active agents, nes"	Surfactants & detergents
+5543	"Polishes and creams, for furniture, floors, footwear, metals etc"	Polishes & waxes
+5621	"Mineral or chemical fertilizers, nitrogenous"	Nitrogen fertilizers
+5622	"Mineral or chemical fertilizers, phosphatic"	Phosphate fertilizers
+5623	"Mineral or chemical fertilizer, potassic"	Potash fertilizers
+5629	"Fertilizers, nes"	Other fertilizers
+5721	Propellent powders and other prepared explosives	Explosives
+5722	"Fuses, caps, igniters, detonators"	Detonators & fuses
+5723	Pyrotechnic articles	Fireworks & flares
+5821	Phenoplasts	Phenol-based plastics
+5822	Aminoplasts	Amino-based plastics
+5823	Alkyds and other polyesters	Polyesters & alkyds
+5824	Polyamides	Polyamides (nylon)
+5825	Polyurethanes	Polyurethanes
+5826	Epoxide resins	Epoxy resins
+5827	Silicones	Silicones
+5828	"Ion exchangers of the condensation, polycondensation etc"	Condensation ion exchangers
+5829	"Other condensation, polycodensation or polyaddition products"	Other condensation polymers
+5831	Polyethylene	Polyethylene
+5832	Polypropylene	Polypropylene
+5833	Polystyrene and its copolymers	Polystyrene
+5834	Polyvinyl chloride	PVC
+5835	Copolymers of vinyl chloride and vinyl acetate	Vinyl copolymers
+5836	Acrylic and methaacrylic polymers; acrylo-methacrylic copolymers	Acrylic polymers
+5837	Polyvinyl acetate	Polyvinyl acetate
+5838	Ion exchangers of the polymerization or copolymerization type	Polymerization ion exchangers
+5839	Other polymerization and copolymarization products	Other polymerized plastics
+5841	Regenerated cellulose	Regen. cellulose
+5842	Cellulose nitrates	Cellulose nitrates
+5843	Cellulose acetates	Cellulose acetates
+5849	Other chemical derivatives of cellulose; vulcanized fibre	Other cellulose derivs.
+5851	Modified natural resins etc; derivatives of natural rubber	Modified nat. resins
+5852	"Other artificial plastic materials, nes"	Other plastics
+5911	"Insecticides, for sale by retail or as preparations"	Insecticides
+5912	"Fungicides, for sale by retail or as preparation"	Fungicides
+5913	"Herbicides, for sale by retail or as preparation"	Herbicides
+5914	"Disinfectants, etc, for sale by retail or as preparation"	Disinfectants
+5921	"Starches, insulin and wheat gluten"	"Starch, insulin & gluten"
+5922	Albuminoid substances; glues	Glues & albumins
+5981	Woods and resin-based chemical products	Wood/resin chemicals
+5982	"Anti-knock preparation, anti-corrosive; viscosity improvers; etc"	Fuel & lubricant additives
+5983	"Organic chemical products, nes"	Other organic preps.
+5989	"Chemical products and preparations, nes"	Other chemical products
+6112	"Composition leather, in slabs, sheets or rolls"	Comp. leather sheets
+6113	Calf leather	Calf leather
+6114	Leather of other bovine cattle and equine leather	Cattle & equine leather
+6115	Sheep and lamb skin leather	Sheepskin leather
+6116	Leather of other hides or skins	Other finished leather
+6118	"Leather, specially dressed or finished, nes"	Specialty leather
+6121	"Articles of leather use in machinery or mechanical appliances, etc"	Industrial leather goods
+6122	"Saddlery and harness, of any material, for any kind of animal"	Saddlery & harness
+6123	Parts of footwear of any material except metal and asbestos	Footwear parts
+6129	Other articles of leather or of composition leather	Other leather arts.
+6130	"Furskins, tanned or dressed; pieces of furskin, tanned or dressed"	Dressed furskins
+6210	Materials of rubber	Rubber materials
+6251	"Tires, pneumatic, new, for motor cars"	Car tyres
+6252	"Tires, pneumatic, new, for buses and lorries"	Truck & bus tyres
+6253	"Tires, pneumatic, new, for aircraft"	Aircraft tyres
+6254	"Tires, pneumatic, new, for motorcycles and bicycles"	Motorcycle & bike tyres
+6259	"Other tires, tire cases, tire flaps and inner tubes, etc"	Other tyres & tubes
+6281	"Hygienic, pharmaceutical articles of unhardened vulcanized rubber"	Rubber medical goods
+6282	"Transmission, conveyor or elevator belts, of vulcanized rubber"	Rubber conveyor belts
+6289	"Other articles of rubber, nes"	Other rubber articles
+6330	Cork manufactures	Cork products
+6341	"Wood sawn lengthwise, veneer sheets etc, up to 5 mm in thickness"	Wood veneer/sheets
+6342	Plywood consisting solely of sheets of wood	Plywood
+6343	Improved wood and reconstituted wood	Reconstituted wood
+6344	"Wood-based panels, nes"	Other wood-based panels
+6349	"Wood, simply shaped, nes"	Other shaped wood
+6351	"Wood packing cases, boxes, cases, crates, etc, complete"	Wooden boxes & crates
+6352	"Casks, barrels; other coopers products and parts, including staves"	Barrels & casks
+6353	Builders` carpentry and joinery (including prefabricated)	Carpentry & joinery
+6354	Manufactures of wood for domestic or decorative use	Decorative wood articles
+6359	"Manufactured articles of wood, nes"	Other wood mfrs.
+6411	Newsprint	Newsprint
+6412	"Printing paper and writing paper, in rolls or sheets"	Printing & writing paper
+6413	"Kraft paper and paperboard, in rolls or sheets"	Kraft paper & board
+6415	"Paper and paperboard, in rolls or sheets, nes"	Other paper & board
+6416	Fibre building board of wood or other vegetable material	Fibreboard
+6417	"Paper and paperboard, creped, crinkled, etc, in rolls or sheets"	Creped/tissue paper
+6418	"Paper and paperboard, coated, impregnated, etc, in rolls or sheets"	Coated/treated paper
+6419	"Converted paper and paperboard, nes"	Other converted paper
+6421	"Packing containers, box files, etc, of paper, used in offices"	Paper packaging & files
+6422	Correspondence stationary	Stationery
+6423	"Registers, exercise books, file and book covers, etc, of paper"	Notebooks & books
+6424	"Paper and paperboard cut to size or shape, nes"	Cut & shaped paper
+6428	"Articles of paper pulp, paper, paperboard or cellulose wadding, nes"	Other paper articles
+6511	Silk yarn and spun from noil or waste; silkworm gut	Silk yarn
+6512	Yarn of wool or animal hair (including wool tops)	Wool yarn
+6513	Cotton yarn	Cotton yarn
+6514	"Yarn 85% of synthetic fibres, not for retail; monofil, strip, etc"	Synth. yarn (bulk)
+6515	"Yarn containing 85% or more of synthetic fibres, put up for retail"	Synth. yarn (retail)
+6516	Yarn containing less than 85% of discontinuous synthetic fibres	Blended synth. yarn
+6517	"Yarn of regenerated fibres, not for retail, monofil, strip, etc"	Regen. yarn (bulk)
+6518	"Yarn of regenerated fibres, put up for retail sale"	Regen. yarn (retail)
+6519	"Yarn of textile fibres, nes"	Other textile yarn
+6521	"Cotton fabrics, woven, unbleached, not mercerized"	Unbleached cotton fabric
+6522	"Cotton fabrics, woven, bleached, dyed, etc, or otherwise finished"	Finished cotton fabric
+6531	"Fabrics, woven, of continuous synthetic textile materials"	Woven synth. fabric
+6532	"Fabrics, woven, 85% plus of discontinuous synthetic fibres"	Woven staple syn. fabric
+6534	"Fabrics, woven, less 85% of discontinuous synthetic fibres"	Blended synthetic fabric
+6535	"Fabric, woven of continuous regenerated textile materials"	Woven regen. fabric
+6536	"Fabrics, woven, 85% plus of discontinuous regenerated fibres"	Woven regen. staple fabric
+6538	"Fabrics, woven, less 85% of discontinuous regenerated fibres"	Blended regenerated fabric
+6539	"Pile and chenille fabrics, woven, of man-made fibres"	Pile/chenille fabric
+6541	"Fabrics, woven, of silk, of noil or other waste silk"	Woven silk fabric
+6542	"Fabrics, woven, 85% plus of sheep's or lambs' wool or of fine hair"	Woven wool fabric
+6543	"Fabrics, woven, of sheep's or lambs' wool or of fine hair, nes"	Other woven wool fabric
+6544	"Fabrics, woven, of flax or of ramie"	Linen & ramie fabric
+6545	"Fabrics, woven of jute or other textile bast fibres of heading 2640"	Jute & bast fabric
+6546	"Fabrics of glass fibre (including narrow, pile fabrics, lace, etc)"	Glass fibre fabric
+6549	"Fabrics, woven, nes"	Other woven fabric
+6551	"Knitted etc, not elastic nor rubberized, of synthetic fibres"	Knitted synthetic fabric
+6552	"Knitted, not elastic nor rubberized, of fibres other than synthetic"	Knitted non-synthetic fabric
+6553	"Knitted or crocheted fabrics, elastic or rubberized"	Elastic knitted fabric
+6560	"Tulle, lace, embroidery, ribbons, trimmings and other small wares"	"Lace, ribbon & trimmings"
+6571	"Felt, articles of felt, nes, whether or not impregnated or coated"	Felt & felt articles
+6572	"Bonded fibre fabrics, etc, whether or not impregnated or coated"	Non-woven fabrics
+6573	"Coated or impregnated textile fabrics and products, nes"	Coated textile fabrics
+6574	Elastic fabrics and trimming (not knitted or crocheted)	Elastic woven fabrics
+6575	"Twine, cordage, ropes and cables and manufactures thereof"	"Rope, twine & cordage"
+6576	"Hat shapes, hat-forms, hat bodies and hoods"	Hat blanks & forms
+6577	"Wadding, wicks and textiles fabrics for use in machinery or plant"	Industrial textiles
+6579	Special products of textile materials	Other tech. textiles
+6581	"Bags, sacks of textile materials, for the packing of goods"	Textile sacks & bags
+6582	"Tarpaulins, sails, tents, camping goods, etc, of textile fabrics"	"Tarpaulins, tents & sails"
+6583	"Travelling rugs, blankets (non electric), not knitted or crocheted"	Blankets & travel rugs
+6584	"Linens and furnishing articles of textile, not knitted or crocheted"	Bed & table linens
+6589	"Other made-up articles of textile materials, nes"	Other made-up textiles
+6591	Linoleum and similar floor covering	Linoleum & vinyl flooring
+6592	"Carpets, carpeting and rugs, knotted"	Knotted carpets & rugs
+6593	"Kelem, Schumacks and Karamanie rugs and the like"	Flat-woven rugs
+6594	"Carpets, rugs, mats, of wool or fine animal hair"	Wool carpets & rugs
+6595	"Carpets, rugs, mats, of man-made textile materials, nes"	Synthetic carpets & rugs
+6596	"Carpets, rugs, mats, of other textile materials, nes"	Other carpets & rugs
+6597	"Plaits, plaited products for all uses; straw envelopes for bottles"	Plaited straw products
+6611	"Lime, quick, slaked and hydraulic (no calcium oxide or hydroxide)"	Lime
+6612	Cement	Cement
+6613	"Building and monumental stone, worked, and articles thereof"	Worked building stone
+6618	"Construction materials, of asbestos-cement or fibre-cements, etc"	Fibre cement products
+6623	Refractory bricks and other refractory construction materials	Refractory bricks
+6624	"Non-refractory ceramic bricks, tiles, pipes and similar products"	Ceramic bricks & tiles
+6631	"Hand polishing stone, grindstones, grinding wheels, etc"	Grindstones & abrasive wheels
+6632	"Abrasive power or grain, on a base of woven fabrics"	Abrasive cloth & paper
+6633	"Manufactures of mineral materials, nes (other than ceramic)"	Other mineral products
+6635	"Wool; expanding or insulating mineral materials, nes"	Mineral wool insulation
+6637	"Refractory goods, nes"	Other refractory goods
+6638	Manufactures of asbestos; friction materials	Asbestos & friction goods
+6639	"Articles of ceramic materials, nes"	Other ceramic articles
+6641	"Glass in the mass, in balls, rods or tubes (nonoptical); waste"	Basic glass & waste
+6642	Optical glass and elements of optical glass (unworked)	Optical glass blanks
+6643	"Drawn or blown glass (flashed glass), unworked, in rectangles"	Drawn & blown glass
+6644	"Glass, cast, rolled, etc, surface-ground, but no further worked"	Ground flat glass
+6645	"Cast, rolled glass (flashed or wired), unworked, in rectangles"	Cast & wired glass
+6646	"Bricks, tiles, etc of pressed or moulded glass, used in building"	Glass building blocks & tiles
+6647	"Safety glass consisting of toughened or laminated glass, cut or not"	Safety glass
+6648	"Glass mirror, unframed, framed or backed"	Glass mirrors
+6649	"Glass, nes"	Other glass products
+6651	Bottles etc of glass	Glass bottles & jars
+6652	"Glassware (other than heading 66582), for indoor decoration"	Decorative glassware
+6658	"Articles made of glass, nes"	Other glassware
+6664	Porcelain or china house ware	China/porcelain ware
+6665	"Articles of domestic or toilet purposes, of other kind of pottery"	Other pottery wares
+6666	"Ornaments, personal articles of porcelain, china, or ceramic, nes"	Ceramic ornaments
+6671	"Pearls, not mounted, set or strung"	Loose pearls
+6672	"Diamonds (non-industrial), not mounted or set"	Gem diamonds
+6673	"Precious and semi-precious stones, not mounted, set or strung"	Loose gemstones
+6674	Synthetic or reconstructed precious or semi-precious stones	Synthetic gemstones
+6712	"Pig iron, cast iron, spiegeleisen, in pigs, blocks, lumps, etc"	Pig iron & cast iron
+6713	"Iron and steel powders, shot or sponge"	Iron & steel powder
+6716	Ferro-alloys	Ferro-alloys
+6724	"Puddled bars, pilings; ingots, blocks, lumps, etc, of iron or steel"	Steel ingots & blooms
+6725	"Blooms, billets, slabs and sheet bars, of iron or steel"	Steel billets & slabs
+6727	Iron or steel coils for re-rolling	Steel coils for re-rolling
+6731	Wire rod of iron or steel	Steel wire rod
+6732	"Bars, rods (not wire rod), from iron or steel; hollow mining drill"	Steel bars & rods
+6733	"Angles, shapes, sections and sheet piling, of iron or steel"	Steel sections & profiles
+6741	Universal plates of iron or steel	Steel universal plates
+6744	"Sheet, plates, rolled of thickness 4,75mm plus, of iron or steel"	Thick steel plate
+6745	"Sheet, plates, rolled of thickness 3mm to 4,75mm, of iron or steel"	Medium steel plate
+6746	"Sheet, plates, rolled of thickness less 3mm, of iron or steel"	Thin steel sheet
+6747	"Tinned sheets, plates of steel (not of high carbon or alloy steel)"	Tinplate
+6749	"Other sheet and plates, of iron or steel, worked"	Other worked steel
+6750	"Hoop and strip of iron or steel, hot-rolled or cold-rolled"	Steel strip & hoop
+6760	"Rails and railway track construction materials, of iron or steel"	Steel rails & track
+6770	"Iron or steel wire (excluding wire rod), not insulated"	Steel wire
+6781	"Tubes and pipes, of cast iron"	Cast iron pipes & tubes
+6782	"Seamless tubes, pipes; blanks for tubes and pipes, of iron or steel"	Seamless steel tubes
+6783	"Other tubes and pipes, of iron or steel"	Welded steel tubes
+6784	High-pressure hydro-electric conduit of steel	Steel hydro conduit
+6785	"Tube and pipes fittings, of iron or steel"	Steel pipe fittings
+6793	"Steel and iron forging and stampings, in the rough state"	Steel forgings & stampings
+6794	"Castings of iron or steel, in rough state"	Iron & steel castings
+6811	"Silver, unwrought, unworked, or semi-manufactured"	Silver (unwrought)
+6812	"Metals of platinum group, unwrought, unworked, or semi-manufactured"	Platinum group metals
+6821	"Copper and copper alloys, refined or not, unwrought"	Copper (unwrought)
+6822	"Copper and copper alloys, worked"	Copper (worked)
+6831	"Nickel and nickel alloys, unwrought"	Nickel (unwrought)
+6832	"Nickel and nickel alloys, worked"	Nickel (worked)
+6841	"Aluminium and aluminium alloys, unwrought"	Aluminium (unwrought)
+6842	"Aluminium and aluminium alloys, worked"	Aluminium (worked)
+6851	"Lead, and lead alloys, unwrought"	Lead (unwrought)
+6852	"Lead and lead alloys, worked"	Lead (worked)
+6861	"Zinc and zinc alloys, unwrought"	Zinc (unwrought)
+6863	Zinc and zinc alloys worked	Zinc (worked)
+6871	"Tin and tin alloys, unwrought"	Tin (unwrought)
+6872	Tin and tin alloys worked	Tin (worked)
+6880	"Uranium depleted in U235, thorium, and alloys, nes; waste and scrap"	Depleted U & thorium
+6891	"Tungsten, molybdenum, tantalum, magnesium, unwrought; waste, scrap"	"Tungsten, Mo & Ta"
+6899	"Base metals, nes and cermets, unwrought (including waste and scrap)"	Other base metals
+6911	"Structures and parts of, of iron, steel; plates, rods, and the like"	Steel structures
+6912	"Structures and parts of, of aluminium; plates, rods, and the like"	Aluminium structures
+6921	"Iron, steel, aluminium reservoirs, tanks, etc, capacity 300 lt plus"	Large metal tanks
+6924	"Cask, drums, etc, of iron, steel, aluminium, for packing goods"	Metal drums & casks
+6931	"Wire, cables, cordage, ropes, plaited bans, sling and the like"	Metal wire & cables
+6932	Barbed iron or steel wire: fencing wire	Barbed wire & fencing
+6935	"Gauze, cloth, grill, netting, reinforced fabric and the like"	Metal mesh & netting
+6940	"Nails, screws, nuts, bolts, rivets, etc, of iron, steel or copper"	Fasteners & hardware
+6951	"Hand tools, used in agriculture, horticulture or forestry"	Farm hand tools
+6953	Other hand tools	Hand tools
+6954	"Interchangeable tools for hand or machine tools (tips, blades, etc)"	Cutting tool inserts
+6960	Cutlery	Cutlery
+6973	"Domestic, non-electric, heating, cooking apparatus, and parts, nes"	Non-electric cookers
+6974	"Base metal domestic articles, nes, and parts thereof, nes"	Metal kitchenware
+6975	"Base metal indoors sanitary ware, and parts thereof, nes"	Metal sanitary fittings
+6978	"Household appliances, decorative article, etc, of base metal, nes"	Metal household goods
+6991	"Locksmiths wares, safes, etc, and hardware, nes, of base metal"	"Locks, safes & hardware"
+6992	"Chain and parts thereof, of iron or steel"	Steel chain
+6993	"Pins, needles, etc, of iron, steel; metal fittings for clothing"	"Pins, needles & closures"
+6994	"Springs and leaves for springs, of iron, steel or copper"	Metal springs
+6996	Miscellaneous articles of base metal	Other base metal articles
+6997	"Articles of iron or steel, nes"	Other steel articles
+6998	"Articles, nes, of copper, nickel, aluminium, lead, zinc and tin"	Other non-ferrous articles
+6999	"Other base metal manufactures, nes; and of cermets"	Other metal mfrs.
+7111	Steam and other vapour-generated boilers; super-heated water boiler	Steam boilers
+7112	Auxiliary plant for boilers of heading 7111; condensers	Boiler auxiliary plant
+7119	"Parts, nes of boilers and auxiliary plant of headings 7111 and 7112"	Boiler parts
+7126	"Steam power units (mobile engines but not steam tractors, etc)"	Steam power units
+7129	"Parts, nes of steam power units"	Steam engine parts
+7131	"Internal combustion piston engines, for aircraft, and parts, nes"	Aircraft piston engines
+7132	"Motor vehicles piston engines, headings: 722; 78; 74411 and 95101"	Vehicle piston engines
+7133	"Internal combustion piston engines, marine propulsion"	Marine piston engines
+7138	"Internal combustion piston engines, nes"	Other piston engines
+7139	"Piston engines parts, nes, falling in headings: 7132, 7133 and 7138"	Piston engine parts
+7144	Reaction engines	Jet engines
+7148	"Gas turbines, nes"	Gas turbines
+7149	"Parts, nes of the engines and motors of group 714 and item 71888"	Turbine/engine parts
+7161	"Motors and generators, direct current"	DC motors/generators
+7162	"Electric motors, generators (not direct current); generating sets"	AC motors/generators
+7163	Rotary converters	Rotary converters
+7169	"Parts, nes of rotating electric plant"	Electric motor parts
+7187	"Nuclear reactors, and parts thereof, nes"	Nuclear reactors
+7188	"Engines and motors, nes (wind, hot air engines, water wheel, etc)"	Other engines/motors
+7211	"Agricultural and horticultural machinery for soil preparation, etc"	Soil tillage machinery
+7212	"Harvesting and threshing machines; fodder presses, etc; parts nes"	Harvesting machinery
+7213	"Dairy machinery, nes (including milking machines), and parts nes"	Dairy machinery
+7219	"Agricultural machinery and appliances, nes, and parts thereof, nes"	Other farm machinery
+7223	Track-laying tractors	Crawler tractors
+7224	"Wheeled tractors (other than those falling in heading 74411, 7832)"	Wheeled tractors
+7233	"Road rollers, mechanically propelled"	Road rollers
+7234	"Construction and mining machinery, nes"	Construction machinery
+7239	"Parts, nes of machinery and equipment of headings 72341 to 72346"	Constr. mach. parts
+7243	"Sewing machines, furniture, needles etc, and parts thereof, nes"	Sewing machines
+7244	Machines for extruding man-made textile; other textile machinery	Textile extrusion machines
+7245	"Weaving, knitting, etc, machines, machines for preparing yarns, etc"	Weaving & knitting machines
+7246	Auxiliary machinery for use with those of headings 72451 to 72453	Textile mach. aux.
+7247	"Textile machinery, nes for cleaning, cutting, etc, and parts nes"	Other textile machinery
+7248	"Machinery for preparing, tanning, working leather, etc; parts nes"	Leather working machinery
+7251	"Machinery for making, finishing cellulose pulp, paper or paperboard"	Pulp & paper machinery
+7252	"Machinery for making paper pulp, paper, paperboard; cutting machines"	Paper cutting machinery
+7259	"Parts, nes of the machines falling within heading 725"	Pulp & paper mach. parts
+7263	"Machinery, accessories for type-setting, for printing blocks, etc"	Typesetting machinery
+7264	Printing presses	Printing presses
+7267	Other printing machinery; machines for uses ancilliary to printing	Other printing mach.
+7268	"Bookbinding machinery; parts thereof, nes"	Bookbinding machinery
+7269	"Parts, nes of machines falling within headings 72631, 7264, 7267"	Printing mach. parts
+7271	"Machinery for the grain milling industry; working cereals, parts"	Grain milling machinery
+7272	"Other food-processing machinery and parts thereof, nes"	Food processing machinery
+7281	"Machine-tools for specialized industries; parts or accessories, nes"	Specialised machine-tools
+7283	"Other mineral working machinery; and parts thereof, nes"	Mineral working machinery
+7284	"Machinery for specialized industries and parts thereof, nes"	Other specialist machinery
+7361	Metal cutting machine-tools	Metal cutting machines
+7362	Metal forming machine-tool	Metal forming machines
+7367	"Other machines-tools for working metal or metal carbides, nes"	Other metalwkg. mach
+7368	"Work holders, dividing heads for machine-tools, etc; tool holders"	Machine-tool access.
+7369	"Parts, nes of and accessories for machine-tools of heading 736"	Metalworking machine parts
+7371	"Metallurgy and metal foundry equipment, and parts thereof, nes"	Foundry & smelting equip.
+7372	"Rolling mills, rolls therefor, and parts, nes of rolling mills"	Rolling mills
+7373	"Welding, brazing, cutting, etc machines and appliances, parts, nes"	Welding & cutting equip.
+7411	"Gas generators, and parts, nes of gas generators"	Gas generators
+7412	"Furnace burners; mechanical stokers, etc, and parts thereof, nes"	Burners & stokers
+7413	"Industrial and laboratory furnaces and ovens, etc, parts, nes"	Industrial furnaces
+7414	"Non-domestic refrigerators and refrigerating equipment, parts, nes"	Industrial refrig.
+7415	"Air conditioning machines and parts thereof, nes"	Air conditioning units
+7416	"Machinery, plant, laboratory equipment for heating and cooling, nes"	Heating & cooling equip.
+7421	Reciprocating pumps (other than those of heading 74281)	Reciprocating pumps
+7422	Centrifugal pumps (other than those of heading 74281)	Centrifugal pumps
+7423	Rotary pumps (other than those of heading 74281)	Rotary pumps
+7428	Other pumps for liquids and liquid elevators	Other liquid pumps
+7429	"Parts, nes of pumps and liquids elevators falling in heading 742"	Liquid pump parts
+7431	"Air pumps, vacuum pumps and air or gas compressors"	Air & gas compressors
+7432	"Parts, nes of the pumps and compressor falling within heading 7431"	Compressor parts
+7433	"Free-piston generators for gas turbines and parts thereof, nes"	Free-piston generators
+7434	"Fans, blowers and the like, and parts thereof, nes"	Fans & blowers
+7435	Centrifuges	Centrifuges
+7436	"Filtering and purifying machinery, apparatus for liquids and gases"	Filters & purifiers
+7439	"Parts, nes of the machines falling within headings 7435 and 7436"	Filter & centrifuge parts
+7441	"Work trucks, of the type use in factories, dock areas, etc"	Industrial trucks
+7442	"Lifting, handling, loading machinery, telphers and conveyors"	Cranes & conveyors
+7449	"Parts, nes of the machinery falling within heading 7442"	Crane/conveyor parts
+7451	"Power hand tools, pneumatic or non-electric, and parts thereof, nes"	Power hand tools
+7452	"Other non-electrical machines and parts thereof, nes"	Other non-elec. mach
+7491	"Ball, roller or needle roller bearings"	Bearings
+7492	"Cocks, valves and similar appliances, for pipes boiler shells, etc"	Valves & cocks
+7493	"Shaft, crank, bearing housing, pulley and pulley blocks, etc"	"Shafts, cranks & pulleys"
+7499	"Other non-electric parts and accessories of machinery, nes"	Other machinery parts
+7511	Typewriters; cheque-writing machines	Typewriters
+7512	"Calculating, accounting, cash registers, ticketing, etc, machines"	Calculators & cash registers
+7518	"Office machines, nes"	Other office machines
+7521	Analogue and hybrid data processing machines	Analogue computers
+7522	Complete digital data processing machines	Digital computers
+7523	Complete digital central processing units; digital processors	Computer processors
+7524	"Digital central storage units, separately consigned"	Computer storage units
+7525	"Peripheral units, including control and adapting units"	Computer peripherals
+7528	"Off-line data processing equipment, nes"	Other data equip.
+7591	"Parts, nes of and accessories for machines of headings 7511 or 7518"	Typewriter & office parts
+7599	"Parts, nes of and accessories for machines of headings 7512 and 752"	Computer/calc. parts
+7611	"Television receivers, colour"	Colour TV sets
+7612	"Television receivers, monochrome"	Black & white TVs
+7621	Radio receivers for motor-vehicles	Car radios
+7622	Portable radio receivers	Portable radios
+7628	Other radio receivers	Other radio receivers
+7631	"Gramophones and record players, electric"	Record players
+7638	"Other sound recording and reproducer, nes; video recorders"	Tape & video recorders
+7641	Electrical line telephonic and telegraphic apparatus	Telephones & telegraphs
+7642	Microphones; loud-speakers; audio-frequency electric amplifiers	Speakers & amplifiers
+7643	"Television, radio-broadcasting; transmitters, etc"	Broadcast transmitters
+7648	"Telecommunications equipment, nes"	Other telecom equip.
+7649	"Parts, nes of and accessories for apparatus falling in heading 76"	Consumer elec. parts
+7711	"Transformers, electrical"	Electrical transformers
+7712	"Other electric power machinery, parts, nes"	Other power machinery
+7721	"Switches, relays, fuses, etc; switchboards and control panels, nes"	Switchgear & control panels
+7722	"Printed circuits, and parts thereof, nes"	Printed circuit boards
+7723	"Fixed, variable resistors, other than heating resistors, parts, nes"	Resistors
+7731	"Insulated electric wire, cable, bars, etc"	Electric wire & cable
+7732	Electrical insulating equipment	Electrical insulators
+7741	Electro-medical equipment	Electro-medical devices
+7742	"X-ray apparatus and equipment; accessories; and parts, nes"	X-ray equipment
+7751	"Household laundry equipment, nes"	Washing machines
+7752	Domestic refrigerators and freezers	Fridges & freezers
+7753	Domestic dishwashing machines	Dishwashers
+7754	"Electric shavers and hair clippers, parts thereof, nes"	Electric shavers
+7757	"Domestic electro-mechanical appliances; and parts thereof, nes"	Small kitchen appls.
+7758	"Electro-thermic appliances, nes"	Electric heating appliances
+7761	"Television picture tubes, cathode ray"	CRT picture tubes
+7762	Other electronic valves and tubes	Electronic valves & tubes
+7763	"Diodes, transistors, photocells, etc"	Diodes & transistors
+7764	Electronic microcircuits	Microchips
+7768	"Crystals, and parts, nes of electronic components of heading 776"	Electronic components
+7781	"Batteries and electric accumulators, and parts thereof, nes"	Batteries
+7782	Electric filament lamps and discharge lamps; arc-lamps	Electric lamps & bulbs
+7783	"Automotive electrical equipment; and parts thereof, nes"	Automotive electrics
+7784	"Electro-mechanical hand tools, and parts thereof, nes"	Electric hand tools
+7788	"Other electrical machinery and equipment, nes"	Other electrical equip.
+7810	Passenger motor vehicles (excluding buses)	Passenger cars
+7821	Motor vehicles for the transport of goods or materials	Goods trucks & lorries
+7822	Special purpose motor lorries and vans	Special purpose veh.
+7831	Public service type passenger motor vehicles	Buses & coaches
+7832	Road tractors for semi-trailers	Semi-trailer tractors
+7841	"Chassis fitted with engines, for vehicles of headings 722, 781-783"	Vehicle chassis
+7842	"Bodies, for vehicles of headings 722, 781-783"	Vehicle bodies
+7849	"Other parts and accessories, for vehicles of headings 722, 781-783"	Motor vehicle parts
+7851	"Motorcycles, auto-cycles; side-cars of all kind, etc"	Motorcycles
+7852	"Cycles, not motorized"	Bicycles
+7853	"Invalid carriages; parts, nes of articles of heading 785"	Wheelchairs & invalid cars
+7861	Trailers and transports containers	Trailers & containers
+7868	"Other not mechanically propelled vehicles; and parts, nes"	Other non-motor veh.
+7911	"Rail locomotives, electric"	Electric locomotives
+7912	Other rail locomotives; tenders	Other locomotives
+7913	"Mechanically propelled railway, tramway, trolleys, etc"	Rail motor vehicles
+7914	"Railway, tramway passenger coaches, etc, not mechanically propelled"	Passenger rail coaches
+7915	"Railway and tramway freight, etc, not mechanically propelled"	Freight rail wagons
+7919	"Railway track fixtures, and fittings, etc, parts nes of heading 791"	Railway track equipment
+7921	Helicopters	Helicopters
+7922	Aircraft of an unladen weight not exceeding 2000 kg	Light aircraft (<2t)
+7923	Aircraft of an unladen weight from 2000 kg to 15000 kg	Medium aircraft (2-15t)
+7924	Aircraft of an unladen weight exceeding 15000 kg	Heavy aircraft (>15t)
+7928	"Aircraft, nes and associated equipment"	Other aircraft & equip.
+7929	"Parts, nes of the aircraft of heading 792"	Aircraft parts
+7931	Warships	Warships
+7932	"Ships, boats and other vessels"	Ships & boats
+7933	"Ships, boats and other vessels for breaking up"	Ships for scrapping
+7938	"Tugs, special purpose vessels and floating structures"	Tugs & special vessels
+8121	"Central heating equipment, not electrically heated, parts, nes"	Central heating
+8122	Ceramic plumbing fixtures	Ceramic plumbing
+8124	"Lighting fixture and fittings, lamps, lanterns, and parts, nes"	Lighting fixtures
+8211	"Chairs and other seats; and parts thereof, nes"	Chairs & seating
+8212	"Furniture for medical, surgical, dental or veterinary practice"	Medical furniture
+8219	"Other furniture and parts thereof, nes"	Other furniture
+8310	"Travel goods, handbags etc, of leather, plastics, textile, others"	Bags & travel goods
+8421	"Men's and boys' outerwear, textile fabrics not knitted or crocheted; overcoats and other coats"	Men's coats & overcoats
+8422	"Men's and boys' outerwear, textile fabrics not knitted or crocheted; suits"	Men's suits
+8423	"Men's and boys' outerwear, textile fabrics not knitted or crocheted; trousers, breeches and the like"	Men's trousers
+8424	"Men's and boys' outerwear, textile fabrics not knitted or crocheted; jackets, blazers and the like"	Men's jackets & blazers
+8429	"Men's and boys' outerwear, textile fabrics not knitted or crocheted; other outer garments"	Other men's outerwear
+8431	"Womens, girls, infants outerwear, textile, not knitted or crocheted; coats and jackets"	Women's coats & jackets
+8432	"Womens, girls, infants outerwear, textile, not knitted or crocheted; suits and costumes"	Women's suits & costumes
+8433	"Womens, girls, infants outerwear, textile, not knitted or crocheted; dresses"	Women's dresses
+8434	"Womens, girls, infants outerwear, textile, not knitted or crocheted; skirts"	Women's skirts
+8435	"Womens, girls, infants outerwear, textile, not knitted or crocheted; blouses"	Women's blouses
+8439	"Womens, girls, infants outerwear, textile, not knitted or crocheted; other outer garments of textile fabrics, not knitted, crocheted"	Other women's outerwear
+8441	"Under garments of textile fabrics, not knitted or crocheted; mens and boys shirts"	Men's shirts
+8442	"Under garments of textile fabrics, not knitted or crocheted; mens, boys under garments; other than shirts"	Men's underwear
+8443	"Under garments of textile fabrics, not knitted or crocheted; womens, girls, infants under garments, textile, not knitted, etc"	Women's underwear
+8451	"Outerwear knitted or crocheted, not elastic nor rubberized; jerseys, pullovers, slip-overs, cardigans, etc"	Sweaters & cardigans
+8452	"Outerwear knitted or crocheted, not elastic nor rubberized; womens, girls, infants, suits, dresses, etc, knitted, crocheted"	Women's knit dresses
+8459	"Outerwear knitted or crocheted, not elastic nor rubberized; other, clothing accessories, non-elastic, knitted or crocheted"	Other knit outerwear
+8461	"Under-garments, knitted or crocheted; of wool or fine animal hair, not elastic nor rubberized"	Wool knit underwear
+8462	"Under-garments, knitted or crocheted; of cotton, not elastic nor rubberized"	Cotton knit underwear
+8463	"Under-garments, knitted or crocheted; of synthetic fibres not elastic nor rubberized"	Synthetic knit underwear
+8464	"Under-garments, knitted or crocheted; of other fibres, not elastic nor rubberized"	Other knit underwear
+8465	"Corsets, garters, etc, not knitted or crocheted, elastic or not"	Corsets & foundation wear
+8471	"Clothing accessories, of textile fabrics, not knitted or crocheted"	Woven clothing accessories
+8472	"Clothing accessories, knitted or crocheted, nes"	Knit clothing accessories
+8481	"Articles of apparel, clothing accessories of leather"	Leather apparel
+8482	"Articles of apparel, clothing accessories of plastic or rubber"	Rubber & plastic apparel
+8483	Fur clothing (not headgear) and other articles made of furskins	Fur clothing
+8484	"Headgear and fitting thereof, nes"	Hats & headgear
+8510	Footwear	Footwear
+8710	Optical instruments and apparatus	Optical instruments
+8720	"Medical instruments and appliances, nes"	Medical instruments
+8731	"Gas, liquid and electricity supply or production meters; etc"	Utility meters
+8732	Counting devices non-electrical; stroboscopes	Counting devices
+8741	"Surveying, navigational, compasses, etc, instruments, nonelectrical"	Surveying instruments
+8742	"Drawing, marking-out and mathematical calculating instruments, etc"	Drawing & measuring tools
+8743	"Gas, liquid control instruments and apparatus, non-electrical"	Flow control instr.
+8744	"Nonmechanical or electrical instruments for physical, etc, analysis"	Laboratory analysers
+8745	"Measuring, controlling and scientific instruments, nes"	Other measuring instruments
+8748	"Electrical measuring, controlling, etc, instruments, apparatus, nes"	Electrical instruments
+8749	"Parts, nes, and accessories of headings 873, 8743, 87454 or 8748"	Instrument parts
+8811	"Photographic cameras, flashlight apparatus, parts, accessories, nes"	Cameras & flash equip.
+8812	"Cinematographic cameras, projectors, etc, parts, accessories, nes"	Film cameras & projectors
+8813	"Photographic and cinematographic apparatus and equipment, nes"	Other photo equip.
+8821	Chemical products and flashlight materials for use in photografy	Photographic chemicals
+8822	"Photographic film, plates and paper (other than cinematograph film)"	Photo film & paper
+8830	"Cinematograph film, exposed and developed"	Developed cinema film
+8841	Lenses and other optical elements of any material	Optical lenses & elements
+8842	Spectacles and spectacle frames	Spectacles & frames
+8851	"Watches, watch movements and case"	Watches
+8852	"Clocks, clock movements and parts"	Clocks & clock parts
+8921	"Printed books, pamphlets, maps and globes"	"Books, maps & globes"
+8922	"Newspapers, journals and periodicals"	Newspapers & periodicals
+8924	"Picture postcards, decalcomanias, etc, printed"	Postcards & transfers
+8928	"Printed matter, nes"	Other printed matter
+8931	"Plastic packing containers, lids, stoppers and other closures"	Plastic packaging
+8932	Plastic sanitary and toilet articles	Plastic sanitary articles
+8933	Personal adornments and ornaments articles of plastic	Plastic ornaments
+8935	Articles of electric lighting of plastic	Plastic lighting parts
+8939	Miscellaneous articles of plastic	Other plastic articles
+8941	"Baby carriages and parts thereof, nes"	Prams & pushchairs
+8942	"Children's toys, indoor games, etc"	Toys & games
+8946	Non-military arms and ammunition therefor	Sporting arms & ammo
+8947	"Other sporting goods and fairground amusements, etc"	Sports & leisure goods
+8951	"Office and stationary supplies, of base metal"	Metal office supplies
+8952	"Pens, pencils and, fountain pens"	Pens & pencils
+8959	Other office and stationary supplies	Other stationery
+8960	"Works of art, collectors' pieces and antiques"	Art & antiques
+8972	Imitation jewellery	Costume jewellery
+8973	"Precious jewellery, goldsmiths' or silversmiths' wares"	Fine jewellery
+8974	"Other articles of precious metals or rolled precious metals, nes"	Precious metalwares
+8981	"Pianos, other string musical instruments"	Pianos & string instruments
+8982	"Musical instruments, nes"	Other musical instruments
+8983	"Sound recording tape, discs"	Recorded media
+8989	"Parts, nes of and accessories for musical instruments; metronomes"	Musical instr. parts
+8991	"Articles and manufacture of carving, moulding materials, nes"	Carved/moulded goods
+8993	"Candles, matches, combustible products, etc"	Candles & matches
+8994	"Umbrellas, canes and similar articles and parts thereof"	Umbrellas & canes
+8996	"Orthopaedic appliances, hearing aids, artificial parts of the body"	Hearing aids
+8997	"Basketwork, wickerwork; brooms, paint rollers, etc"	Baskets & brooms
+8998	"Small-wares and toilet articles, nes; sieves; tailors' dummies, etc"	Toilet & small wares
+8999	"Manufactured goods, nes"	Other manufactures
+9110	Postal packages not classified according to kind	Postal parcels
+9310	"Special transactions, commodity not classified according to class"	Special transactions
+9410	"Animals, live, nes, (including zoo animals, pets, insects, etc)"	Other live animals
+9510	"Armoured fighting vehicles, war firearms, ammunition, parts, nes"	Military arms & vehicles
+9610	"Coin (other than gold coin), not being legal tender"	Non-monetary coins
+9710	"Gold, non-monetary (excluding gold ores and concentrates)"	Gold (non-monetary)

@@ -1,0 +1,352 @@
+[
+  {
+    "sitc2": "00",
+    "sitc2_name": "Live animals chiefly for food",
+    "nickname2": "Livestock"
+  },
+  {
+    "sitc2": "01",
+    "sitc2_name": "Meat and preparations",
+    "nickname2": "Meat"
+  },
+  {
+    "sitc2": "02",
+    "sitc2_name": "Dairy products and birds' eggs",
+    "nickname2": "Dairy & Eggs"
+  },
+  {
+    "sitc2": "03",
+    "sitc2_name": "Fish, crustacean and molluscs, and preparations thereof",
+    "nickname2": "Fish & Seafood"
+  },
+  {
+    "sitc2": "04",
+    "sitc2_name": "Cereals and cereal preparations",
+    "nickname2": "Cereals"
+  },
+  {
+    "sitc2": "05",
+    "sitc2_name": "Vegetables and fruit",
+    "nickname2": "Fruit & Veg"
+  },
+  {
+    "sitc2": "06",
+    "sitc2_name": "Sugar, sugar preparations and honey",
+    "nickname2": "Sugar & Honey"
+  },
+  {
+    "sitc2": "07",
+    "sitc2_name": "Coffee, tea, cocoa, spices, and manufactures thereof",
+    "nickname2": "Coffee/Tea/Cocoa"
+  },
+  {
+    "sitc2": "08",
+    "sitc2_name": "Feeding stuff for animals (not including unmilled cereals)",
+    "nickname2": "Animal Feed"
+  },
+  {
+    "sitc2": "09",
+    "sitc2_name": "Miscellaneous edible products and preparations",
+    "nickname2": "Processed Foods"
+  },
+  {
+    "sitc2": "11",
+    "sitc2_name": "Beverages",
+    "nickname2": "Beverages"
+  },
+  {
+    "sitc2": "12",
+    "sitc2_name": "Tobacco and tobacco manufactures",
+    "nickname2": "Tobacco"
+  },
+  {
+    "sitc2": "21",
+    "sitc2_name": "Hides, skins and furskins, raw",
+    "nickname2": "Raw Hides"
+  },
+  {
+    "sitc2": "22",
+    "sitc2_name": "Oil seeds and oleaginous fruit",
+    "nickname2": "Oilseeds"
+  },
+  {
+    "sitc2": "23",
+    "sitc2_name": "Crude rubber (including synthetic and reclaimed)",
+    "nickname2": "Crude Rubber"
+  },
+  {
+    "sitc2": "24",
+    "sitc2_name": "Cork and wood",
+    "nickname2": "Cork & Wood"
+  },
+  {
+    "sitc2": "25",
+    "sitc2_name": "Pulp and waste paper",
+    "nickname2": "Pulp & Wastepaper"
+  },
+  {
+    "sitc2": "26",
+    "sitc2_name": "Textile fibres (not wool tops) and their wastes (not in yarn)",
+    "nickname2": "Textile Fibres"
+  },
+  {
+    "sitc2": "27",
+    "sitc2_name": "Crude fertilizer and crude minerals",
+    "nickname2": "Crude Minerals"
+  },
+  {
+    "sitc2": "28",
+    "sitc2_name": "Metalliferous ores and metal scrap",
+    "nickname2": "Ores & Scrap"
+  },
+  {
+    "sitc2": "29",
+    "sitc2_name": "Crude animal and vegetable materials, nes",
+    "nickname2": "Crude Materials n.e.s."
+  },
+  {
+    "sitc2": "32",
+    "sitc2_name": "Coal, coke and briquettes",
+    "nickname2": "Coal & Coke"
+  },
+  {
+    "sitc2": "33",
+    "sitc2_name": "Petroleum, petroleum products and related materials",
+    "nickname2": "Petroleum & Products"
+  },
+  {
+    "sitc2": "34",
+    "sitc2_name": "Gas, natural and manufactured",
+    "nickname2": "Gas"
+  },
+  {
+    "sitc2": "35",
+    "sitc2_name": "Electric current",
+    "nickname2": "Electricity"
+  },
+  {
+    "sitc2": "41",
+    "sitc2_name": "Animal oils and fats",
+    "nickname2": "Animal Fats"
+  },
+  {
+    "sitc2": "42",
+    "sitc2_name": "Fixed vegetable oils and fats",
+    "nickname2": "Veg Oils"
+  },
+  {
+    "sitc2": "43",
+    "sitc2_name": "Animal and vegetable oils and fats, processed, and waxes",
+    "nickname2": "Processed Oils & Waxes"
+  },
+  {
+    "sitc2": "51",
+    "sitc2_name": "Organic chemicals",
+    "nickname2": "Organic Chemicals"
+  },
+  {
+    "sitc2": "52",
+    "sitc2_name": "Inorganic chemicals",
+    "nickname2": "Inorganic Chemicals"
+  },
+  {
+    "sitc2": "53",
+    "sitc2_name": "Dyeing, tanning and colouring materials",
+    "nickname2": "Dyes & Tanning"
+  },
+  {
+    "sitc2": "54",
+    "sitc2_name": "Medicinal and pharmaceutical products",
+    "nickname2": "Pharma"
+  },
+  {
+    "sitc2": "55",
+    "sitc2_name": "Oils and perfume materials; toilet and cleansing preparations",
+    "nickname2": "Perfumes & Toiletries"
+  },
+  {
+    "sitc2": "56",
+    "sitc2_name": "Fertilizers, manufactured",
+    "nickname2": "Fertilizers"
+  },
+  {
+    "sitc2": "57",
+    "sitc2_name": "Explosives and pyrotechnic products",
+    "nickname2": "Explosives"
+  },
+  {
+    "sitc2": "58",
+    "sitc2_name": "Artificial resins and plastic materials, and cellulose esters etc",
+    "nickname2": "Plastics & Resins"
+  },
+  {
+    "sitc2": "59",
+    "sitc2_name": "Chemical materials and products, nes",
+    "nickname2": "Chemicals n.e.s."
+  },
+  {
+    "sitc2": "61",
+    "sitc2_name": "Leather, leather manufactures, nes, and dressed furskins",
+    "nickname2": "Leather Goods"
+  },
+  {
+    "sitc2": "62",
+    "sitc2_name": "Rubber manufactures, nes",
+    "nickname2": "Rubber Goods"
+  },
+  {
+    "sitc2": "63",
+    "sitc2_name": "Cork and wood, cork manufactures",
+    "nickname2": "Wood Manufactures"
+  },
+  {
+    "sitc2": "64",
+    "sitc2_name": "Paper, paperboard, and articles of pulp, of paper or of paperboard",
+    "nickname2": "Paper & Board"
+  },
+  {
+    "sitc2": "65",
+    "sitc2_name": "Textile yarn, fabrics, made-up articles, nes, and related products",
+    "nickname2": "Textile Inputs"
+  },
+  {
+    "sitc2": "66",
+    "sitc2_name": "Non-metallic mineral manufactures, nes",
+    "nickname2": "Non‑Metallic Manufactures"
+  },
+  {
+    "sitc2": "67",
+    "sitc2_name": "Iron and steel",
+    "nickname2": "Iron & Steel"
+  },
+  {
+    "sitc2": "68",
+    "sitc2_name": "Non-ferrous metals",
+    "nickname2": "Non‑Ferrous Metals"
+  },
+  {
+    "sitc2": "69",
+    "sitc2_name": "Manufactures of metals, nes",
+    "nickname2": "Metal Manufactures"
+  },
+  {
+    "sitc2": "71",
+    "sitc2_name": "Power generating machinery and equipment",
+    "nickname2": "Power Machinery"
+  },
+  {
+    "sitc2": "72",
+    "sitc2_name": "Machinery specialized for particular industries",
+    "nickname2": "Industrial Machinery"
+  },
+  {
+    "sitc2": "73",
+    "sitc2_name": "Metalworking machinery",
+    "nickname2": "Metalworking Machinery"
+  },
+  {
+    "sitc2": "74",
+    "sitc2_name": "General industrial machinery and equipment, nes, and parts of, nes",
+    "nickname2": "General Machinery"
+  },
+  {
+    "sitc2": "75",
+    "sitc2_name": "Office machines and automatic data processing equipment",
+    "nickname2": "Office & Computing"
+  },
+  {
+    "sitc2": "76",
+    "sitc2_name": "Telecommunications, sound recording and reproducing equipment",
+    "nickname2": "Telecom & Audio"
+  },
+  {
+    "sitc2": "77",
+    "sitc2_name": "Electric machinery, apparatus and appliances, nes, and parts, nes",
+    "nickname2": "Electrical Equipment"
+  },
+  {
+    "sitc2": "78",
+    "sitc2_name": "Road vehicles",
+    "nickname2": "Road Vehicles"
+  },
+  {
+    "sitc2": "79",
+    "sitc2_name": "Other transport equipment",
+    "nickname2": "Other Transport"
+  },
+  {
+    "sitc2": "81",
+    "sitc2_name": "Sanitary, plumbing, heating, lighting fixtures and fittings, nes",
+    "nickname2": "Building Fixtures"
+  },
+  {
+    "sitc2": "82",
+    "sitc2_name": "Furniture and parts thereof",
+    "nickname2": "Furniture"
+  },
+  {
+    "sitc2": "83",
+    "sitc2_name": "Travel goods, handbags and similar containers",
+    "nickname2": "Luggage & Bags"
+  },
+  {
+    "sitc2": "84",
+    "sitc2_name": "Articles of apparel and clothing accessories",
+    "nickname2": "Apparel"
+  },
+  {
+    "sitc2": "85",
+    "sitc2_name": "Footwear",
+    "nickname2": "Footwear"
+  },
+  {
+    "sitc2": "87",
+    "sitc2_name": "Professional, scientific, controlling instruments, apparatus, nes",
+    "nickname2": "Scientific Instruments"
+  },
+  {
+    "sitc2": "88",
+    "sitc2_name": "Photographic equipment and supplies, optical goods; watches, etc",
+    "nickname2": "Optical & Photo"
+  },
+  {
+    "sitc2": "89",
+    "sitc2_name": "Miscellaneous manufactured articles, nes",
+    "nickname2": "Manufactures n.e.s."
+  },
+  {
+    "sitc2": "91",
+    "sitc2_name": "Postal packages not classified according to kind",
+    "nickname2": "Postal Packages"
+  },
+  {
+    "sitc2": "93",
+    "sitc2_name": "Special transactions, commodity not classified according to class",
+    "nickname2": "Special Transactions"
+  },
+  {
+    "sitc2": "94",
+    "sitc2_name": "Animals, live, nes, (including zoo animals, pets, insects, etc)",
+    "nickname2": "Live Animals n.e.s."
+  },
+  {
+    "sitc2": "95",
+    "sitc2_name": "Armoured fighting vehicles, war firearms, ammunition, parts, nes",
+    "nickname2": "Arms & Ammunition"
+  },
+  {
+    "sitc2": "96",
+    "sitc2_name": "Coin (other than gold coin), not being legal tender",
+    "nickname2": "Coins (Non‑legal)"
+  },
+  {
+    "sitc2": "97",
+    "sitc2_name": "Gold, non-monetary (excluding gold ores and concentrates)",
+    "nickname2": "Non‑Monetary Gold"
+  },
+  {
+    "sitc2": "XX",
+    "sitc2_name": "NA",
+    "nickname2": "NA"
+  }
+]
